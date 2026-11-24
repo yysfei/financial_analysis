@@ -68,3 +68,30 @@ GET https://data-api.polymarket.com/v2/activity?user=<wallet>&limit=100
 - 官方个人页（无推荐参数，账户身份以该页为准）：https://polymarket.com/@late-to-tomorrow
 - 原帖中的推荐链接：https://polymarket.com/zh/@late-to-tomorrow?via=k3H86f8 。`via=k3H86f8` 只是推荐跟踪，不改变账户身份。
 - 本轮记下的官方页字段：Joined Feb 2026；Total PnL +$199.1K；Total Volume 9.4M；Markets Traded 19,216。Positions Value 与 Biggest Win 的对应关系未核对，不写成精确当前持仓或单笔最大盈利。原帖视频未逐帧核验。
+
+
+## 2026-11-24 附录：std0 / goodfallen / 截断地址页
+
+研究读取窗口：2026-11-24 16:12–20:08 Asia/Shanghai。只读公开页面和原帖，未连接钱包、未下单。金额以各官方个人页当时可见字段为准，三个账户不相加。推荐参数 `via=k3H86f8` 只记为利益冲突，不改变账户身份。
+
+### 帖文
+
+- @std0 故事帖：https://x.com/linda6248130564/status/2125146269576528361 （2026-11-24 16:35:28 Asia/Shanghai）
+- 钱包回复：https://x.com/linda6248130564/status/2125146271833116784 ，指向 https://polymarket.com/zh/@std0?via=k3H86f8
+- @goodfallen 五分钟帖：https://x.com/linda6248130564/status/2125158782393369054 （2026-11-24 17:25:11 Asia/Shanghai），指向 https://polymarket.com/zh/@goodfallen?via=k3H86f8
+- 同一地址的「YES+NO 套利 Bot」帖：https://x.com/linda6248130564/status/2125162911966589141 （2026-11-24 17:41:36 Asia/Shanghai），指向 https://polymarket.com/ja/profile/0x0ca4e9d27ff826a109ecbf74754fb66b93f277a6?via=k3H86f8
+- 第三个高频 Bot 帖：https://x.com/linda6248130564/status/2125167512971259916 （2026-11-24 17:59:53 Asia/Shanghai）
+
+### 本轮打开的官方页（A）
+
+- https://polymarket.com/@std0 与其中文页：Joined Mar 2026；Total PnL +$206.7K；Total Volume 37.2M；Markets Traded 87,183；Biggest Win $391.80；Positions Value $0.00。可见已结算样本几乎全是 5 分钟 Bitcoin Up or Down，且可见条目多为 −100%。
+- https://polymarket.com/@goodfallen 与 https://polymarket.com/ja/profile/0x0ca4e9d27ff826a109ecbf74754fb66b93f277a6 ：页面展示即为 GoodFallen。Joined Jul 2026；Total PnL +$280.5K；Total Volume 17.5M；Markets Traded 32,690；Biggest Win $648.02。持仓价值可见约 867.48 美元；另有一处 1,752.59 更像周期盈亏展示，字段可能错位，不写成第二份总盈亏。可见同一市场 Bitcoin Up or Down - November 24, 7:10AM-7:15AM ET 同时有 Down 709.0 份额（展示约 +50.82%）和 Up 329.4 份额（展示约 −81.15%）。
+- 第三个账户的回复地址被接口截断为 `0x04283f2fef49d70d8c55ab240450d17a65bf85b`（39 个十六进制字符）。本轮打开 https://polymarket.com/@0x04283f2fef49d70d8c55ab240450d17a65bf85b ，页面显示校验地址 `0x04283f2Fef49d70D8C55ab240450D17A65bF85b`。不补造缺失字符。Joined Mar 2026；Total PnL +$323.8K；Total Volume 45.3M；Markets Traded 39,156。Positions Value / Biggest Win / Profit/Loss 在抓取里出现过错位（3,506.07 与 0.00），不写成已确认的最大单笔或当前持仓。可见已结算样本包括 5 分钟及部分 15 分钟的 XRP / Solana / Ethereum Up or Down。
+
+`0x0ca4e9d27ff826a109ecbf74754fb66b93f277a6` / GoodFallen 已出现在上文 2026-11-20 的钱包表中。本轮是同一地址的新宣传核验，不是新账户。
+
+### 由宣传数字做的算术（B）与未核项
+
+- 3,700 × 48.1 = 177,970，与宣传的 177,981 同一量级。这只核验百分比算术，不证明起始本金。
+- 若采用作者数字，10.26 笔/分钟 × 60 = 615.6 笔/小时。该频率未在汇总页核对。
+- 未在官方页核对：上海交大身份、起始本金、@std0 的 150 笔/小时和 52% 胜率、@goodfallen 的 7–10 月分月盈利和最大回撤 4,400、第三账户的 10.26 笔/分钟与单笔 14 美元，以及截断地址缺失的那一位字符。

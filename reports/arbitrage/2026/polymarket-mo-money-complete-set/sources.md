@@ -89,3 +89,17 @@ Q=100、价格 0.48 与 0.49、两腿都按 taker 计费，是假设例子，不
 | Blacklight | https://blacklight.observer/pm/bosona | 等级 C。地址 `0xc2ad03f79ca3f3c17d8c7de2612ce0c89b7d40ed` 来自该页，不是官方主页上直接读到的 0x。称 style MERGE-MM，Lifetime P&L $512k，Volume $32.5M，edge 1.58%，66% 的市场两侧都持有，当前持仓 100% 来自公开 feed 未显示的成交。不是链上逐笔复原。与官方 +$514.9K 接近但不同 |
 
 未在本轮取得：bosona 的全历史成交、队列位置的原始数据、精算师从业记录，以及 mo-money 新持仓之外的完整库存批次。不把 76.1¢ 与 7.4¢ 相加。
+
+
+## 2026-11-24 交叉：@goodfallen 被宣传为 YES+NO 套利 Bot
+
+本段不替换 11-20 或 11-23 的接口快照，也不与 mo-money、bosona 或附录钱包的盈亏相加。详细核验在 [五分钟 BTC 来源](../polymarket-5m-btc-microstructure/sources.md) 的 2026-11-24 附录。
+
+| 材料 | 链接 | 本次边界 |
+| --- | --- | --- |
+| 所谓套利 Bot 帖 | https://x.com/linda6248130564/status/2125162911966589141 | 2026-11-24 17:41:36 Asia/Shanghai。累计超 273,000 美元，近 30 天 74,000+。宣传为 YES+NO 套利 Bot |
+| 同一地址的五分钟帖 | https://x.com/linda6248130564/status/2125158782393369054 | 同一账户被写成只做 BTC 5 分钟 |
+| 带推荐参数的地址页 | https://polymarket.com/ja/profile/0x0ca4e9d27ff826a109ecbf74754fb66b93f277a6?via=k3H86f8 | 打开后页面展示的就是 GoodFallen。`via=k3H86f8` 只记利益冲突 |
+| 官方英文页 | https://polymarket.com/@goodfallen | Joined Jul 2026；Total PnL +$280.5K；可见五分钟涨跌及同一市场双边库存。完整字段见五分钟报告，不在本目录复写成第二份总盈亏 |
+
+不要把该地址写成 mo-money 或 bosona 的新样本。
