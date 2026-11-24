@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-11-25 | @oragnes 对摩根大通私人银行《Outlook 2027: The Price of Progress》的整理，多数核心数字能在官方 PDF 对上（企业潜在收入 2.431 万亿美元、合计 3.571 万亿美元、订阅 620 亿美元、表外承诺约 1,650 亿美元等）。官方偏向超大规模云厂商、投资级 AI 相关债券和私募应用层，对半导体/基础设施层更谨慎；原文写明这不是 J.P. Morgan Research Report。「革命成功与泡沫破裂可以同时发生」是转述者评论，不是官方原文。这是配置研究，不是可执行系统，不能自动下单 | [摩根大通 2027 展望《进步的代价》](reports/investment/2026/oragnes-jpm-2027-price-of-progress/README.md) |
+| 2026-11-25 | 截图是 NVDA Feb19'27 120 Put 与 Jan15'27 180 Call，作者写买入看跌、卖出看涨并称 easy money。两个到期日不同，不是标准同期风险逆转。本轮未核到权利金、成交或官方期权链，无法计算净收或到期盈亏。「easy money」没有账单。11-23 官方收盘 165.05 美元；11-24 盘中延迟报价不是收盘。不是已验证系统，不能自动下单 | [NVDA 120/180 日历不匹配风险逆转](reports/investment/2026/retiredxu-nvda-120p-180c-risk-reversal/README.md) |
+| 2026-11-25 | 这是按「亏损预算÷(买入价−退出价)」计算股数上限的仓位工具，不是买卖信号。示例 25 元买入、预算 500 元、退出 23 元得到 250 股，退出改 22 元得到约 166 股，算术成立。截图还给出占用资金 6,250 元、占账户 12.5%、风险 1%。工具本身提示跳空、滑点和费用可能加大实际亏损。不能自动下单 | [仓位尺以损定仓计算器](reports/investment/2026/yijiangren-position-sizer-ruler/README.md) |
 | 2026-11-24 | 结构与到期盈亏公式可以讨论，但原文是 Deribit 比特币期权的信用破翅蝶式（62,000/60,000/56,000 Put，1/−2/1），不是原油也不是 VIX。按作者报价净收 279，最大盈利 2,279、最大亏损封顶 1,721 的算术成立，腿价和 DVOL=40 未独立核验；11-30 与 12-9 是尚未执行的提议。带 Coinbase 联盟链接。不是无风险套利，不能自动下单 | [破翅蝶式比特币期权](reports/investment/2026/soberoption-broken-wing-btc-butterfly/README.md) |
 | 2026-11-24 | 既有结论不变：不是可执行无风险套利，不能把钱包盈亏归因到未公开或互相冲突的规则。新增三个宣传账户：@std0 官方累计 +$206.7K，可见样本几乎全是 5 分钟涨跌；@goodfallen 官方累计 +$280.5K，同一地址被写成五分钟策略和 YES+NO 套利 Bot，可见同一市场双边库存，不能证明锁定套利；第三地址页面累计 +$323.8K，可见样本还有 XRP/Solana/以太坊的 5 分钟和 15 分钟涨跌。带推荐链接，收益不相加，不能自动下单 | [五分钟 BTC](reports/arbitrage/2026/polymarket-5m-btc-microstructure/README.md) |
 | 2026-11-24 | 既有结论不变：YES+NO 小于 1 不是净利充分条件，平台累计盈亏不能自动等于锁定套利。新增：linda 把 @goodfallen 宣传为 YES+NO 套利 Bot，但公开页就是 GoodFallen，可见活动是五分钟涨跌（含同一市场双边库存），不是可以把平台盈亏归因到完整集合锁定套利的新样本。详细核对见五分钟 BTC 报告附录，收益不相加 | [mo-money 完整集合](reports/arbitrage/2026/polymarket-mo-money-complete-set/README.md) |
