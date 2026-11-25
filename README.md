@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-11-26 | 欧易 11 月 25 日公告可核对：在部分支持地区上线 TENCENT、MEITUAN、KUAISHOU、JD 的 USDT 结算 TradFi 永续合约，交易时间为 7×24，资金费通常每 8 小时结算，触及上下限时可能改为每小时。这是高杠杆、跨市场、分地区可用的衍生品，不是现货股票，也不能自动开户或下单 | [OKX 上线腾讯、美团、快手、京东 TradFi 永续合约](reports/investment/2026/chenke-okx-tradfi-china-stock-perps/README.md) |
+| 2026-11-26 | 灰度 ZECX（2026-11-23 上市）寻求单日 2 倍跟踪现货 ETF ZCSH，而非直接 2 倍 ZEC。首日开盘至收盘跌幅逾 13% 可核对；次日官方市价 -15.74%、净值 -18.41%，与原帖「第二天跌 17.4%」对不上。首日净值甚至录得上涨，市价与净值口径不同。费用净 0.95%，规模很小。不能自动下单 | [灰度 2 倍 Zcash ETF（ZECX）上市后的价格与净值偏离](reports/investment/2026/chenke-grayscale-zecx-2x-zcash/README.md) |
+| 2026-11-26 | BEA 确认 10 月 PCE 同比 3.8%、核心同比 3.3%，当月实际 PCE 环比 0.0%。USTR 同日对 14 个经济体提出 301 关税提案，部分上限税率可对照，但这是征求意见的提案。纳指开盘 -3.31% 与原帖一致；标普开盘 -1.95%、道指开盘 -548.8 点，与「标普跌 2.3%、道指近 800 点」不符；黄金「跌超 2.6%」未与 CNBC 现货约 -2% 对上。这是宏观核验，不是交易信号 | [2026-11-25 美国关税提案、PCE 与开盘跌幅核验](reports/research/2026/oragnes-nov25-tariff-pce-riskoff/README.md) |
+| 2026-11-26 | 拼多多三季度收入约 +0.1%、京东零售 +2.9%，可与官方报表核对。阿里官方是客户管理收入同比 -5%，同口径调整后 +1%，不能写成「中国电商业务下降 5%」。乘用车少卖约 524 万辆、降 22% 是乘联会 10 月对全年国内零售的预测，不是已结束的年报。这不是可执行系统 | [中国消费与电商增长放缓的公开数据核验](reports/research/2026/python-xxt-china-consumption-downgrade/README.md) |
 | 2026-11-25 | 开源 Windows 桌面回测软件 OSkhQuant（看海量化 2.2）的仓库和功能说明可核对：当时 1654 星、435 次 fork，许可为 CC BY-NC 4.0，内置 BaoStock 并可配置 T+1 与费用。本轮未安装、未复跑。这是投研工具，不是已验证盈利策略，不能自动下单 | [OSkhQuant A 股量化回测桌面工具](reports/investment/2026/btcqzy-oskhquant-ashare-backtester/README.md) |
 | 2026-11-25 | MiniMax 上市初期流通盘约 5.4%、2026-03-10 港股总市值约 3826 亿港元超过京东约 3459 亿港元，可与报道对照；7 月解禁和 10 月破发已经发生，「Renew」帖里的闪崩警告不宜当成尚未发生的新信号。智谱 3.9%–4% 与另一些报道的约 2.67% 口径不一致。这不是可执行系统，不能自动下单 | [港股 AI 新股的名义市值与稀薄流通盘](reports/investment/2026/python-xxt-hk-ai-ipo-free-float/README.md) |
 | 2026-11-25 | 观察池和 50U / 1500U / 1 万U、至少 1 SOL 的门槛可以讨论，但字段没有定义，也没有回测或可核对钱包；同一秒是 GMGN / FOMO 邀请链。不是已验证系统，不应自动买币 | [Insentos「千倍 Meme」筛选框架](reports/investment/2026/linda-insentos-meme-screen/README.md) |
