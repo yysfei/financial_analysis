@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-11-26 | Ramp 官方 11 月 11 日信确认：10 月企业 AI 支出环比 +1.65%，每百万 token 均价当月 -21%，OpenAI / Anthropic token 支出分别 +2.1% / +0.5%。原帖「7 月 +42%、8–9 月合计 +1.5%」未在已打开的官方月报中核到同一口径；「杰文斯悖论失效」是访谈解释，不是可执行交易信号 | [Ramp 企业 AI 支出放缓与「杰文斯悖论失效」核验](reports/research/2026/kkawsb-ramp-ai-jevons-paradox/README.md) |
+| 2026-11-26 | CleanSpark 官方确认 2026 财年净亏损 9.871 亿美元，年末持有 13,530 枚比特币（含抵押）。7–9 月官方月度表加总后，第四财季产出 1,708 枚、卖出或交付 2,102 枚。电话会上「略多于产出的卖出可去风险」是前瞻表述，不是定额规则。这不是可执行系统，不能自动下单 | [CleanSpark 2026 财年亏损、卖币与 AI 扩建核验](reports/research/2026/chenke-cleanspark-fy2026-btc-sales/README.md) |
+| 2026-11-26 | 既有结论不变：生产成本不是自动底部。新增：CleanSpark 2026 财年净亏损 9.871 亿美元、年末持有 13,530 枚比特币可对官方稿；第四财季官方月度表显示卖出多于产出。细节见单独核验，不能自动抄底 | [比特币「生产成本 8.6 万美元、市价约 6 万美元」与矿工卖币](reports/investment/2026/kkawsb-btc-miner-cost-gap/README.md) |
 | 2026-11-26 | 欧易 11 月 25 日公告可核对：在部分支持地区上线 TENCENT、MEITUAN、KUAISHOU、JD 的 USDT 结算 TradFi 永续合约，交易时间为 7×24，资金费通常每 8 小时结算，触及上下限时可能改为每小时。这是高杠杆、跨市场、分地区可用的衍生品，不是现货股票，也不能自动开户或下单 | [OKX 上线腾讯、美团、快手、京东 TradFi 永续合约](reports/investment/2026/chenke-okx-tradfi-china-stock-perps/README.md) |
 | 2026-11-26 | 灰度 ZECX（2026-11-23 上市）寻求单日 2 倍跟踪现货 ETF ZCSH，而非直接 2 倍 ZEC。首日开盘至收盘跌幅逾 13% 可核对；次日官方市价 -15.74%、净值 -18.41%，与原帖「第二天跌 17.4%」对不上。首日净值甚至录得上涨，市价与净值口径不同。费用净 0.95%，规模很小。不能自动下单 | [灰度 2 倍 Zcash ETF（ZECX）上市后的价格与净值偏离](reports/investment/2026/chenke-grayscale-zecx-2x-zcash/README.md) |
 | 2026-11-26 | BEA 确认 10 月 PCE 同比 3.8%、核心同比 3.3%，当月实际 PCE 环比 0.0%。USTR 同日对 14 个经济体提出 301 关税提案，部分上限税率可对照，但这是征求意见的提案。纳指开盘 -3.31% 与原帖一致；标普开盘 -1.95%、道指开盘 -548.8 点，与「标普跌 2.3%、道指近 800 点」不符；黄金「跌超 2.6%」未与 CNBC 现货约 -2% 对上。这是宏观核验，不是交易信号 | [2026-11-25 美国关税提案、PCE 与开盘跌幅核验](reports/research/2026/oragnes-nov25-tariff-pce-riskoff/README.md) |
@@ -70,7 +73,6 @@ Financial Analysis
 | 2026-11-23 | 既有结论不变：YES+NO 小于 1 不是净利充分条件，平台累计盈亏不能自动等于锁定套利。新增：宣传样本 @bosona 是另一地址，官方页累计约 +$51.5 万可核对，但不能证明收益全部来自同时买入 YES+NO；公开持仓和第三方画像更像带库存的做市 | [mo-money 完整集合](reports/arbitrage/2026/polymarket-mo-money-complete-set/README.md) |
 | 2026-11-23 | 仓库是 MIT 许可的 TradingView 指标，规则公开，并声明不下单、没有回测成绩。这是开盘首小时的方向性框架，不是已验证交易系统，也不应让 Grok Bot 自动下单 | [开盘首小时「两根K线定方向」回踩指标](reports/investment/2026/waveking-coil-reclaim-opening-hour/README.md) |
 | 2026-11-23 | 2026-11-22 桥接铸币和随后的跨市场搬砖有公开报道交叉核对；The Block 追查到的例子是约 40 美元买入、约 17,670 美元卖出，不是「60 美元本金」的精确账本。桥储备当日已被搬空，存在回滚和合规风险，这不是可重复套利，不应参与或自动下单 | [Fusionist ACE 跨链桥 relabel 后的跨市场价差](reports/arbitrage/2026/fusionist-ace-bridge-dislocation/README.md) |
-| 2026-11-23 | 摩根大通 11 月 20 日把行业生产成本中枢估在约 8.6 万美元，周五价格跌破 6 万美元、MARA 卖出 13,597 枚（约占 9 月 30 日持仓 40%）可核对。生产成本不是自动底部，「等最后一批矿机关机」只是推论，不能自动抄底 | [比特币「生产成本 8.6 万美元、市价约 6 万美元」与矿工卖币](reports/investment/2026/kkawsb-btc-miner-cost-gap/README.md) |
 | 2026-11-23 | 纳斯达克与 NYSE Arca 计划于 2026-12-06 增加美东 21:00–04:00 夜盘、以限价单为主，使交易日接近 23 小时。这是市场结构变化，不是交易策略；原帖所引浑水「赌场」原话本轮未独立核到 | [纳斯达克与 NYSE Arca 的 23/5 夜盘（2026-12-06）](reports/research/2026/nasdaq-nyse-arca-23-5-trading/README.md) |
 | 2026-11-23 | 对多数没有信息优势的个人，用低费率宽基指数、短期国债或现金、黄金或商品做分散配置并再平衡，是说得通的长期思路，但原文没有权重和产品，不能写成唯一数学最优解，也不能自动下单。牛顿「亏损两万英镑」和文中个股亏损案例本轮均未核成确定事实 | [跨资产低费率被动配置的“哑铃”思路](reports/investment/2026/python-xxt-barbell-passive-allocation/README.md) |
 | 2026-11-23 | 官方仓库是 Apache 2.0 回测引擎和 51 个教学示例，自己写明不是实盘系统、不是投资建议、不保证样本外有效。托管页 2026-07-11 批次中，45 份绩效表有 7 个总收益为负、19 个夏普≤0、没有夏普≥1；原帖「全部盈利、用 Grok Bot 几分钟接入实盘」与官方说明和演示视频不符。这是投研工具，不能自动下单 | [QuantJourney 开源回测库](reports/investment/2026/irongiant-quantjourney-bt-library/README.md) |
