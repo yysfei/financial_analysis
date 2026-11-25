@@ -1,6 +1,6 @@
 # 来源
 
-本目录对应报告：[README.md](README.md)。访问时间均为 2026-11-23 Asia/Shanghai。下列材料只用于研究核验，不构成交易指令。
+本目录对应报告：[README.md](README.md)。除标明者外，首次访问时间为 2026-11-23 Asia/Shanghai；2026-11-25 更新访问时间在相应行写出。下列材料只用于研究核验，不构成交易指令。
 
 ## A. 本次打开的原帖与已归档官方数字
 
@@ -9,24 +9,41 @@
 | A1 | `@Amy6Tina` 周度净值帖 | https://x.com/Amy6Tina/status/2124480515008872841 | 用户已连接的 X 账号读取主页时间线全文 | 2026-11-22 12:30:00 UTC；两组收益率与基准；俱乐部标签 |
 | A2 | 同作者关于 QQQ 抄底的外链帖 | https://x.com/Amy6Tina/status/2124477842474041397 | 同上 | 几乎只有问题，指向另一帖，不作为独立策略归档 |
 | A3 | 仓库既有笔记中的标普 2026-11-20 收盘 | [../kkawsb-spx-4sigma-mean-reversion/README.md](../kkawsb-spx-4sigma-mean-reversion/README.md) | 读取 `latest-reports` | 收盘 6,910.39 |
+| A4 | 同作者 2026-11-25 仓位与纪律帖 | https://x.com/Amy6Tina/status/2125377100932878767 | 用户已连接的 X 账号读取主页时间线全文；访问于 2026-11-25 Asia/Shanghai | 2026-11-24 23:52:00 UTC（2026-11-25 07:52 Asia/Shanghai）；VIX 多空 + QQQ 尾部；VIX 7.4 / 9.5 / 26.37 的自述；23 小时交易评论；俱乐部标签。配图未 OCR |
+| A5 | 仓库既有笔记中的英伟达官方收盘 | [../komereji-mmoptions-nvda-125-dip-ark/README.md](../komereji-mmoptions-nvda-125-dip-ark/README.md)、[../bober-smart-grokbot-eight-agent-desk/README.md](../bober-smart-grokbot-eight-agent-desk/README.md) | 读取 `latest-reports` | 11-20 收盘 125.53 美元，11-23 收盘 165.05 美元 |
 
 ## B. 由已接受收盘价做的计算
 
 若采用二次来源的 2026-01-02 收盘 6,858.47 与 A3 的 6,910.39，年初至今约 +0.757%。该计算依赖于未在本轮打开的 1 月 2 日官方原表，故不把 6,858.47 本身标为 A。
 
+2026-11-25：按下面 C 组 VIX 收盘，11-20 较 11-19 升 35.89−28.44=7.45 点；11-23 较 11-20 降 35.89−26.62=9.27 点；11-24 较 11-23 降 26.62−26.36=0.26 点。NVDA 11-20 至 11-23 收盘到收盘：(165.05−125.53)/125.53≈31.48%。这些算术依赖所列收盘来源。
+
 ## C. 第三方叙述
 
 媒体和行情摘要对周五收盘后标普年初至今的报道约 +0.9%；现货黄金约跌 19%。这些只用来说明与原帖 +5.61%、-20.11% 可能不一致，不是本报告的业绩数字。
+
+2026-11-25 打开的二次 VIX 行情来源（均非本轮读完的 Cboe 官方历史文件）：
+
+| 材料 | 地址 | 访问时间 | 用到的字段 |
+| --- | --- | --- | --- |
+| Yahoo Finance `^VIX` 历史表 | https://finance.yahoo.com/quote/%5EVIX/history/ | 2026-11-25 Asia/Shanghai | 11-19 收 28.44；11-20 开 28.63、高 40.03、低 26.94、收 35.89；11-23 开 31.38、高 35.08、低 15.39、收 26.62；11-24 开 26.52、高 32.38、低 25.98、收 26.36。页面写 At close: November 24 at 3:15:01 PM CST。11-23 最低 15.39 疑似异常，未引用 |
+| Portfolio Terminal 2026 年 11 月 VIX 收盘表 | https://portfolio-terminal.com/markets/vix/november-2026 | 2026-11-25 Asia/Shanghai | 与上表收盘一致：11-20 收 35.89（+7.45）、11-23 收 26.62（−9.27）、11-24 收 26.36（−0.26）；并写 10 月末收盘 19.42 |
+
+FRED 系列 VIXCLS 页面 https://fred.stlouisfed.org/data/VIXCLS 在 2026-11-25 打开时，页面字段写 Date Range 到 2026-11-23、Last Updated 2026-11-24 8:37 AM CST；本轮没有从该长表中抽出 11 月各日数值，也没有成功下载带日期过滤的 CSV。
 
 ## D. 未访问或未完整查看
 
 - 期权俱乐部网站和完整实盘截图
 - 作者所称交易邮件
-- 原帖两张配图的逐项 OCR
+- 周报两张配图，以及 2026-11-25 新帖配图的逐项 OCR
 - 黄金、沪深 300、上证 50 的官方收盘表
 - 标普 500 官方 2025 年年末或 2026-01-02 收盘的第一手页面
+- Cboe 官方 VIX 历史 CSV 全文（https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv 已打开，但本轮只读到 1990 年代区段，没有取到 2026-11 的官方行）
+- 「市值多出九千多亿」所需的官方股本或市值表
 
 ## 相关已有笔记
 
 - [周五 VIX 盘中触及 40 与日历价差](../sober-vix40-structural-calendar/README.md)
 - [VIX>40 逆向加仓与 QQQ/TQQQ 长期配置](../vix-contrarian-qqq-tqqq/README.md)
+- [散户只买看跌期权](../amy6tina-kunge-put-only-retail/README.md)
+- [纳斯达克与 NYSE Arca 的 23/5 夜盘](../../../research/2026/nasdaq-nyse-arca-23-5-trading/README.md)
