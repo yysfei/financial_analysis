@@ -226,3 +226,13 @@ A-24-4、A-24-5 的期权获利数字未在交易所官方成交或监管文件�
 | D-20-4 | Polymarket「年底前再次下台」的官方实时赔率 | z007 有 5% 的说法；Benzinga / probnode 转述约 5%。本轮打开事件页时没有抓到实时赔率 | 不把 5% 写成已核验官方赔率，也不补造事件页 URL |
 
 与 [QQQ 短线看法来源](../komereji-qqq-606-687-587-timing/sources.md) 交叉，不合并目录。
+
+# 2026-11-25 12 时增补：特朗普政府持股言论
+
+扫描窗口 2026-11-25 08:15–12:13 Asia/Shanghai。评估过程中没有下单。
+
+| 编号 | 材料 | 地址或出处 | 用到的内容 | 限制 |
+| --- | --- | --- | --- | --- |
+| A-25-1 | @komereji12 帖 | https://x.com/komereji12/status/2125384275520610654 | 2026-11-25 08:21:13 Asia/Shanghai。转述特朗普正考虑让美国政府持有 NVDA 股权，并称「现在可能还不算太晚」 | 截图不是官方谈话稿 |
+| C-25-1 | Business Insider | https://www.businessinsider.com/trump-us-equity-stake-nvidia-not-too-late-2026-11 | 报道他向《纽约邮报》作过类似表述，并写明尚未提出方案、尚未与公司讨论 | 二级报道，不是白宫或公司公告 |
+| C-25-2 | Bloomberg Law | https://news.bloomberglaw.com/artificial-intelligence/trump-tells-new-york-post-hes-thought-about-us-stake-in-nvidia | 同一谈话的另一家报道 | 同上 |
