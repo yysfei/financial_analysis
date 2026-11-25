@@ -56,3 +56,7 @@ def bucket_prob(values, lo, hi): k = sum(1 for v in values if lo <= v < hi); ret
 - [BTC 5 分钟双模型](../chenke-btc5m-dual-model-bot/README.md)：同一作者，标的不同
 - [五分钟 BTC](../../../arbitrage/2026/polymarket-5m-btc-microstructure/README.md)：作者用来对比、自称复制不了的延迟交易
 - [neo7777 天气钱包](../linda-polymarket-neo7777-weather/README.md)：2026-11-24 16 时追加的交叉链接。另一发帖人、另一钱包，没有本篇公式。收益不相加
+
+## 2026-11-25 追加
+
+- 10u 权限与「今晚出结果」：https://x.com/chenke20266/status/2125539872240984512 （2026-11-25 10:39:30 UTC，18:39:30 Asia/Shanghai）。视频未转写。本轮未把「今晚出结果」写成已核对成绩。

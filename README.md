@@ -9,6 +9,12 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-11-25 | 开源 Windows 桌面回测软件 OSkhQuant（看海量化 2.2）的仓库和功能说明可核对：当时 1654 星、435 次 fork，许可为 CC BY-NC 4.0，内置 BaoStock 并可配置 T+1 与费用。本轮未安装、未复跑。这是投研工具，不是已验证盈利策略，不能自动下单 | [OSkhQuant A 股量化回测桌面工具](reports/investment/2026/btcqzy-oskhquant-ashare-backtester/README.md) |
+| 2026-11-25 | MiniMax 上市初期流通盘约 5.4%、2026-03-10 港股总市值约 3826 亿港元超过京东约 3459 亿港元，可与报道对照；7 月解禁和 10 月破发已经发生，「Renew」帖里的闪崩警告不宜当成尚未发生的新信号。智谱 3.9%–4% 与另一些报道的约 2.67% 口径不一致。这不是可执行系统，不能自动下单 | [港股 AI 新股的名义市值与稀薄流通盘](reports/investment/2026/python-xxt-hk-ai-ipo-free-float/README.md) |
+| 2026-11-25 | 观察池和 50U / 1500U / 1 万U、至少 1 SOL 的门槛可以讨论，但字段没有定义，也没有回测或可核对钱包；同一秒是 GMGN / FOMO 邀请链。不是已验证系统，不应自动买币 | [Insentos「千倍 Meme」筛选框架](reports/investment/2026/linda-insentos-meme-screen/README.md) |
+| 2026-11-25 | 既有结论保留：转债配置逻辑可讨论，业绩和债券代码仍无法核对。新增：11-25 上证收 3476.47 点（-2.03%）创年内新低，深成指、创业板亦大跌，与「指数新低」相符；1988 / 2273 只跌破 924 价和「27 日见低点」未复算或尚未发生。小垃圾仓自称 1/10、ETF 加 2%、转债未动。不能自动下单 | [转债接近历史最大回撤后的「三角」再配置](reports/investment/2026/z007-cb-maxdd-triangle-allocation/README.md) |
+| 2026-11-25 | 既有盘前结论和 11-24 收盘核验保留。11-25 上证收 3476.47 点、创年内新低，作者改口称 27 日前后见低点再反弹到 12 月。这不是对「反弹已确立」的验证，不能自动下单 | [黄仁勋回归后的 A 股反弹与板块轮动](reports/investment/2026/z007-huang-return-ashare-rebound/README.md) |
+| 2026-11-25 | 既有结论保留：一天纸面 +10.35 USDC 和页面累计盈亏不能写成这套公式已经验证。新增：作者称 10u 权限、亏 50% 停机、赚 20u 再升级、只做天气，并说当晚出实盘结果；本轮扫描结束时尚未核到该成绩。不应连接钱包或自动下单 | [天气多模型价值投注](reports/investment/2026/chenke-polymarket-weather-multimodel-valuebet/README.md) |
 | 2026-11-25 | Burry 11 月内多次披露加仓京东、腾讯、比亚迪，有 Yahoo 与 Benzinga 转述。京东「243 亿美元净现金、约占市值 71%、约 3 倍所有者收益」来自 11 月 2 日对更早 Substack 的转述，不是本轮重算；三季报 9 月 30 日现金类资产 320 亿美元，若只减有息债务约得 255 亿美元，同一量级但定义不同。本轮未打开 Substack，也未核市值。这不是可执行组合，不能自动下单 | [Burry 加仓京东、腾讯、比亚迪](reports/investment/2026/oragnes-burry-jd-tencent-byd/README.md) |
 | 2026-11-25 | 优质龙头股的分批加减仓台阶写得很清楚，但「优质龙头」和加减仓分母都没有定义，也没有回测或账单。与既有黄金金字塔规则不同，不合并。不是已验证系统，不能自动下单 | [优质龙头股分批加减仓规则](reports/investment/2026/oragnes-quality-leader-scale-rules/README.md) |
 | 2026-11-25 | 甲骨文 5 年期 CDS 355.68 个基点、CoreWeave 5 年期 CDS 逾 1,200 个基点和 2031 年债券收益率破 17%，与 11 月 24 日 CNBC 报道一致。公司债务、评级、积压订单和 OpenAI 亏损本轮未打开原始文件。CoreWeave「收跌 11.85%」与 CNBC 所写 13% 不一致，未核官方收盘。这是信用风险观察，不能自动交易债券或 CDS | [AI 信用债与甲骨文 CDS](reports/investment/2026/kkawsb-ai-credit-orcl-cds/README.md) |
