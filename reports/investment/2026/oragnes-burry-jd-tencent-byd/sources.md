@@ -1,0 +1,24 @@
+# 来源
+
+研究读取时间：2026-11-25 16:15 起，Asia/Shanghai。只读公开网页。没有打开 Burry 的 Substack 原文，没有使用付费终端，也没有下单。
+
+## 原帖（A）
+
+- https://x.com/oragnes/status/2125444347541991846 （2026-11-25 12:19:55 Asia/Shanghai）
+- 引用的更早帖：https://x.com/oragnes/status/2122494936390205923 （本轮只读到时间线展开里的引用摘要，未当作独立长文）
+
+## 官方财报（A）
+
+- 京东 2026 年第三季度业绩：https://jdcominc.gcs-web.com/news-releases/news-release-details/jdcom-announces-third-quarter-2026-results （2026-11-17）
+
+## 二级转述（C）
+
+- Yahoo / Stocktwits 2026-11-24：https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-nvidias-precarious-190217857.html
+- Benzinga 2026-11-19：https://www.benzinga.com/trading-ideas/long-ideas/26/11/63462637/michael-burry-shops-the-sell-off-with-bets-on-jd-byd-sprouts-and-more
+- Benzinga 2026-11-02（243 亿美元净现金、约占市值 71%、约 3 倍所有者收益）：https://www.benzinga.com/trading-ideas/movers/26/11/62785545/michael-burry-adds-to-jd-byd-as-hong-kong-stocks-languish
+
+## 本轮未打开（D）
+
+- Burry Substack 原文
+- 腾讯、比亚迪同期官方财报与官方收盘价/总市值
+- 13F 或其他监管持仓披露（无法用它证明 11 月内的加仓时点）
