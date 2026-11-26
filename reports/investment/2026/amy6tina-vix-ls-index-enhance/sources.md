@@ -47,3 +47,10 @@ FRED 系列 VIXCLS 页面 https://fred.stlouisfed.org/data/VIXCLS 在 2026-11-25
 - [VIX>40 逆向加仓与 QQQ/TQQQ 长期配置](../vix-contrarian-qqq-tqqq/README.md)
 - [散户只买看跌期权](../amy6tina-kunge-put-only-retail/README.md)
 - [纳斯达克与 NYSE Arca 的 23/5 夜盘](../../../research/2026/nasdaq-nyse-arca-23-5-trading/README.md)
+
+
+## 16 时扫描补充
+
+- https://x.com/Amy6Tina/status/2125807006883930128
+  - 发布时间：2026-11-26T04:21:00.000Z（2026-11-26 12:21:00 Asia/Shanghai）
+- X Article：https://x.com/i/article/2125806319731126272

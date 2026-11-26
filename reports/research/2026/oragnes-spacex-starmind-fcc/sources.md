@@ -15,3 +15,9 @@
 ## 相邻但不合并
 
 - [特斯拉与 SpaceX 合并谈判核验](../oragnes-tesla-spacex-merger/README.md)
+
+## 16 时扫描补充（用于更正上市表述）
+
+- SpaceX IPO 定价新闻稿（2026-06-11）：https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Pricing-of-Initial-Public-Offering/default.aspx
+- SpaceX IPO 完成发行新闻稿（2026-06-15）：https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh/default.aspx
+- 相邻新报告：[SpaceX 向 Trump Account 捐赠股票](../jonylin-spacex-trump-accounts/README.md)
