@@ -16,3 +16,9 @@
 ## 相邻报告
 
 - [比特币矿工成本差距](../../../investment/2026/kkawsb-btc-miner-cost-gap/README.md)
+
+## 2026-11-27 00 时扫描追加
+
+- https://x.com/python_xxt/status/2125934317981569471 （2026-11-26T12:46:54.000Z，2026-11-26 20:46:54 Asia/Shanghai）
+- 引用的 2026-08-01 旧文：https://x.com/python_xxt/status/2083345801280192821
+- https://x.com/python_xxt/status/2125934478904500712 （2026-11-26T12:47:32.000Z，2026-11-26 20:47:32 Asia/Shanghai）

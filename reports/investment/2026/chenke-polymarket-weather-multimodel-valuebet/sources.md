@@ -65,3 +65,7 @@ def bucket_prob(values, lo, hi): k = sum(1 for v in values if lo <= v < hi); ret
 
 - 33 笔 −1.15 USDC 实测帖：https://x.com/chenke20266/status/2125904744656814302 （2026-11-26 10:49:23 UTC，18:49:23 Asia/Shanghai）。引用 11 月 23 日天气原文。视频未转写，钱包未复盘。
 
+## 2026-11-27 00 时扫描追加
+
+- https://x.com/chenke20266/status/2125928970629906690 （2026-11-26T12:25:39.000Z，2026-11-26 20:25:39 Asia/Shanghai）
+- https://x.com/chenke20266/status/2125975973183259109 （2026-11-26T15:32:25.000Z，2026-11-26 23:32:25 Asia/Shanghai）
