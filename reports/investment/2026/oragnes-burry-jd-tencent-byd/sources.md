@@ -29,3 +29,10 @@
 - Benzinga（2026-11-25 12:19 ET）：https://www.benzinga.com/markets/tech/26/11/63640169/michael-burrys-nvidia-calls-just-doubled
 - Yahoo Finance 转述：https://finance.yahoo.com/markets/options/articles/michael-burry-sells-remaining-nasdaq-100940553.html
 - 本轮仍未打开 Burry 的 Substack 原文
+
+## 2026-11-26 12 时增补
+
+- 时间线帖：https://x.com/oragnes/status/2125769825251434801 （2026-11-26 09:53:15 Asia/Shanghai），引用 https://x.com/oragnes/status/2125444347541991846
+- Investing.com（文中称转述 Bloomberg）：https://www.investing.com/news/stock-market-news/michael-burry-sells-remaining-nasdaq-100-puts-says-portfolio-is-long-5051231
+- Burry Substack 标题页（正文未打开）：https://michaeljburry.substack.com/p/portpourri-november-25-2026
+

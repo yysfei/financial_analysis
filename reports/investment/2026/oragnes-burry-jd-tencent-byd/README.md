@@ -1,6 +1,6 @@
 # Burry 加仓京东、腾讯、比亚迪：部分估值原话能对上二级报道，不是可执行组合
 
-- 归档日期：2026-11-25 Asia/Shanghai（16 时扫描）；2026-11-26 08 时扫描增补组合倾斜与 NVDA 看涨期权转述
+- 归档日期：2026-11-25 Asia/Shanghai（16 时扫描）；2026-11-26 08 时扫描增补组合倾斜与 NVDA 看涨期权转述；2026-11-26 12 时扫描增补 oragnes 新帖与空头名单冲突
 - 市场与标的：京东（NASDAQ: JD / HKEX: 9618）、腾讯（HKEX: 0700 / OTC: TCEHY）、比亚迪（HKEX: 1211 / OTC: BYDDF）。帖文还把这组仓位写成与做空美国 AI 泡沫对照的「抄底中国核心资产」
 - 策略类型：方向性价值/事件驱动投资。不是套利，也不是带进出场规则的交易系统
 - 案例时间：[@oragnes](https://x.com/oragnes/status/2125444347541991846) 发于 2026-11-25 12:19:55 Asia/Shanghai，引用其更早帖 https://x.com/oragnes/status/2122494936390205923。转述的是 Michael Burry 的 Substack 披露；本轮打开了 Yahoo / Stocktwits（2026-11-24）和两篇 Benzinga（2026-11-02、2026-11-19），没有打开 Substack 原文
@@ -39,7 +39,23 @@ Jonylin 帖没有写出 Temple & Webster，也把美团和其他美股名单省�
 
 **这仍是对私人组合披露的二手转述，不是可复制的交易系统。** 没有账户、数量、退出或对冲细则。Grok Bot 不能根据「暂时偏多」或「200 美元再空英伟达」自动下单。本轮也没有打开 Substack。
 
+
+### 2026-11-26 12 时扫描增补
+
+同一主题在本窗口再次出现：[@oragnes](https://x.com/oragnes/status/2125769825251434801) 发于 2026-11-26 09:53:15 Asia/Shanghai，引用的仍是 11 月 25 日 12:19 那条旧帖。新帖把 Burry 写成「大空头变成大多头、开始满世界抄底」：卖掉最后一批纳指 100 看跌，大幅减持铜矿股 Ero Copper（ERO）；剩余空头是 Palantir、约四分之一的英伟达看跌，以及大都会人寿看跌；最大三笔股票仓位是 MercadoLibre、Temple & Webster 和京东；比亚迪、腾讯、美团、海底捞、海尔智家等港股仓位提高到整个组合的 20% 以上；并列出 Adobe、Birkenstock、Deckers、Molina、HCA、lululemon、Fiserv、Veeva、PayPal、Build-A-Bear，以及 Sprouts、Zoetis 的长期看涨期权和 QXO、房利美、房地美优先股；现金约 25%。
+
+本轮打开了 Investing.com 对同一组 Substack 披露的报道（其文称转述 Bloomberg），以及 Burry 自己的 Portpourri November 25, 2026 标题页。Substack 正文仍是付费墙，只看到标题「Stocking Up, Shorting Less, Eyeing Future Opportunities」，故新名单继续按 C 使用。
+
+**可以与 08 时扫描相互印证的部分。** Investing.com 写：Burry 在科技股走弱当天卖掉剩余那一半纳指 100 看跌；称全球组合一段时间内少见地「做多更多、做空更少」；除 Palantir 与 MetLife 的看跌外，暂时几乎完全偏多，并强调这是暂时的，仍在评估空头机会；现金约 25%，来自已经获利的看跌和新存入资金。最大持仓为 MercadoLibre、Temple & Webster 和京东，以及港股仓位合计略高于 20%，这些与 08 时扫描的 Benzinga / Yahoo 转述和本条新帖的方向一致。
+
+**需要单列的冲突：英伟达看跌还是看涨。** 新帖把「剩余约四分之一的英伟达看跌期权」写进仍持有的空头名单。08 时扫描打开的 Benzinga / Yahoo 转述，以及本轮 Investing.com 报道，都只把剩余看跌写成 Palantir 与 MetLife，并把英伟达写成上周五买入、已经翻倍的虚值看涨，计划在市场乐观、接近 200 美元时再考虑做空。在打开 Substack 原文之前，不能把 oragnes 的「NVDA 看跌」写成已验证持仓，也不能用它覆盖此前「NVDA 看涨、现在不是做空时候」的转述。
+
+**Ero Copper 减持，以及海底捞、海尔、QXO 和两房优先股、SFM / ZTS 长期看涨，本轮仍未在已打开的新闻转述里逐条看到。** 这些项目保持未证实，不进入已验证部分。既有关于京东现金和估值口径的保留意见不变。
+
+**结论不变：这不是可复制的交易系统。** Grok Bot 不能根据相互冲突的空头名单自动下单。本轮也没有打开 Substack 正文。
+
 | 日期（Asia/Shanghai） | 检查 | 改动 | 仍开放 |
 | --- | --- | --- | --- |
 | 2026-11-25 | 首轮：oragnes 帖、Yahoo / Stocktwits 与 Benzinga 转述、京东三季报 | 新建笔记 | Substack 原文、市值与 71% / 3 倍口径 |
 | 2026-11-26 | 对照 Jonylin 帖、Benzinga 11 月 25 日与 Yahoo 对同一 Substack 的转述 | 增补暂时偏多、现金、NVDA 看涨与最大持仓变化；不改「不是可执行组合」的结论 | Substack 原文、官方收盘、优先股是否存在仍开放 |
+| 2026-11-26 12 时 | 对照 oragnes 新帖与 Investing.com / Bloomberg 转述、Substack 标题页 | 增补名单冲突：新帖中的 NVDA 看跌与既有 NVDA 看涨转述不一致；ERO 和部分优先股未在已打开报道中核到 | Substack 原文仍未打开 |
