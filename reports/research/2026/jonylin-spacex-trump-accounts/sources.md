@@ -22,3 +22,9 @@
 ## 相邻报告
 
 - [SpaceX Starmind 的 FCC 授权](../oragnes-spacex-starmind-fcc/README.md)
+
+## 2026-11-26 20 时扫描追加
+
+- https://x.com/oragnes/status/2125914217622667646 （2026-11-26 19:27:01 Asia/Shanghai）
+- 马斯克原帖：https://x.com/elonmusk/status/2125797463047258119 （2026-11-26 11:43:05 Asia/Shanghai）
+
