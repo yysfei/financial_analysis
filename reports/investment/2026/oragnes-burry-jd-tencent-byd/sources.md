@@ -22,3 +22,10 @@
 - Burry Substack 原文
 - 腾讯、比亚迪同期官方财报与官方收盘价/总市值
 - 13F 或其他监管持仓披露（无法用它证明 11 月内的加仓时点）
+
+## 2026-11-26 增补
+
+- 时间线帖：https://x.com/Jonylin007/status/2125741008264524279 （2026-11-25T23:58:45.000Z，2026-11-26 07:58:45 Asia/Shanghai）。该帖引用 https://x.com/Jonylin007/status/2116186096144953701
+- Benzinga（2026-11-25 12:19 ET）：https://www.benzinga.com/markets/tech/26/11/63640169/michael-burrys-nvidia-calls-just-doubled
+- Yahoo Finance 转述：https://finance.yahoo.com/markets/options/articles/michael-burry-sells-remaining-nasdaq-100940553.html
+- 本轮仍未打开 Burry 的 Substack 原文
