@@ -22,3 +22,13 @@
 - https://x.com/python_xxt/status/2125934317981569471 （2026-11-26T12:46:54.000Z，2026-11-26 20:46:54 Asia/Shanghai）
 - 引用的 2026-08-01 旧文：https://x.com/python_xxt/status/2083345801280192821
 - https://x.com/python_xxt/status/2125934478904500712 （2026-11-26T12:47:32.000Z，2026-11-26 20:47:32 Asia/Shanghai）
+
+## 2026-11-27 04 时扫描追加
+
+- 长文发布帖：https://x.com/python_xxt/status/2126001022531465600 （2026-11-26T17:11:57.000Z，2026-11-27 01:11:57 Asia/Shanghai）
+  - 文章标题：王炸打光，五年回到原点：BTC 为什么正在沦为“僵尸资产”？
+  - 文章链接（本轮按帖内 URL 记录，单独按文章 ID 读取时返回不存在）：https://x.com/i/article/2125998178113875968
+- 引用安全预算原帖的回复：https://x.com/python_xxt/status/2126001198239269074 （2026-11-26T17:12:39.000Z，2026-11-27 01:12:39 Asia/Shanghai）
+- CoinDesk 2026-11-26 市场稿：https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving
+- 2021-11-26 收盘转述：https://bitcoin.onl/price/2021/11/26
+- 2026-11-26 历史价转述：https://chainregistry.net/coins/bitcoin/history
