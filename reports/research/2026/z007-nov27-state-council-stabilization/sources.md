@@ -20,3 +20,5 @@
 - 韩国稳定基金扩容仍在酝酿、机构对加资有分歧，见 Korea Herald 等 11 月 26–27 日报道，不是已完成的增资决定。
 
 所有时间均为 Asia/Shanghai，除非另有注明。未观看 YouTube，未对配图做文字识别。
+
+- 20 时扫描新增：[@HenryinvestX](https://x.com/HenryinvestX/status/2126263521730289817)，2026-11-27 18:35；[@yijiangren](https://x.com/yijiangren/status/2126262486542487681)，2026-11-27 18:30。

@@ -31,3 +31,5 @@
 
 - 「梦回924」：https://x.com/z0072024/status/2126219067539517750 （2026-11-27 15:38 Asia/Shanghai）。配图未做 OCR。相关 YouTube https://youtu.be/BJ1gWo5biyI 仍未观看。
 - 中证转债收盘：https://www.cnfin.com/kx/detail/20261127/4501172_1.html ，收 433.45，+3.77%。
+
+- 20 时扫描新增：[@z0072024 收盘后仓位叙述](https://x.com/z0072024/status/2126239313046507807)，2026-11-27 16:58 Asia/Shanghai。

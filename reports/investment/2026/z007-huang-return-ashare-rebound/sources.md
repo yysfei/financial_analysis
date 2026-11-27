@@ -68,3 +68,5 @@
 - 盘中板块评论：https://x.com/z0072024/status/2126171327195496661 （2026-11-27 12:28 Asia/Shanghai）
 - 「奇迹日 / 追高必死」：https://x.com/z0072024/status/2126189252853784744 （13:39）
 - 收盘与政策来源并入 [国常会稳市报告 sources.md](../../../research/2026/z007-nov27-state-council-stabilization/sources.md)。
+
+- 20 时扫描新增：[@z0072024 收盘后长帖](https://x.com/z0072024/status/2126239313046507807)，2026-11-27 16:58 Asia/Shanghai；[YouTube《中国股市大奇迹日》](https://youtu.be/HxJC7-Zi8Cw?si=96nOCE3S9UAMKPSw)，本轮未观看。

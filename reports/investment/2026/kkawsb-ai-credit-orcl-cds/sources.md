@@ -16,3 +16,5 @@
 - 甲骨文、CoreWeave、OpenAI 的官方债务、评级、积压订单和财报文件
 - 贝尔斯登 2008 年 1 月 CDS 的原始数据序列
 - CoreWeave 2026-11-24 官方收盘价
+
+- 20 时扫描交叉：[@Jonylin007](https://x.com/Jonylin007/status/2126281754486947987)，以及 [Groundbreaker 文章核验](../../research/2026/jonylin-burry-groundbreaker-ai-debt/README.md)。
