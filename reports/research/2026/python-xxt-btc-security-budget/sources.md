@@ -32,3 +32,9 @@
 - CoinDesk 2026-11-26 市场稿：https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving
 - 2021-11-26 收盘转述：https://bitcoin.onl/price/2021/11/26
 - 2026-11-26 历史价转述：https://chainregistry.net/coins/bitcoin/history
+
+## 2026-11-27 16 时扫描追加
+
+- 看空口径补丁：https://x.com/python_xxt/status/2126173131169776111 （2026-11-27 12:35 Asia/Shanghai）
+- 跨境清算与技术替代：https://x.com/python_xxt/status/2126189989688131761 （13:42）
+- 两条规则与稀缺性判断：https://x.com/python_xxt/status/2126191575005057348 （13:49）；相近文字另见 https://x.com/python_xxt/status/2126190512386527676

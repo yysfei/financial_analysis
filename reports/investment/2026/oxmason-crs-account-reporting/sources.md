@@ -16,3 +16,8 @@
 - Wise、汇丰、恒生、众安、iFAST、富途、长桥、IBKR、嘉信、币安、OKX 各自的申报说明
 
 上述材料若在以后核对，应更新本报告，而不是把作者阈值直接当成官方规则。
+
+## 2026-11-27 16 时扫描追加
+
+- 问答帖：https://x.com/0xmason/status/2126224758429581536 （2026-11-27 16:01 Asia/Shanghai）。本次阅读全文。
+- 仍未打开各机构官方 CRS / 报税说明。相邻新报告：[Lloyds Classic 开户经验](../oxmason-lloyds-classic-uk-account/README.md)。

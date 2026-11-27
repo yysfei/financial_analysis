@@ -84,3 +84,9 @@
 ## 去重
 
 这是既有报告 `waveking-ai-prompt-trading-desk` 的实质更新，不新开目录。同窗口其它宣传（交易所返佣、Meme 工具邀请等）不并入本更新。
+
+## 2026-11-27 16 时扫描追加
+
+- 长文入口：https://x.com/waveking1314/status/2126171713356673187 （2026-11-27 12:30 Asia/Shanghai）
+- 正文：https://x.com/i/article/2126171439120224256 ，本次阅读全文。
+- SimpleBench 费用、Gemini 编码基准分数和第三方评测未在本轮打开原始页面，按长文记录。
