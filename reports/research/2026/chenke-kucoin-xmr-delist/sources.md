@@ -23,3 +23,4 @@
 ## 相邻但不合并的既有报告
 
 - [灰度 ZECX 2 倍 Zcash](../../investment/2026/chenke-grayscale-zecx-2x-zcash/README.md)
+- [@chenke20266 门罗与 ZEC 对照](https://x.com/chenke20266/status/2126325964712095936)，2026-11-27 22:43:09 Asia/Shanghai。00 时扫描阅读全文。当日价格未打开官方行情页。
