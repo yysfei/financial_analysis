@@ -72,3 +72,13 @@ Yahoo Finance 页面还显示 QQQ、TQQQ 的盘后价格。本报告的触发判
 | SPIVA U.S. Year-End 2025，https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2025.pdf | 2026-11-22 检索到 Report 1a 摘录，数据截至 2025-12-31 | All Large-Cap Funds 对标普 500：15 年落后 89.93%，20 年落后 92.89% | 1 年、10 年两列本轮没有逐项复核。作者未写截止日，不能把 9.5% / 7.4% 写成与这张表精确相同 | C（检索到的表） |
 
 算术只由上表字段或作者写出的 14%、44.36%、400 倍做：1.14^10 = 3.707221，1.14^15 = 7.137938；2010-02-09 至 2026-10-31 为 6,108 天，6,108 / 365.25 = 16.7228 年，1.4102^16.7228 = 313.61；1.4436^16 = 355.75；400^(1/16) − 1 = 45.42%。等级 B。标普“成立以来 11%”没有对应的官方序列计算，保持不精确。
+
+## 2026-11-28 追加
+
+| 来源 | 访问方式 | 用到的内容 | 不用它证明的事情 | 等级 |
+| --- | --- | --- | --- | --- |
+| https://x.com/Jonylin007/status/2126458461932105863 | 2026-11-28 08 时扫描时间线，并打开全文 | 2026-11-28 07:29:39 Asia/Shanghai。个股恐惧与波动率讨论，引用 10 月 30 日框架长文 | 不提供新的仓位公式或已审计业绩 | A |
+| https://x.com/Jonylin007/status/2116186096144953701 与 https://x.com/i/article/2116182379903524864 | 本轮再次打开全文 | 同一篇框架与社群介绍长文，无新的公开规则 | 不改写既有 TQQQ 核验 | A |
+| https://www.proshares.com/our-etfs/leveraged-and-inverse/TQQQ | 2026-11-28 再次打开 | Month-End as of 2026-10-31：成立以来 NAV 41.02%、市场价格 41.03%；1 个月 NAV −20.51%。页面另有一块与 2026-09-30 事实表一致的成立以来 NAV 43.23%、市场价格 43.24%。净费用比率展示 0.78% | 43.23% 仍不是原文 44.36%，也不能外推未来 | A |
+| https://www.proshares.com/globalassets/proshares/fact-sheet/prosharesfactsheettqqq.pdf | 2026-11-28 打开 | As of 2026-09-30，成立以来 NAV 43.23%、市场价格 43.24% | 不是 44.36%，也不能证明 400 倍 | A |
+| CNBC https://www.cnbc.com/2026/10/29/alphabet-google-microsoft-msft-shares-today-earnings.html ；AP https://apnews.com/article/stocks-markets-ai-oil-fed-1b5c71d31b4ce1e46b0db47b33141f6b | 2026-11-28 检索并阅读摘要与报道导语 | Alphabet 2026-10-29 下跌约 12.6%–13%，为上市以来最差单日 | 不能补上 QQQ/TQQQ 仓位规则，本轮未打开交易所官方收盘文件 | C |
