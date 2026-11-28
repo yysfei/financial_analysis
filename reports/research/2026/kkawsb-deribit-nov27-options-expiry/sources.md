@@ -23,3 +23,9 @@
 
 - [破翅蝶式比特币期权](../../investment/2026/soberoption-broken-wing-btc-butterfly/README.md)
 - [美国比特币现货 ETF 11 月净流出](../oragnes-btc-etf-nov-outflow/README.md)
+
+## 2026-11-28 16 时扫描追加
+
+- [@chenke20266 周六帖](https://x.com/chenke20266/status/2126589509504749625)，2026-11-28 16:10:23 Asia/Shanghai。本次阅读全文。
+- 二级网页对 Deribit BTC-28NOV26 日度到期最大痛点约 60,500 美元的转述，例如 https://www.optionly.com/options/btc/28nov26 。本次阅读检索摘要，未打开 Deribit 官方仪表盘。
+
