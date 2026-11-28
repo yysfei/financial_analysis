@@ -1,0 +1,19 @@
+# 来源
+
+- [@oragnes 09:08 帖](https://x.com/oragnes/status/2126483427323191350)，2026-11-28 09:08:51 Asia/Shanghai。引用作者 2026-11-27 09:00 长文 <https://x.com/oragnes/status/2126118811917324713>。
+- [@AYi_AInotes 关于 Aaronson 传闻的长文](https://x.com/AYi_AInotes/status/2126481622644019263) 及其回复 <https://x.com/AYi_AInotes/status/2126481627870294353>，2026-11-28 09:01 Asia/Shanghai。
+- [@oragnes 引用 QwQiao](https://x.com/oragnes/status/2126518913093767325)，2026-11-28 11:29:52 Asia/Shanghai；被引用原帖 <https://x.com/QwQiao/status/2126360634656715189>。
+- [@oragnes 引用 Chamath](https://x.com/oragnes/status/2126526928953962772)，2026-11-28 12:01:43 Asia/Shanghai；Chamath 原文卡片指向 <https://research.socialcapital.com/p/will-bitcoin-inevitably-go-to-zero>，标注 Nov 27, 2026。本次打开该页可见部分。
+- Anthropic《Discovering cryptographic weaknesses with Claude》：<https://www.anthropic.com/research/discovering-cryptographic-weaknesses>，标注 2026-07-28。本次打开。
+- Scott Aaronson《Every call》：<https://scottaaronson.blog/?p=10387>，标注 Friday, November 27th, 2026, 2:01 pm。本次打开。
+- The Block 对 K33 的报道：<https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549>，2026-11-27。本次打开。
+- MarketAlleys 2026-11-27 收盘记录中的比特币价格，见同日收盘综述页，只用于说明当日有下跌，不用于归因。
+
+## 本轮未访问
+
+- Chamath 文章对付费读者的完整附录（若有被截断部分）。
+- Alpöge / Lean 证明仓库的逐条复核，以及数学期刊的正式审稿结论。
+- Cassie Heart 所公布技术方案哈希的独立验证，以及 Ledger CTO 原话全文。
+- 比特币 11 月 27 日盘中分时与链上异常的完整对照。
+
+所有时间均为 Asia/Shanghai，除非另注明。
