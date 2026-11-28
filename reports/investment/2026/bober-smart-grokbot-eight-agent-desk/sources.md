@@ -29,3 +29,10 @@
 
 - [Grok Bot 全天自动交易 Meme 币](../linda-grokbot-meme-intraday/README.md)：同样是 Grok Bot 自动交易加密资产的宣传，作者、规则和数字均不同，不合并。
 - [0DTE 新闻时差与 ApeWire](../mm-options-nvda-0dte-newswire-latency/README.md)、[NVDA 125 美元抄底与 ARK 减持](../komereji-mmoptions-nvda-125-dip-ark/README.md)：讨论英伟达新闻或价格，但不采用本篇的八代理成绩，不合并。
+
+## 2026-11-29 更新打开的材料
+
+- 更新帖：https://x.com/Bober_smart/status/2126738605775130704 （2026-11-28 18:02:51 UTC，2026-11-29 02:02:51 Asia/Shanghai）。正文与 note_post 全文已读。附件为视频 https://x.com/Bober_smart/status/2126738605775130704/video/1 ，本轮未逐帧核验，记为 D。该帖再次引用 2026-08-24 指南帖 https://x.com/Bober_smart/status/2091901718061531571 。
+- 抓取时更新帖 public_metrics：收藏 54、曝光 1,811、喜欢 52、回复 17、转发 4、引用 0。撰写时未再次刷新。
+- 由 4,380 ÷ 65 得到约 67.38 倍本金，以及 79 + 41 = 120 与 138 笔成交不一致，均为本笔记算术，不是作者提供的对账单。
+- 本轮没有打开该视频中的钱包、代币、成交或净值数字，也没有检索到可核对外的交易哈希。
