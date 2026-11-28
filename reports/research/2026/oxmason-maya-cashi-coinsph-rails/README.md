@@ -71,3 +71,9 @@
 | 2026-11-26 | 打开 Coins.ph 官方声明和原帖；检索 Maya 充值页与帮助中心转述；未打开前一帖全文，未打款 | 新建笔记 | Maya/Cashi 是否维护、前一帖完整步骤、帮助中心原文逐句核对 |
 
 来源与证据边界见 [sources.md](sources.md)。
+
+# 2026-11-28 20 时更新：作者仍称 Cashi 停充，无新的官方公告
+
+本更新写入同一目录，不新开报告。没有充值、提币或连接钱包。
+
+[@0xmason](https://x.com/0xmason/status/2126602497120690584) 于 2026-11-28 17:02:00 Asia/Shanghai 再次写到：Maya 刚跑通，Cashi 就停充。这与 11 月 26 日原帖的个人实测方向一致。本轮仍未核到 Maya 或 Cashi 的官方维护或下线公告，因此不能把个人复述升级成产品已经关停。同帖关于工行卡 C2C 冻卡、Neverless 和 Coinbase Wallet 的陈述，已补入 [众安卡经 Neverless 买 U](../oxmason-za-neverless-usdt-onramp/README.md) 的 20 时更新，本页不重复展开。既有结论保留。

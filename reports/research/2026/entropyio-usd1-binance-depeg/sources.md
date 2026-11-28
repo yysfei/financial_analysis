@@ -16,3 +16,7 @@
 - 写稿时刻的 USD1 实时报价。
 
 所有时间均为 Asia/Shanghai，除非另注明。
+
+- 2026-11-28 20 时扫描补充：[@yijiangren 转发](https://x.com/yijiangren/status/2126628391759888573)，2026-11-28 18:44:54 Asia/Shanghai。转发 [@luxiong_Gate](https://x.com/luxiong_Gate/status/2126605654840475952)。本次阅读转发全文。
+- Gate 公告：[Gate 关于 USD1 市场异动的处理公告](https://www.gate.com/zh/announcements/article/103038)，2026-11-28 17:08 Asia/Shanghai。本次打开。核对 15 时左右脱锚、穿仓损失由平台承担、提现正常，以及将调整 USD1 保证金折扣率。
+- Gate 新闻稿：[Gate 将承担 11 月 28 日 USD1 脱锚所造成的所有强制平仓亏损](https://www.gate.com/zh/news/detail/gate-to-cover-all-liquidation-losses-from-usd1-depegging-on-nov-28-25925745)。本次打开，要点与公告一致。

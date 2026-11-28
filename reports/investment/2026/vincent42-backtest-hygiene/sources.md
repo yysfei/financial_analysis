@@ -22,3 +22,5 @@
 - 前瞻偏差再说明：https://x.com/Vincent42_biu/status/2126537042352099689 ，2026-11-28 12:41:54 Asia/Shanghai。本次阅读全文。
 - 交易成本示例：https://x.com/Vincent42_biu/status/2126551752963149878 ，2026-11-28 13:40:21 Asia/Shanghai。本次阅读全文。未复算夏普数字。
 
+
+- 2026-11-28 20 时扫描补充：[@Vincent42_biu 关于过拟合 / 把同一段历史改过头](https://x.com/Vincent42_biu/status/2126612649643585689)，2026-11-28 17:42:20 Asia/Shanghai（09:42:20 UTC）。本次阅读全文。
