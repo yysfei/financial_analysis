@@ -1,0 +1,14 @@
+# 来源
+
+- [@0xmason 原帖](https://x.com/0xmason/status/2126694855288176921)，2026-11-28 23:09:00 Asia/Shanghai（15:09:00 UTC）。本次阅读全文，并看到配图，但未对截图做完整 OCR，也不把配图转写成操作步骤。
+- StarryBlu 官方卡片页：<https://www.starryblu.com/en/starrycard>。本次打开。核对页面上展示的新加坡主要支付机构牌照号 PS20200501，以及香港、澳大利亚渠道牌照编号。
+- 既有笔记：[众安卡经 Neverless 买 U](../oxmason-za-neverless-usdt-onramp/README.md)、[Maya / Cashi / coins.ph 入金路径](../oxmason-maya-cashi-coinsph-rails/README.md)、[CRS 账户申报](../../investment/2026/oxmason-crs-account-reporting/README.md)。
+
+## 本轮未访问
+
+- 新加坡金融管理局和香港相关登记册中的牌照原文。
+- StarryBlu 官方用户协议、费率表、开卡与出金帮助页。
+- Coinbase Wallet 官方关于入金、美元余额和提现的说明。
+- 作者所称「凌晨到账」的银行或平台回单。
+
+所有时间均为 Asia/Shanghai，除非另有注明。

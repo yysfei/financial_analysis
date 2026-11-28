@@ -1,6 +1,6 @@
 # 众安卡经 Neverless 买 U：费用结构可对官方定价，不是已验证入金通道
 
-- 最近更新：2026-11-28 Asia/Shanghai（20 时扫描）：作者称又跑通 Neverless 刷卡和 Coinbase Wallet 美元户，并转述工行卡 C2C 后被冻卡；Cashi 仍被写成停充。均未经独立核实
+- 最近更新：2026-11-29 Asia/Shanghai（00 时扫描）：同一作者称经 StarryBlu 用转数快入金、再提到 Coinbase Wallet，不必先开到卡；开卡会员近期报错。详见新笔记，不在此重复展开。20 时关于 Neverless 与冻卡的补充仍有效，且仍未经独立核实
 - 归档日期：2026-11-28 Asia/Shanghai（00 时扫描）
 - 市场与标的：香港众安银行（ZA Bank）借记卡或信用卡，经 Neverless 应用买入美元稳定币。不是可交易的投资策略
 - 策略类型：跨境现金与加密资产入金路径的费用核验。不是套利，也不是开户或转账教程
@@ -47,3 +47,7 @@
 **C2C 买 700U 后冻卡、民警上门，只是二手陈述。** 原帖写的是「群里兄弟」，本轮没有独立证据，也不能据此判断是赃款流入、银行风控还是其他原因。它至多提醒：C2C 买稳定币可能把付款卡暴露在对方账户的风险里。这不是可执行建议，更不能理解成「只要改走 Neverless 或 Coinbase 就一定安全」。
 
 Maya 刚跑通随后 Cashi 停充，与 11 月 26 日已写入 [Maya / Cashi / Coins.ph 路径](../oxmason-maya-cashi-coinsph-rails/README.md) 的个人实测方向一致。本轮仍未核到 Cashi 停充的官方公告。既有结论保留：这些都不是已验证入金通道，不能自动开户、转账或连接钱包，也不提供绕过审核的步骤。
+
+## 00 时扫描补充：StarryBlu 路径另见新笔记
+
+[@0xmason](https://x.com/0xmason/status/2126694855288176921) 于 2026-11-28 23:09:00 Asia/Shanghai 写：StarryBlu 开卡要会员，近期即使交了会员也因「政策调整」开不了；但转数快入金、提现打 Coinbase Wallet、不碰卡，称凌晨实测到账。这与 20 时扫描里「Coinbase Wallet 美元户跑通了」是同一作者的新通道名称，细节和牌照核验见 [StarryBlu：转数快到 Coinbase Wallet](../oxmason-starryblu-fps-coinbase/README.md)。本页关于 Neverless 费用结构的既有结论保留。
