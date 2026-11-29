@@ -11,3 +11,7 @@
 - 2026-11-28 20 时扫描补充：[@0xmason 新帖](https://x.com/0xmason/status/2126602497120690584)，2026-11-28 17:02:00 Asia/Shanghai（09:02:00 UTC）。本次阅读全文。引用 https://x.com/i/article/2126527141168717824 ，本轮未打开该长文全文，也未把配图转写成步骤。
 
 - 2026-11-29 00 时扫描补充：[@0xmason](https://x.com/0xmason/status/2126694855288176921)，2026-11-28 23:09:00 Asia/Shanghai。StarryBlu 细节见新笔记 [StarryBlu：转数快到 Coinbase Wallet](../oxmason-starryblu-fps-coinbase/sources.md)，本页不重复展开。
+
+## 2026-11-29 20 时补充
+
+- [@0xmason 2026-11-29 20:00:04 Asia/Shanghai](https://x.com/0xmason/status/2127009695982649472)。关闭与资格限制的核验见 StarryBlu 笔记，不在此重复展开。

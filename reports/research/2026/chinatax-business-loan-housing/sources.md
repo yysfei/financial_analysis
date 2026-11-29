@@ -17,3 +17,8 @@
 ## 相邻但不合并的既有报告
 
 - [公募基金取消企业所得税免税传闻](../chinatax-mutual-fund-cit-exemption-rumor/README.md)
+
+## 2026-11-29 20 时补充
+
+- [@ChinaTaxTruth 2026-11-29 19:43:03 Asia/Shanghai](https://x.com/ChinaTaxTruth/status/2127005415879954768)。引用 11 月 27 日原帖，并讨论深圳。
+- [界面新闻 2021-08-09：《超 21 亿经营贷违规流入楼市，深圳终于严打炒房》](https://www.jiemian.com/article/6461115.html)。本轮打开，记录联合调查组当时已发现违规流入房地产的经营贷 21.55 亿元，以及「深房理」相关问题贷款 10.64 亿元（其中经营贷 3.80 亿元）。未打开监管部门原件。

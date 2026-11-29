@@ -1,6 +1,6 @@
 # 众安卡经 Neverless 买 U：费用结构可对官方定价，不是已验证入金通道
 
-- 最近更新：2026-11-29 Asia/Shanghai（00 时扫描）：同一作者称经 StarryBlu 用转数快入金、再提到 Coinbase Wallet，不必先开到卡；开卡会员近期报错。详见新笔记，不在此重复展开。20 时关于 Neverless 与冻卡的补充仍有效，且仍未经独立核实
+- 最近更新：2026-11-29 Asia/Shanghai（20 时扫描）：同一作者称 StarryBlu 已对国人关门，Coinbase Wallet 美元户新开户只给美国人，已开账户仍能用，没有美国账户就只剩 Neverless 刷卡。关闭与资格限制未用官方页确认。Neverless 公开费率与小额自述的既有结论不改，仍不是已验证常用通道。详见 StarryBlu 笔记的 20 时更新
 - 归档日期：2026-11-28 Asia/Shanghai（00 时扫描）
 - 市场与标的：香港众安银行（ZA Bank）借记卡或信用卡，经 Neverless 应用买入美元稳定币。不是可交易的投资策略
 - 策略类型：跨境现金与加密资产入金路径的费用核验。不是套利，也不是开户或转账教程
@@ -51,3 +51,8 @@ Maya 刚跑通随后 Cashi 停充，与 11 月 26 日已写入 [Maya / Cashi / C
 ## 00 时扫描补充：StarryBlu 路径另见新笔记
 
 [@0xmason](https://x.com/0xmason/status/2126694855288176921) 于 2026-11-28 23:09:00 Asia/Shanghai 写：StarryBlu 开卡要会员，近期即使交了会员也因「政策调整」开不了；但转数快入金、提现打 Coinbase Wallet、不碰卡，称凌晨实测到账。这与 20 时扫描里「Coinbase Wallet 美元户跑通了」是同一作者的新通道名称，细节和牌照核验见 [StarryBlu：转数快到 Coinbase Wallet](../oxmason-starryblu-fps-coinbase/README.md)。本页关于 Neverless 费用结构的既有结论保留。
+
+## 20 时扫描补充：作者把 Neverless 写成「只剩的刷卡路径」
+
+[@0xmason](https://x.com/0xmason/status/2127009695982649472) 于 2026-11-29 20:00:04 Asia/Shanghai 写：StarryBlu 不再对国人开放，Coinbase Wallet 美元户新开户只给美国人，已开好的还能用；什么都没有就只剩 Neverless 刷卡。关闭和开户资格的核验见 [StarryBlu：转数快到 Coinbase Wallet](../oxmason-starryblu-fps-coinbase/README.md) 的 20 时更新。本页关于 Neverless 官方定价和众安 1.95% 手续费的既有结论保留：费用结构可对公开材料，但通道是否仍可申请、会不会被封，仍然没有独立账单。不能自动开户、转账或连接钱包。
+
