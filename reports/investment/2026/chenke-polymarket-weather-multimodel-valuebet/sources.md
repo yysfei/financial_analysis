@@ -75,3 +75,7 @@ def bucket_prob(values, lo, hi): k = sum(1 for v in values if lo <= v < hi); ret
 
 - https://x.com/chenke20266/status/2126556575922106758 ，2026-11-28 13:59:31 Asia/Shanghai。本次阅读全文。再次引用 11 月 23 日天气原文。配图未转写为账单。
 
+## 2026-11-30 00 时扫描追加
+
+- https://x.com/chenke20266/status/2127067714544132498 （2026-11-29 15:50:36 UTC，23:50:36 Asia/Shanghai）。文章 https://x.com/i/article/2127060520964702208 经由 X 接口阅读全文。天气、观测套利和 23:30 状态表写入本篇；电竞模块见新笔记。
+

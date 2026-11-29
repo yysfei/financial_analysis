@@ -17,3 +17,11 @@
 - 比特币 11 月 27 日盘中分时与链上异常的完整对照。
 
 所有时间均为 Asia/Shanghai，除非另注明。
+
+## 2026-11-30 00 时扫描追加
+
+- [@oragnes 23:19 帖](https://x.com/oragnes/status/2127059778807759070)，2026-11-29 15:19:04 UTC，23:19:04 Asia/Shanghai。配图 https://pbs.twimg.com/media/HYTVhjjbAAAWFLo.png ，OCR 转写。
+- [@entropyIO 转发](https://x.com/entropyIO/status/2127059395586801748)，2026-11-29 15:17:33 UTC，23:17:33 Asia/Shanghai；被转发快讯给出 https://cirg.org/ 。
+- CIRG 官网：https://cirg.org/ 。本次打开，成员名单与「Forthcoming statement」取自该页。
+- Coinbase 博客，Nov 28, 2026：https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets 。本次打开。
+
