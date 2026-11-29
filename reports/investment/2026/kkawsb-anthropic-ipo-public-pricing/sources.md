@@ -25,3 +25,10 @@
 - 对七名联创各卖 3,378,378 股的招股书转述，例如 https://cellcog.ai/blog/anthropic-founders-ipo-share-sale/ 、https://leverageshares.com/us/anthropic-stock-news/anthropic-co-founders/ ；本轮未把这些页当作 A 级摘录
 - https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks
 - https://safeguards.anthropic.com/2026/siren/
+
+## 2026-11-29 16 时扫描补充
+
+- 新帖：https://x.com/KKaWSB/status/2126918458709512296 （2026-11-29 13:57:31 Asia/Shanghai，05:57:31 UTC）。本次阅读全文。
+- CNBC，2026-11-18：https://www.cnbc.com/2026/11/18/jaan-tallinn-anthropic-ipo-series-a-investment.html
+- Forbes / Forbes Middle East 等对 Tallinn 持股和身价的估计为媒体估算，口径并不统一，本轮未把它提升为公司确认的受益所有权。
+

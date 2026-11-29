@@ -15,3 +15,13 @@
 - 帕劳国内关于数字居留项目的政府立法或监管原文（文档提到相关制度，本轮未打开法条）。
 
 所有时间均为 Asia/Shanghai，除非另有注明。
+
+## 2026-11-29 16 时扫描补充
+
+- [@0xmason](https://x.com/0xmason/status/2126949029992952292) （2026-11-29 15:59:00 Asia/Shanghai，07:59:00 UTC）。本次阅读全文和配图。
+- 帕劳政府 Digital Residency Office：https://www.palaugov.pw/dro/ （确认 RNS.ID 为授权服务商）
+- PR Newswire，2022-01 项目启动：https://www.prnewswire.com/news-releases/root-name-system-rns-digital-residency-program-launched-via-collaboration-between-republic-of-palau-and-cryptic-labs-301464532.html
+- PR Newswire，2022-02-01 Tim Draper 仪式：https://www.prnewswire.com/news-releases/republic-of-palau-president-surangel-whipps-jr-inaugurates-tim-draper-as-founding-digital-resident-301480741.html
+- Stamped Nomad 价目整理（文内标注最近核对 2026-09-23）：https://www.stampednomad.com/visas/palau-digital-residency-program
+- RNS.ID 首页：https://rns.id/ （含营销性 KYC 表述；现行价格仍以结账页为准，本轮未打开实时结账）
+
