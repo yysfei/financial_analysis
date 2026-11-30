@@ -33,3 +33,13 @@
 - CIRG 官网与声明页本次再次打开：https://cirg.org/ 、https://cirg.org/statements/1/ 。声明仍未发布。
 - Adam Back 近日帖文本次有打开，但未核到与转述逐字对应的单帖；马斯克原话未独立打开。
 
+
+
+## 2026-11-30 12 时扫描追加
+
+- [@BiteyeCN 12:12 帖](https://x.com/BiteyeCN/status/2127254371255877671)，2026-11-30 04:12:19 UTC，12:12:19 Asia/Shanghai。引用 https://x.com/franzbruckhoff/status/2126472666718613584 。正文全文已读。
+- [@oragnes 08:59 帖](https://x.com/oragnes/status/2127205871512113350)，2026-11-30 00:59:35 UTC，08:59:35 Asia/Shanghai；以及后续 https://x.com/oragnes/status/2127213562615767545 ，09:30:09 Asia/Shanghai。
+- [@TinkerBofe 11:27 帖](https://x.com/TinkerBofe/status/2127242969044709556)，2026-11-30 03:27:00 UTC，11:27:00 Asia/Shanghai。
+- Anthropic 提交 https://github.com/anthropics/formal-math/commit/918c8e2778aee18b0283dc5a33ed39ab3cd63a96 ，本次打开，时间为 2026-11-23T20:04:44Z。
+- OpenAI 预印本路径 https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md ，本次打开该页但未抽出正文。
+- CIRG 官网本轮未再次打开；上一轮 08 时扫描时声明仍未发布。

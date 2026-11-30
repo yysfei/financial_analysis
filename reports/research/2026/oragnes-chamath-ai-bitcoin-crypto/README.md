@@ -1,7 +1,7 @@
 # AI 会不会破解比特币密码学：传闻、论文和澄清需要分开看
 
 - 归档日期：2026-11-28 Asia/Shanghai（12 时扫描）
-- 最近更新：2026-11-30 Asia/Shanghai（08 时扫描）：Steve Weis 本人澄清 CIRG 是独立组织、不是 Anthropic 的，发帖不应被当成宣布或故意含糊。本轮再打开官网，声明页仍未发布。原结论不变
+- 最近更新：2026-11-30 Asia/Shanghai（12 时扫描）：OpenAI 与 Anthropic 在 11 月 23 日公开了 VP ≠ VNP 的论文和形式化证明仓库。这是代数复杂度上的分离主张，不是已验证的 RSA-2048 实战破解。CIRG 声明页上一轮仍未发布，本轮未再打开官网。原结论不变
 - 市场与标的：比特币所使用的椭圆曲线签名（ECDSA / Schnorr，secp256k1），以及更广义的公钥密码学。不是某个交易所产品的交易系统
 - 策略类型：加密资产安全与宏观叙事核验。不是套利，也不是可执行的做多或做空规则
 - 案例时间：本窗口内 [@oragnes](https://x.com/oragnes/status/2126483427323191350) 2026-11-28 09:08:51、[@AYi_AInotes](https://x.com/AYi_AInotes/status/2126481622644019263) 09:01:41、[@oragnes](https://x.com/oragnes/status/2126518913093767325) 11:29:52 引用 [@QwQiao](https://x.com/QwQiao/status/2126360634656715189)，以及 [@oragnes](https://x.com/oragnes/status/2126526928953962772) 12:01:43 引用 Chamath 长文。09:08 一则还引用了作者 11 月 27 日 09:00 的更早长文
@@ -62,3 +62,18 @@ Weis 还转发过一条称引述 Dan Boneh 的内容：Until we learn something 
 
 因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不变。应继续等待 CIRG 真正发布的声明，而不是把转述或占位页当成已经披露的事件。不能连接钱包或自动下单。
 
+
+
+## 2026-11-30 12 时扫描更新
+
+本更新写入同一目录，不新开报告。访问时间均为 2026-11-30 Asia/Shanghai。原结论仍然成立：没有公开证据表明比特币或其他主流链的签名方案已被攻破；CIRG 上线也不等于已经披露破解。本节只补充本窗口内对 RSA-2048 传闻的新转述，以及本次打开的 VP ≠ VNP 仓库记录。没有下单，也没有连接钱包。
+
+本窗口内，[@BiteyeCN](https://x.com/BiteyeCN/status/2127254371255877671) 在 2026-11-30 12:12:19、[@oragnes](https://x.com/oragnes/status/2127205871512113350) 在 08:59:35 及其后续 [@oragnes](https://x.com/oragnes/status/2127213562615767545) 在 09:30:09、以及 [@TinkerBofe](https://x.com/TinkerBofe/status/2127242969044709556) 在 11:27:00，继续讨论「顶尖实验室可能已破解 RSA-2048」。Biteye 引用了 @franzbruckhoff 11 月 28 日的长帖。这些帖把马斯克「从多人处听说」和 CIRG 成立再次并置，但没有提供比 08 时扫描更新的 CIRG 声明。
+
+**11 月 23 日确实出现了 VP ≠ VNP 的公开主张，但这不是 RSA-2048 已被实战破解。** 本次打开 Anthropic 仓库 [anthropics/formal-math](https://github.com/anthropics/formal-math) 的提交 `918c8e2778aee18b0283dc5a33ed39ab3cd63a96`：说明为「vp-vnp: VP != VNP, paper and Lean proof」，作者 steinke-ant，时间为 2026-11-23T20:04:44Z，并包含大量 Lean 文件（A）。OpenAI 仓库路径 `openai/math` 下存在目录名 `VP-and-VNP-are-different-November-23-2026` 的预印本页面，本次打开该 GitHub 页时正文没有抽出，故不把 OpenAI 文稿的具体定理写成已读原文（C/D）。VP 与 VNP 是代数电路复杂度里的问题类，常见理解是它接近「P vs NP」在代数计算中的对应物。Biteye 写：两家公司此次尝试证明的是某些问题无法被高效求解，并没有找到破解密码的计算捷径。就「这不是一份实用的分解算法」这一点，与已打开的提交说明并不冲突。本轮没有审查 Lean 证明是否被学术界接受，也不把仓库的存在写成「P ≠ NP 已被证明」（D）。
+
+**比特币不使用 RSA，这一区分再次出现，且与既有结论一致。** Biteye 引用的 @franzbruckhoff 长帖写：比特币使用 secp256k1 椭圆曲线加 SHA-256，RSA 被破解不会直接推出私钥失守；AES、Signal 等也不因此自动失效。oragnes 09:30 的跟进同样把银行、证书和代码签名列为 RSA 情景下的受冲击领域，并再次写明比特币和以太坊主流账户签名使用椭圆曲线。这些层次在原报告和 00 时、08 时更新里已经写过，本轮没有新的链上失窃或协议破裂证据。
+
+**若干概率和研讨会细节本轮没有独立核对。** Biteye 转述斯坦福应用数学博士 Fred Krueger（@dotkrueger）认为，未来十年内 AI 解决 P vs NP 的概率约为 15%，即使成功也有九成概率是证明 P ≠ NP。本轮没有打开 Krueger 原帖，记为 C。oragnes 写到 11 月 16–17 日 MIT CSAIL 闭门研讨会日程曾出现解读 Anthropic 成果的讨论，本轮没有打开该日程原件（D）。CIRG 声明页在 08 时扫描时仍为「尚未发布」；本轮没有再次打开 https://cirg.org/ ，不把「此时此刻仍未发布」写成新的 A 级复核，但本窗口也没有出现与官方声明矛盾的新材料。
+
+因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不变。VP ≠ VNP 的公开仓库值得跟踪，但不能把它翻译成「银行或比特币已经被破解」。不能连接钱包或自动下单。
