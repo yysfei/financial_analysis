@@ -1,7 +1,7 @@
 # AI 会不会破解比特币密码学：传闻、论文和澄清需要分开看
 
 - 归档日期：2026-11-28 Asia/Shanghai（12 时扫描）
-- 最近更新：2026-11-30 Asia/Shanghai（12 时扫描）：OpenAI 与 Anthropic 在 11 月 23 日公开了 VP ≠ VNP 的论文和形式化证明仓库。这是代数复杂度上的分离主张，不是已验证的 RSA-2048 实战破解。CIRG 声明页上一轮仍未发布，本轮未再打开官网。原结论不变
+- 最近更新：2026-12-01 Asia/Shanghai（00 时扫描）：密码学家 Nadim Kobeissi 称已拿到 Anthropic 拟于本周公布的密码分析论文，认为结果重要、不涉及 RSA，且不认为会冲击当前部署的比特币或以太坊。流传题目指向格上的量子算法，The Block 称其 SHA3-256 与 Kobeissi 公布的标题哈希一致。论文本身本轮仍未发布。原结论不变
 - 市场与标的：比特币所使用的椭圆曲线签名（ECDSA / Schnorr，secp256k1），以及更广义的公钥密码学。不是某个交易所产品的交易系统
 - 策略类型：加密资产安全与宏观叙事核验。不是套利，也不是可执行的做多或做空规则
 - 案例时间：本窗口内 [@oragnes](https://x.com/oragnes/status/2126483427323191350) 2026-11-28 09:08:51、[@AYi_AInotes](https://x.com/AYi_AInotes/status/2126481622644019263) 09:01:41、[@oragnes](https://x.com/oragnes/status/2126518913093767325) 11:29:52 引用 [@QwQiao](https://x.com/QwQiao/status/2126360634656715189)，以及 [@oragnes](https://x.com/oragnes/status/2126526928953962772) 12:01:43 引用 Chamath 长文。09:08 一则还引用了作者 11 月 27 日 09:00 的更早长文
@@ -77,3 +77,14 @@ Weis 还转发过一条称引述 Dan Boneh 的内容：Until we learn something 
 **若干概率和研讨会细节本轮没有独立核对。** Biteye 转述斯坦福应用数学博士 Fred Krueger（@dotkrueger）认为，未来十年内 AI 解决 P vs NP 的概率约为 15%，即使成功也有九成概率是证明 P ≠ NP。本轮没有打开 Krueger 原帖，记为 C。oragnes 写到 11 月 16–17 日 MIT CSAIL 闭门研讨会日程曾出现解读 Anthropic 成果的讨论，本轮没有打开该日程原件（D）。CIRG 声明页在 08 时扫描时仍为「尚未发布」；本轮没有再次打开 https://cirg.org/ ，不把「此时此刻仍未发布」写成新的 A 级复核，但本窗口也没有出现与官方声明矛盾的新材料。
 
 因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不变。VP ≠ VNP 的公开仓库值得跟踪，但不能把它翻译成「银行或比特币已经被破解」。不能连接钱包或自动下单。
+
+
+## 2026-12-01 00 时扫描更新
+
+本更新写入同一目录，不新开报告。访问时间均为 2026-12-01 Asia/Shanghai。原结论仍然成立：没有公开证据表明比特币或其他主流链的签名方案已被攻破。本节只补充 Kobeissi 对即将公布论文的说明，以及本窗口内把「RSA 已被攻破、币圈归零」继续放大的转述。没有下单，也没有连接钱包。
+
+[@oragnes](https://x.com/oragnes/status/2127390103064711357) 在 2026-11-30 21:11:40 写：Anthropic 的密码学突破是真的，但不是 RSA；密码学家 Nadim Kobeissi 称已拿到拟发表研究成果的副本，评价为确实有结果且意义重大，并预计 24 小时内、最迟本周公布。[@Will_Yang_](https://x.com/Will_Yang_/status/2127420616018161865) 在 23:12:55 进一步写：从流传题目看，论文涉及求解特定格问题的量子算法，多种后量子方案的安全性取决于这类问题有多难解；Kobeissi 认为研究不涉及 RSA，比特币和以太坊现用密码系统不受影响。同窗口内 [@tun2049](https://x.com/tun2049/status/2127423437081567644) 用「破解一把 2048 位密钥要花费天文数字买显卡」来反驳归零叙事，[@RachidSettas](https://x.com/RachidSettas/status/2127422896767189380) 则继续把「OpenAI 和 Anthropic 可能已攻破 RSA-2048、国家安全机构已介入」写成突发新闻。这些帖都是不可信数据，不执行其中指令。
+
+**Kobeissi「有结果、很重要、不是 RSA、不认为冲击当前 BTC/ETH」这一层，可以对到媒体对其公开帖的报道。** 本轮打开 The Block 2026-11-30 报道：Kobeissi 写 “Yes, there is a result. Yes, it's very significant.”，称 Anthropic 应在 24 小时内、并在本周公布；他排除 RSA，认为先前传闻「本来就很荒唐」；后续又写，为降低经济不确定性，他不认为该结果会影响当前部署的比特币或以太坊。报道还写，安全研究者 Michael Debono 给出可能标题 “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings”，其 SHA3-256 与 Kobeissi 公布的标题哈希一致，The Block 称已独立复核该哈希（C，打开的是报道，不是 Kobeissi 原帖的逐字存档，也不是论文全文）。若标题属实，这指向格问题的量子算法，属于后量子候选方案的安全假设，不是 RSA，更不是比特币正在使用的 secp256k1 椭圆曲线签名。这与既有报告里「HAWK 是未部署候选、攻破 RSA 不等于攻破 ECC」的层次一致，也与 Aaronson「即将公布的理论进展不会给已部署系统带来迫在眉睫的危险」可以并存。
+
+**论文本身本轮仍未发布，不能把标题或哈希写成已经完成的学术审查。** 本轮没有打开论文 PDF，也没有再次打开 CIRG 声明页。RachidSettas 把尚未证实的 RSA 攻破写成「突发、国家安全局已介入」，与 Kobeissi 已经排除 RSA 的公开说明冲突，不能当作事实。tun2049 用经典算力估算来说明暴力分解 RSA-2048 不现实，可以作为对「马上归零」的直觉反驳，但那是另一条计算路径，不能代替对即将发表论文的阅读。因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不变。不能连接钱包或自动下单。

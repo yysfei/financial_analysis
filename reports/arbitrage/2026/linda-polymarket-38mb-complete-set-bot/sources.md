@@ -11,3 +11,11 @@
 - 写稿时 Polymarket 的实时费率和完整集合盘口。
 
 所有时间均为 Asia/Shanghai，除非另有注明。
+
+
+## 2026-12-01 00 时扫描追加
+
+- 新宣传主帖：https://x.com/linda6248130564/status/2127387267429707989 ，2026-11-30 13:00:24 UTC（21:00:24 Asia/Shanghai）。已读全文，帖中有视频，本轮未转写。
+- 钱包跟帖：https://x.com/linda6248130564/status/2127387270684803576 ，给出 https://polymarket.com/zh-hant/@0xb55fa1296e6ec55d0ce53d93b9237389f11764d4-1777575277609?via=k3H86f8 。
+- 本轮打开的公开页：https://polymarket.com/@0xb55fa1296e6ec55d0ce53d93b9237389f11764d4-1777575277609 与 https://polymarket.com/profile/0xb55fa1296e6ec55d0ce53d93b9237389f11764d4 。显示名 PredictionsPerps，累计盈亏与持仓字段取自打开时的页面。
+- 本轮未转写视频，也未逐笔核对 57 笔或 3,070 份那一笔成交。

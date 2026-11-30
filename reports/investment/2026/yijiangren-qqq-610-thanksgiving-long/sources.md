@@ -23,3 +23,9 @@
 ## 未打开
 
 - 作者所称 11 月 25 日 20:00 Asia/Shanghai 的群消息原文
+
+
+## 2026-12-01 00 时扫描追加
+
+- 更新帖：https://x.com/yijiangren/status/2127426416753201252 ，2026-11-30 15:35:58 UTC（23:35:58 Asia/Shanghai）
+- 再次打开 QQQ 历史行情：https://stockanalysis.com/etf/qqq/history/ 。11 月 30 日一行在 10:29 ET 仍为盘中最近价，不是官方收盘。

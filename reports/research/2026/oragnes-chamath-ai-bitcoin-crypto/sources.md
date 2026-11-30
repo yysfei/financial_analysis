@@ -43,3 +43,12 @@
 - Anthropic 提交 https://github.com/anthropics/formal-math/commit/918c8e2778aee18b0283dc5a33ed39ab3cd63a96 ，本次打开，时间为 2026-11-23T20:04:44Z。
 - OpenAI 预印本路径 https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md ，本次打开该页但未抽出正文。
 - CIRG 官网本轮未再次打开；上一轮 08 时扫描时声明仍未发布。
+
+
+## 2026-12-01 00 时扫描追加
+
+- [@oragnes 21:11 帖](https://x.com/oragnes/status/2127390103064711357)，2026-11-30 13:11:40 UTC，21:11:40 Asia/Shanghai。已读全文，并见其引用的 Kobeissi 帖摘要。
+- [@Will_Yang_ 23:12 帖](https://x.com/Will_Yang_/status/2127420616018161865)，2026-11-30 15:12:55 UTC。已读全文。
+- [@tun2049](https://x.com/tun2049/status/2127423437081567644)、[@RachidSettas](https://x.com/RachidSettas/status/2127422896767189380)，同窗口转述，已读全文。
+- The Block 2026-11-30 报道：https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079 。本轮打开。
+- 本轮未打开论文全文、Kobeissi 原帖存档页，也未再次打开 CIRG 声明页。
