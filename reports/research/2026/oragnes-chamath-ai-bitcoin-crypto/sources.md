@@ -52,3 +52,12 @@
 - [@tun2049](https://x.com/tun2049/status/2127423437081567644)、[@RachidSettas](https://x.com/RachidSettas/status/2127422896767189380)，同窗口转述，已读全文。
 - The Block 2026-11-30 报道：https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079 。本轮打开。
 - 本轮未打开论文全文、Kobeissi 原帖存档页，也未再次打开 CIRG 声明页。
+
+## 2026-12-01 04 时扫描追加
+
+- [@oragnes 00:22 帖](https://x.com/oragnes/status/2127438048401227985)，2026-11-30 16:22:11 UTC，2026-12-01 00:22:11 Asia/Shanghai。已读全文；引用 [@JLunglhofer](https://x.com/jlunglhofer/status/2127406235460739577)，2026-11-30 14:15:46 UTC，原文已在时间线引用中读取。
+- 配图为 @Phoenixyin13 长帖截图，本轮下载并 OCR，未打开该帖 permalink 做逐字存档。
+- CryptoTimes 2026-12-01 报道：https://www.cryptotimes.io/2026/12/01/coinbase-sees-no-current-threat-from-anthropics-reported-quantum-result/ 。本轮打开。
+- WIRED 2026-11-30 报道：https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/ 。本轮打开。
+- 本轮未打开论文 PDF，也未再次打开 CIRG 声明页，也未独立重算标题的 SHA3-256。
+

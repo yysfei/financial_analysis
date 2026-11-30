@@ -1,7 +1,7 @@
 # AI 会不会破解比特币密码学：传闻、论文和澄清需要分开看
 
 - 归档日期：2026-11-28 Asia/Shanghai（12 时扫描）
-- 最近更新：2026-12-01 Asia/Shanghai（00 时扫描）：密码学家 Nadim Kobeissi 称已拿到 Anthropic 拟于本周公布的密码分析论文，认为结果重要、不涉及 RSA，且不认为会冲击当前部署的比特币或以太坊。流传题目指向格上的量子算法，The Block 称其 SHA3-256 与 Kobeissi 公布的标题哈希一致。论文本身本轮仍未发布。原结论不变
+- 最近更新：2026-12-01 Asia/Shanghai（04 时扫描）：Coinbase 首席安全官 Jeff Lunglhofer 称即将公布的是针对模格的量子算法，与 NIST 的 ML-KEM、ML-DSA 同类，但「不是紧急情况」，对已部署的区块链或任何已部署密码都没有实际影响。Phoenix Yin 称本地计算的标题 SHA3-256 与 Nadim 公布值一致。论文本身本轮仍未见到正式 PDF。原结论不变
 - 市场与标的：比特币所使用的椭圆曲线签名（ECDSA / Schnorr，secp256k1），以及更广义的公钥密码学。不是某个交易所产品的交易系统
 - 策略类型：加密资产安全与宏观叙事核验。不是套利，也不是可执行的做多或做空规则
 - 案例时间：本窗口内 [@oragnes](https://x.com/oragnes/status/2126483427323191350) 2026-11-28 09:08:51、[@AYi_AInotes](https://x.com/AYi_AInotes/status/2126481622644019263) 09:01:41、[@oragnes](https://x.com/oragnes/status/2126518913093767325) 11:29:52 引用 [@QwQiao](https://x.com/QwQiao/status/2126360634656715189)，以及 [@oragnes](https://x.com/oragnes/status/2126526928953962772) 12:01:43 引用 Chamath 长文。09:08 一则还引用了作者 11 月 27 日 09:00 的更早长文
@@ -88,3 +88,16 @@ Weis 还转发过一条称引述 Dan Boneh 的内容：Until we learn something 
 **Kobeissi「有结果、很重要、不是 RSA、不认为冲击当前 BTC/ETH」这一层，可以对到媒体对其公开帖的报道。** 本轮打开 The Block 2026-11-30 报道：Kobeissi 写 “Yes, there is a result. Yes, it's very significant.”，称 Anthropic 应在 24 小时内、并在本周公布；他排除 RSA，认为先前传闻「本来就很荒唐」；后续又写，为降低经济不确定性，他不认为该结果会影响当前部署的比特币或以太坊。报道还写，安全研究者 Michael Debono 给出可能标题 “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings”，其 SHA3-256 与 Kobeissi 公布的标题哈希一致，The Block 称已独立复核该哈希（C，打开的是报道，不是 Kobeissi 原帖的逐字存档，也不是论文全文）。若标题属实，这指向格问题的量子算法，属于后量子候选方案的安全假设，不是 RSA，更不是比特币正在使用的 secp256k1 椭圆曲线签名。这与既有报告里「HAWK 是未部署候选、攻破 RSA 不等于攻破 ECC」的层次一致，也与 Aaronson「即将公布的理论进展不会给已部署系统带来迫在眉睫的危险」可以并存。
 
 **论文本身本轮仍未发布，不能把标题或哈希写成已经完成的学术审查。** 本轮没有打开论文 PDF，也没有再次打开 CIRG 声明页。RachidSettas 把尚未证实的 RSA 攻破写成「突发、国家安全局已介入」，与 Kobeissi 已经排除 RSA 的公开说明冲突，不能当作事实。tun2049 用经典算力估算来说明暴力分解 RSA-2048 不现实，可以作为对「马上归零」的直觉反驳，但那是另一条计算路径，不能代替对即将发表论文的阅读。因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不变。不能连接钱包或自动下单。
+
+## 2026-12-01 04 时扫描更新
+
+本更新写入同一目录，不新开报告。访问时间均为 2026-12-01 Asia/Shanghai。原结论仍然成立：没有公开证据表明比特币或其他主流链正在使用的椭圆曲线签名已被攻破；即将公布的结果若属实，针对的是后量子候选方案所依赖的格问题，而且需要量子计算机。本节只补充原帖新细节和本轮打开的媒体、官员表态。没有下单，也没有连接钱包。
+
+[@oragnes](https://x.com/oragnes/status/2127438048401227985) 在 2026-11-30 16:22:11 UTC（2026-12-01 00:22:11 Asia/Shanghai）写：Anthropic 密码学突破的谜底基本揭晓，Claude 疑似找到针对后量子密码学底层数学问题的新量子算法；网友反推出的论文标题，SHA3-256 和 SHA-256 都与此前公布结果一致。正文把研究对象写成模格（Module Lattices），并指出美国 NIST 的 ML-KEM 和 ML-DSA 建立在这类结构上；新算法据称为准多项式时间，可能降低特定格问题的求解难度。作者同时写：该算法需要量子计算机，目前尚不具备实际攻击条件，也没有证据表明比特币、以太坊或现有金融加密系统因此遭到破解。他引用的原帖是 [@JLunglhofer](https://x.com/jlunglhofer/status/2127406235460739577) 2026-11-30 14:15:46 UTC 的说明。配图是 [@Phoenixyin13](https://x.com/Phoenixyin13) 的长帖截图。
+
+**Lunglhofer 的原话，与引用一致，而且可以对到职务和后续报道。** 本轮在时间线引用里读到的原文是：即将到来的是模格上的量子算法，也就是 NIST 的 ML-DSA 和 ML-KEM 所用的那类格；它没有实际应用；即便成立，也只说明模格的量子安全性可能不如预期，将来或许需要不同的后量子路径，但这一点并不确定；对现有区块链部署乃至任何已部署密码都没有影响，因为跑得动该算法的量子计算机并不存在；应保持密码学上的敏捷。CryptoTimes 2026-12-01 报道确认发帖人是 Coinbase 首席安全官 Jeff Lunglhofer，并转述其随后的口头翻译：「No need to panic.」（引用原文为 A；职务与口头翻译来自打开的报道，为 C）。这与 00 时扫描里 Kobeissi「不涉及 RSA、不认为冲击当前比特币或以太坊」以及既有笔记里 Aaronson「不会给已部署系统带来迫在眉睫的危险」可以并存，只是把对象进一步收窄到模格和两条 NIST 标准。
+
+**标题字符串已经出现在公开讨论里，但仍不是已发表论文。** 配图 OCR 可见 Phoenix Yin 写：在本地计算了 SHA3-256，下面这个字符串的哈希值与 Nadim 公布的值逐位一致：Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings。这与 00 时扫描打开的 The Block 报道中 Michael Debono 给出的可能标题相同。本轮没有重新计算该哈希，也不把「逐位一致」写成独立复核（C）。WIRED 2026-11-30 的报道同样把焦点放在格基后量子方案，而不是今天广泛使用的 RSA 或椭圆曲线；文中引用国王学院马丁·阿尔布雷希特（Martin Albrecht）的话：对普通人而言没有需要立刻担心的事；即便影响到 ML-KEM 或 ML-DSA，也要配合已经存在的、足以做密码分析的量子计算机，而「据我们所知，那些东西还不存在」。WIRED 当时仍写研究「预计最早于今天」公布。本轮检索仍未打开 Anthropic 的正式论文 PDF，CIRG 声明页也未再打开。因此，标题、哈希和模格对象可以作为当前最接近的公开描述，但不能当成已经完成同行评审的结论。
+
+**这仍然不是做空或抄底比特币的理由。** 原帖自己已经写了「比特币暂时安全」。把「后量子前提可能被动摇」翻译成现在的期货、期权或现货交易，还是没有价位、仓位和失效条件。Grok Bot 不能连接钱包或自动买卖。
+

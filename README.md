@@ -9,6 +9,12 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-01 | 国务院令第 852 号公布《跨境赌博防治条例》，2027-01-01 施行；第十八条把「利用虚拟货币转移资金」列入涉赌资金监管，银行和支付机构须监测、报告并可视风险限制业务。这不是单独的数字货币禁令，也不是交易信号，不能用于设计规避或自动转账 | [《跨境赌博防治条例》可对国令第 852 号：虚拟货币资金转移被列入涉赌资金监管](reports/research/2026/chenke-crossborder-gambling-ordinance/README.md) |
+| 2026-12-01 | 黄岛区税务局通知书截图文号青黄税通〔2026〕9908 号、落款 11 月 26 日，责成居民个人 10 个工作日内提供 2023–2024 年境外所得明细和凭证，最高可罚款 5 万元，可对配图 OCR。本轮未见官网同文送达。这是资料提供通知，不是已确定的补税决定或避税方法，不能自动申报 | [黄岛区税务局通知书截图：责成提供 2023–2024 年境外所得资料](reports/research/2026/chinatax-huangdao-overseas-income-notice/README.md) |
+| 2026-12-01 | Entropy 上新的是 NVDL 的 15 倍永续合约，不是把官方 2 倍 ETF 改成 15 倍。当时未平仓大约只有 2 万美元，资金费率很高。叠加日重置和杠杆后路径依赖很强，不是已验证方法，不能连接钱包或自动下单 | [Entropy 上新的是 NVDL 的 15 倍永续，不是官方 2 倍 ETF 改成 15 倍](reports/investment/2026/entropyio-nvdl-15x-perp/README.md) |
+| 2026-12-01 | Coinbase 首席安全官 Lunglhofer 称即将公布的是针对模格的量子算法，与 NIST 的 ML-KEM、ML-DSA 同类，但不是紧急情况，对已部署密码没有实际影响。流传标题哈希仍待论文发表。原结论不变，不能连接钱包或自动下单 | [AI 会不会破解比特币密码学](reports/research/2026/oragnes-chamath-ai-bitcoin-crypto/README.md) |
+| 2026-12-01 | 作者再次推销可粘贴进 Grok Bot 的交易机器人提示词，配图有四态行情切换和 15% 回撤急停，但引用的仍是已评估过的 11 月 12 日长文，「泄露」是宣传口径。仍无独立实盘或回测。不能自动下单或连接钱包 | [一人AI基金、策略工厂与 MIT Trader skill](reports/investment/2026/waveking-ai-prompt-trading-desk/README.md) |
+| 2026-12-01 | 又一次改写同一套隔夜成绩模板，称 48 美元做到 3,175 美元、138 笔、81 胜 38 负、32 个代理。81 加 38 等于 119，与 138 笔不一致。仍无钱包或对账单。不是已验证系统，不能连接钱包或自动下单 | [Grok Bot 八代理交易台的绩效宣传](reports/investment/2026/bober-smart-grokbot-eight-agent-desk/README.md) |
 | 2026-12-01 | 江苏顺博补税及滞纳金约 5996 万元、不涉及行政处罚，可对公告 2026-087；公司按原持股 71.41% 扣减已预留约 1365 万元后承担约 2916 万元，预计影响 2026 年净利润约 2268 万元，并从应收转让款中抵扣。公告未写补税原因。不是交易或避税方法，不能自动申报或下单 | [已出售的江苏顺博补税约 5996 万元，公司预计再承担约 2916 万元](reports/research/2026/chinatax-shunbo-jiangsu-tax-makeup/README.md) |
 | 2026-12-01 | 官方文档确认 MOJO Earn 是把币安、OKX、Bybit、Bitget 理财和 Morpho USDC 金库放在同一界面申购赎回的工具，利率变动且不保证。官推「稳定币最高 22%+」未出现在说明页，不能当成可执行收益率。带邀请码。不能自动授权 API 或连接钱包 | [MOJO Earn 是理财聚合入口，「稳定币最高 22%+」不是已验证收益率](reports/investment/2026/yijiangren-mojo-earn-22pct/README.md) |
 | 2026-12-01 | 密码学家 Kobeissi 称已拿到 Anthropic 拟于本周公布的密码分析论文，认为结果重要、不涉及 RSA，且不认为会冲击当前部署的比特币或以太坊。流传题目指向格上的量子算法，The Block 称标题哈希可对上。论文本身尚未发布。原结论不变，不能连接钱包或自动下单 | [AI 会不会破解比特币密码学](reports/research/2026/oragnes-chamath-ai-bitcoin-crypto/README.md) |
