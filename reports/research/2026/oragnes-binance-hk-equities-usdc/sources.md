@@ -1,0 +1,5 @@
+# 来源
+
+- [@oragnes 2026-11-30 16:08:04 Asia/Shanghai](https://x.com/oragnes/status/2127313702487785853)
+- [Binance / PR Newswire 通稿，2026-11-29 01:00 ET](https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html)
+- 香港媒体转述「不向香港公众提供」，例如 [HK01](https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60416184/%E5%B9%A3%E5%AE%89%E5%B0%87%E6%8E%A8%E6%B8%AF%E8%82%A1%E4%BA%A4%E6%98%93-%E9%80%BE%E5%8D83%E9%9A%BB%E6%B8%AF%E8%82%A1%E5%8F%8AETF%E5%8F%AF%E7%94%A8USDC%E8%B2%B7%E8%B3%A3-%E7%9E%84%E6%BA%96%E6%B5%B7%E5%A4%96%E6%95%A3%E6%88%B6)、[星岛头条](https://www.stheadline.com/zh-hans/realtime-finance/3642361/%E5%B8%81%E5%AE%89%E8%BD%AC%E5%9E%8B%E5%85%A8%E9%87%91%E8%9E%8D%E5%B9%B3%E5%8F%B0-%E9%A6%96%E9%98%B6%E6%AE%B5%E6%89%A9%E8%82%A1%E7%A5%A8%E4%BA%A4%E6%98%93-12%E6%9C%88%E8%B5%B7USDC%E4%B9%B0%E5%8D%96%E9%80%BE%E5%8D83%E6%B8%AF%E8%82%A1ETF-%E6%B8%AF%E4%BA%BA%E6%97%A0%E4%BB%BD)
