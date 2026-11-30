@@ -1,7 +1,7 @@
 # AI 会不会破解比特币密码学：传闻、论文和澄清需要分开看
 
 - 归档日期：2026-11-28 Asia/Shanghai（12 时扫描）
-- 最近更新：2026-11-30 Asia/Shanghai（00 时扫描）：CIRG 官网已上线，21 名密码学家名单可对，声明页仍是即将发布，不能写成加密已被破解。Coinbase 11 月 28 日声明称未见对现用密码学的现实威胁
+- 最近更新：2026-11-30 Asia/Shanghai（08 时扫描）：Steve Weis 本人澄清 CIRG 是独立组织、不是 Anthropic 的，发帖不应被当成宣布或故意含糊。本轮再打开官网，声明页仍未发布。原结论不变
 - 市场与标的：比特币所使用的椭圆曲线签名（ECDSA / Schnorr，secp256k1），以及更广义的公钥密码学。不是某个交易所产品的交易系统
 - 策略类型：加密资产安全与宏观叙事核验。不是套利，也不是可执行的做多或做空规则
 - 案例时间：本窗口内 [@oragnes](https://x.com/oragnes/status/2126483427323191350) 2026-11-28 09:08:51、[@AYi_AInotes](https://x.com/AYi_AInotes/status/2126481622644019263) 09:01:41、[@oragnes](https://x.com/oragnes/status/2126518913093767325) 11:29:52 引用 [@QwQiao](https://x.com/QwQiao/status/2126360634656715189)，以及 [@oragnes](https://x.com/oragnes/status/2126526928953962772) 12:01:43 引用 Chamath 长文。09:08 一则还引用了作者 11 月 27 日 09:00 的更早长文
@@ -45,4 +45,20 @@
 **Coinbase 11 月 28 日的公开声明，与「马上不能用」相反。** [Coinbase《AI and cryptography: What we know and how we protect client assets》](https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets) 写于 2026-11-28：客户资产是安全的；尽管过去一周传言很多，公司目前不认为存在对现代系统所依赖密码学构成立即、现实威胁的人工智能突破；关于多项式时间大数分解的传闻尚未被公开澄清所证实；迄今没有人公开展示对主流区块链签名方案的实用破解；人工智能辅助研究只对 RSA 分解有温和改进，而区块链并不使用 RSA（A）。这与原报告引用的 Aaronson 边界一致，也与把 CIRG 上线读成「答案就是已经被破解」相冲突。Coinbase 作为托管机构有利益关系，应单列，但它至少说明：一家大型托管商在 CIRG 出现前后，公开否定了「立即威胁」。
 
 因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不因 CIRG 上线而改变。应继续观察该小组真正发布的声明内容，而不是把占位页当成已经披露的事件。不能连接钱包或自动下单。
+
+## 2026-11-30 08 时扫描更新
+
+本更新写入同一目录，不新开报告。访问时间均为 2026-11-30 Asia/Shanghai。原结论仍然成立：没有公开证据表明比特币或其他主流链的签名方案已被攻破；CIRG 上线也不等于已经披露破解。
+
+本窗口内 [@KKaWSB](https://x.com/KKaWSB/status/2127152413148852673) 在 2026-11-29 21:27:10 UTC（2026-11-30 05:27:10 Asia/Shanghai）转述：Steve Weis 发了 CIRG 链接后加密圈震动，随后 Weis 澄清这是独立组织、不是 Anthropic 的，发帖不是在暗示什么；并转述马斯克称有人向他说起过 RSA 被破解，以及 Adam Back 称 SHA-256 和椭圆曲线不受影响。本轮打开的是 Weis 本人的帖，而不是把转述当成原文。
+
+**Weis 的澄清可以核对。** [@sweis](https://x.com/sweis/status/2127076530337747130) 在 2026-11-29 16:25:38 UTC（2026-11-30 00:25:38 Asia/Shanghai）写道：To be clear, this is an independent review group for cryptography work, not an Anthropic group. My post should not be taken as any sort of announcement or intentional vague post. I like the group's goal and shared it. I should have added this context.（A）同一段时间他还写，自己只是在分享这个新团体的链接，认为未来会需要这类审查和发表渠道（A）。这条澄清落在上一轮 04 时扫描的时间窗内，当时没有写入本篇；本轮因 KKaWSB 的转述予以补记。
+
+**CIRG 声明页本轮仍然没有内容。** 本次再次打开 https://cirg.org/ ，Statements 一栏仍是 Forthcoming statement；https://cirg.org/statements/1/ 写明 This statement has not been published yet（A）。因此，08 时扫描并不改变 00 时的判断：小组是真的，声明还没有发布，不能写成加密已被破解。
+
+**对 Adam Back 和马斯克的转述，本轮没有核到与原文完全对应的单帖。** 本轮打开了 @adam3us 近日帖文，可见他对相关传闻持怀疑态度，例如写 it's not happening，并讨论椭圆曲线暴力破解的工作量量级；但没有找到一句与「SHA-256 和椭圆曲线都不受影响」逐字对应的原文，因而不把这句升为已核验引语（D）。马斯克的原话本轮也没有独立打开。KKaWSB 的转述可以提示去核对，不能代替原帖。
+
+Weis 还转发过一条称引述 Dan Boneh 的内容：Until we learn something new about our standard cryptographic systems, nothing has changed。本轮没有打开 Boneh 的原始出处，记为 C。即便这句话后来对得上，也与既有结论一致：在新的公开结果出现之前，不能把传闻写成已发生的破解。
+
+因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不变。应继续等待 CIRG 真正发布的声明，而不是把转述或占位页当成已经披露的事件。不能连接钱包或自动下单。
 

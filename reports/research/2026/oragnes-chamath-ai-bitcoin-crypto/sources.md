@@ -25,3 +25,11 @@
 - CIRG 官网：https://cirg.org/ 。本次打开，成员名单与「Forthcoming statement」取自该页。
 - Coinbase 博客，Nov 28, 2026：https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets 。本次打开。
 
+## 2026-11-30 08 时扫描追加
+
+- [@KKaWSB 05:27 帖](https://x.com/KKaWSB/status/2127152413148852673)，2026-11-29 21:27:10 UTC，2026-11-30 05:27:10 Asia/Shanghai。引用 https://x.com/sweis/status/2126956656768799014 。
+- Steve Weis 澄清：https://x.com/sweis/status/2127076530337747130 ，2026-11-29 16:25:38 UTC，2026-11-30 00:25:38 Asia/Shanghai。本次打开原文。
+- Weis 说明只是分享链接：https://x.com/sweis/status/2127075406188888541 ，2026-11-29 16:21:10 UTC。
+- CIRG 官网与声明页本次再次打开：https://cirg.org/ 、https://cirg.org/statements/1/ 。声明仍未发布。
+- Adam Back 近日帖文本次有打开，但未核到与转述逐字对应的单帖；马斯克原话未独立打开。
+
