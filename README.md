@@ -9,6 +9,13 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-01 | 标普道琼斯与 MSCI 官方新闻稿确认，2028 年将新设 Foundation Models & Platforms 子行业，并调整代工、太阳能、金融科技和挖矿等分类；公司名单要到 2027 年 1 月才向客户发布。这是编制规则变更，不是现在可交易的行业 ETF 清单，不能自动下单 | [GICS 2028 结构调整可对官方新闻稿：新设大模型子行业，不是现在就能买的行业 ETF 清单](reports/research/2026/innomad-gics-2028-structure/README.md) |
+| 2026-12-01 | 公司 11 月 30 日 Exhibit 99.1 确认过去一周买入 7,640 枚 ETH，持仓 6,093,204 枚，约占其给出的 1.223 亿枚供应的 4.98%；已质押 5,227,037 枚。这是持仓披露，不是已验证的买入 ETH 或 BMNR 信号，不能自动下单或连接钱包 | [Bitmine 上周买入 7,640 枚 ETH、持仓 6,093,204 枚可对官方稿，不是已验证买卖信号](reports/research/2026/chenke-bitmine-eth-treasury/README.md) |
+| 2026-12-01 | 官方运动员页确认盖奇是轻量级冠军，最近一场是 6 月 14 日。年底冠军市场在本轮打开时「盖奇·是」约 98%，不是原帖所写「失去冠军」；95.8 美分兑 1 美元约 4.4%，把一个月收益年化成 50% 会夸大。空置或交还腰带会落到 Other。不是无风险收益，不能自动下单或连接钱包 | [盖奇「失去冠军」的写法不准确：这是年底仍是冠军的方向性合约，约 4.4% 也不是无风险收益](reports/investment/2026/mash3ry-polymarket-gaethje-title/README.md) |
+| 2026-12-01 | GitHub 仓库 xuchonglang/investing-for-beginners 本轮核到 5,649 星，与「5.6k」同一量级。指南是免费入门材料，但含推广链接，并把「10 万以下闲置资金应加杠杆梭哈」写成建议。不是已验证交易系统，不能自动开户或下单 | [「投资入门指南」仓库 5,649 星可对，但这是带推广链接的免费教材，不是已验证交易系统](reports/investment/2026/retiredxu-investing-basics-guide/README.md) |
+| 2026-12-01 | 宣传「DeFi TVL 突破 4.2 亿美元」与本轮 DeFiLlama 链上 TVL 约 2.89 亿美元对不上；稳定币约 14.29 亿美元可对同一数量级，RWA 活跃 AUM 约 3.99 亿美元低于「4.2 亿」。这是生态观察，不是已验证的链上收益方法，不能连接钱包或自动下单 | [X Layer「DeFi TVL 突破 4.2 亿美元」与本轮 DeFiLlama 约 2.89 亿美元对不上](reports/research/2026/yijiangren-xlayer-tvl/README.md) |
+| 2026-12-01 | 「60 台手机、投入 8,000U、BTC 短线预测盈利 238.2 万美元、预言机延迟毫秒套利」只有宣传帖和视频，没有可核验的钱包、交易所或预言机证据。不是已验证套利，不能连接钱包或自动下单 | [「手机农场 + 预言机延迟」238.2 万美元盈利只有宣传，没有可核验证据](reports/research/2026/linda-phonefarm-oracle-delay/README.md) |
+| 2026-12-01 | 19:10 跟帖补充了废旧金属回收为何曾被上市公司布局的行业结构评论，但没有新的公告数字；2026-087 已核金额不变，「上游虚开」仍不是公告原文里的已核原因。不是交易或避税方法 | [已出售的江苏顺博补税约 5996 万元，公司预计再承担约 2916 万元](reports/research/2026/chinatax-shunbo-jiangsu-tax-makeup/README.md) |
 | 2026-12-01 | 11 月纳指和 QQQ 的跌幅、11 月 23 日反弹可对公开收盘价，但 VIX「从 22 到 30」与 28.44 / 35.89 不符；620 put 的价格路径和卖出 600 put「年化 180%」未核，且 180% 是把 29 天保证金收益线性年化。不是已验证系统，不能自动下单 | [暴跌后买 put「避险」的价格路径大体可对，但 VIX 起点写错了，卖虚值 put 的「年化 180%」也不是已验证收益](reports/investment/2026/amy6tina-crash-put-insurance/README.md) |
 | 2026-12-01 | Burry 在 Substack 披露做空 10 只「Generals」，名单可对英文媒体转述；18–56 倍所有者收益和 15% 门槛不是本轮复算。不是跟空信号，不能自动下单 | [Burry 披露做空 10 只「Generals」，名单可对转述，不是跟空信号](reports/investment/2026/oragnes-burry-generals-shorts/README.md) |
 | 2026-12-01 | 40 年房贷可对 8 月管理办法，3.0%、100 万的月供和总利息账可复算；「全国 800 笔」其实是单家银行约 800 笔，60% 是全部债务比而不是住房月供上限。拉长期限换月供，不是免费减负，不能自动申请 | [40 年房贷可对 8 月新政，月供下降换来更长负债和更多利息](reports/investment/2026/tun2049-40-year-mortgage/README.md) |
