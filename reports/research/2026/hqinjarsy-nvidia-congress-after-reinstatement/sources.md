@@ -36,3 +36,15 @@
 - 英伟达 2026-11-30 新闻稿：https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout 。本次打开全文。
 - 本轮未打开以色列电力公司声明，也未打开《耶路撒冷邮报》关于 Hagit 电厂改造的报道全文。
 - 本轮未核作者所写东南亚出口封堵、海外机房警告和周五财报时间表的官方原文。
+
+
+## 2026-12-01 16 时扫描补充来源
+
+| 来源 | 访问结果 | 支撑的主张 | 明确不支撑的主张 |
+| --- | --- | --- | --- |
+| [时间线原帖 @hqinjarsy](https://x.com/hqinjarsy/status/2127643496031097010) | 2026-12-01 已读全文 | 将过去两周的监管时间表引入时间线 | 不能把「强监管」自动写成股价结论 |
+| [英伟达董事会设立国家安全与出口管制监督委员会](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-of-Directors-Establishes-National-Security-and-Export-Control-Oversight-Committee/) | 本轮检索到官方稿 | 2026-11-17 设立该委员会 | 不能证明委员会已经否决过具体交易 |
+| [加州司法部长 Bonta 传票新闻稿](https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia) | 本轮检索到官方稿 | 传票关注芯片或机密信息是否流向中国，以及是否误导投资者 | 传票不是已认定违法 |
+| [联邦公报：Addressing Remote Access to Advanced Semiconductors（2026-11-19）](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors) | 本轮检索到规则要点 | 对向澳门或 D:5 总部公司提供超阈值算力提出许可，已有业务有 90 天过渡 | 不能写成「所有海外算力立即非法」 |
+| [英伟达扩大国家安全与出口管制合规项目新闻稿](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs) | 本轮检索到官方稿 | Fleet Intelligence 用于核验美国以外 neocloud 的 GPU 身份和位置；新设向 CEO 与董事会汇报的首席合规官，人选未定 | 不能证明已经形成有效制衡 |
+| 参议院银行委员会 12 月 3 日出口管制听证日程；Booker 11 月 25 日公开信页；路透 11 月 20 日关于 SEC 会计调查的报道 | 本轮检索到日程、信函页和报道要点 | 听证已排期；Booker 信件存在；SEC 调查是消息来源且报道写明不等于有错 | 不能预判听证结果，也不能把调查写成已认定的会计违规 |

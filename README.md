@@ -9,6 +9,16 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-01 | 11 月纳指和 QQQ 的跌幅、11 月 23 日反弹可对公开收盘价，但 VIX「从 22 到 30」与 28.44 / 35.89 不符；620 put 的价格路径和卖出 600 put「年化 180%」未核，且 180% 是把 29 天保证金收益线性年化。不是已验证系统，不能自动下单 | [暴跌后买 put「避险」的价格路径大体可对，但 VIX 起点写错了，卖虚值 put 的「年化 180%」也不是已验证收益](reports/investment/2026/amy6tina-crash-put-insurance/README.md) |
+| 2026-12-01 | Burry 在 Substack 披露做空 10 只「Generals」，名单可对英文媒体转述；18–56 倍所有者收益和 15% 门槛不是本轮复算。不是跟空信号，不能自动下单 | [Burry 披露做空 10 只「Generals」，名单可对转述，不是跟空信号](reports/investment/2026/oragnes-burry-generals-shorts/README.md) |
+| 2026-12-01 | 40 年房贷可对 8 月管理办法，3.0%、100 万的月供和总利息账可复算；「全国 800 笔」其实是单家银行约 800 笔，60% 是全部债务比而不是住房月供上限。拉长期限换月供，不是免费减负，不能自动申请 | [40 年房贷可对 8 月新政，月供下降换来更长负债和更多利息](reports/investment/2026/tun2049-40-year-mortgage/README.md) |
+| 2026-12-01 | Bullish 用稳定币结算 IPO 资金、SEC Innovation Exemption 只覆盖代币化股票的二级市场，均可对公开事实；OpenAI「链上 IPO」仍是设想，融资放缓主要来自《金融时报》匿名来源。不能申购或连接钱包 | [Bullish 结算和 SEC 豁免可对公开事实，OpenAI「链上 IPO」仍是设想](reports/research/2026/oragnes-openai-onchain-ipo-rails/README.md) |
+| 2026-12-01 | 中国对外税收协定网络可对到约 114 个签约对象的公开口径；对仍是中国居民的人，协定通常不能把境外低税率带到境内。这是框架说明，不是避税方法，不能自动申报或设计架构 | [税收协定解决的是征税权划分和双重征税，通常不能让仍是中国居民的人把境外低税率带到境内](reports/research/2026/chinatax-dta-treaty-network/README.md) |
+| 2026-12-01 | 过去两周英伟达监管时间表大多可对官方稿：董事会委员会、加州传票、BIS 11 月 19 日规则、Fleet Intelligence 与首席合规官，以及 12 月 3 日参议院银行委员会听证安排。SEC 会计调查仍是路透消息。不是交易信号，不能自动买卖 NVDA | [黄仁勋复职后的国会调查声明](reports/research/2026/hqinjarsy-nvidia-congress-after-reinstatement/README.md) |
+| 2026-12-01 | 作者改口称评论区有人用英国资料开出 Coinbase Wallet 美元户，与此前「只给美国人」冲突，且无官方核验。不是开户方法，不能用来规避身份或地域限制，不能自动开户或连接钱包 | [StarryBlu：官网可核对支付牌照展示，转数快到 Coinbase Wallet 仍是作者自述](reports/research/2026/oxmason-starryblu-fps-coinbase/README.md) |
+| 2026-12-01 | 个人账户与自营公司账户并用只是结构利弊说明，没有平台合同或收益数据；同时开户通常涉及披露义务。不是已验证的提高收益方法，不能自动开户或下单 | [「个人账户和自营公司账户可以并用」只是账户分工说明](reports/investment/2026/vincent42-personal-vs-prop-accounts/README.md) |
+| 2026-12-01 | IMO 净零碳定价框架的正式通过已被推迟到 2027 年，12 月 4 日不再是确定的通过投票；欧盟 ETS 仍是既有单边约束，不能自动给出造船股买入点 | [中国船舶的三种估值情景：机构 EPS 量级可对上，12 倍底部已经过时](reports/investment/2026/henryinvest-cssc-davis-double/README.md) |
+| 2026-12-01 | mash3ry 宣传的「53 万美元完整集合」钱包本轮未核到公共页，三笔举例未对账，并同时推广带邀请的 PolyCop_BOT 跟单。机制不新，成绩未验证，不能自动下单或连接钱包 | [Polymarket 比特币五分钟涨跌的微观结构与钱包宣传](reports/arbitrage/2026/polymarket-5m-btc-microstructure/README.md) |
 | 2026-12-01 | 英伟达 11 月 30 日官方新闻稿确认与 Crusoe、Highrise AI、Nebius、SDS AI 在以色列部署超过 20 万颗 Blackwell 与 Rubin GPU，分阶段到 2030 年。新闻稿未写这是为听证或避开出口禁令而宣布，也未点名以色列电力公司「专门配套」。不能据此把问询写成走过场，也不能自动买入 NVDA | [黄仁勋复职后的国会调查声明](reports/research/2026/hqinjarsy-nvidia-congress-after-reinstatement/README.md) |
 | 2026-12-01 | 东方港湾海外基金 2026 年三季度 13F 原文确认前五大为 GOOG 26.92%、NVDA 19.16%、INTC 14.39%、MU 10.94%、SNDK 9.33%，申报市值约 14.69 亿美元。该份申报没有 Anthropic 或两倍杠杆产品。13F 是滞后快照，不能自动跟仓 | [东方港湾三季度 13F 前五大可对原文，「Anthropic + 两倍杠杆」不在申报里](reports/research/2026/jonylin-butbin-q3-2026-13f/README.md) |
 | 2026-12-01 | 渣打香港官方页面确认可用 SC Mobile 预填申请，但仍须到分行完成开户。欢迎优惠里的 10,000 港元是新资金回赠条件，不是已核到的官方最低开户额。作者所称通行证路径未见对等官方条款。不能自动开户或转账 | [渣打香港可预填申请，但仍须到分行；「1 万港币门槛全面放开」未经官方最低额核验](reports/investment/2026/oxmason-sc-hk-easy-banking-10k/README.md) |
