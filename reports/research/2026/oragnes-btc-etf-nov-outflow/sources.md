@@ -22,3 +22,10 @@
 
 - 各 ETF 官方资产管理规模时间序列
 - 用 Farside 全历史独立加总的分月合计，以复现「超过 6 月纪录」
+
+## 2026-12-02 00 时扫描追加
+
+- 更新帖：https://x.com/oragnes/status/2127762665200328968 ，2026-12-01 13:52:05 UTC（21:52:05 Asia/Shanghai）。已读全文。
+- 引用的旧帖：https://x.com/oragnes/status/2123771231958892839
+- 二次报道举例：https://blockchain.news/flashnews/blackrock-moves-565-68m-btc-eth-coinbase-prime ；https://www.chaincatcher.com/en/article/2309322
+- 本轮未打开链上原仪表盘，也未重读 Farside 11 月全月终表或 12 月 1 日日度流向。

@@ -48,3 +48,14 @@
 | [联邦公报：Addressing Remote Access to Advanced Semiconductors（2026-11-19）](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors) | 本轮检索到规则要点 | 对向澳门或 D:5 总部公司提供超阈值算力提出许可，已有业务有 90 天过渡 | 不能写成「所有海外算力立即非法」 |
 | [英伟达扩大国家安全与出口管制合规项目新闻稿](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs) | 本轮检索到官方稿 | Fleet Intelligence 用于核验美国以外 neocloud 的 GPU 身份和位置；新设向 CEO 与董事会汇报的首席合规官，人选未定 | 不能证明已经形成有效制衡 |
 | 参议院银行委员会 12 月 3 日出口管制听证日程；Booker 11 月 25 日公开信页；路透 11 月 20 日关于 SEC 会计调查的报道 | 本轮检索到日程、信函页和报道要点 | 听证已排期；Booker 信件存在；SEC 调查是消息来源且报道写明不等于有错 | 不能预判听证结果，也不能把调查写成已认定的会计违规 |
+
+## 2026-12-02 00 时扫描追加
+
+- [@yijiangren](https://x.com/yijiangren/status/2127764001065185498)，2026-12-01 13:57:24 UTC，21:57:24 Asia/Shanghai。已读全文。
+- [@Jonylin007](https://x.com/Jonylin007/status/2127763731333722613)，2026-12-01 13:56:20 UTC。已读全文；转述金融时报预先获得的书面陈述。
+- [@Jonylin007](https://x.com/Jonylin007/status/2127775091047985380)，2026-12-01 14:41:28 UTC。已读中文「完整证词」转写。
+- [@Jonylin007](https://x.com/Jonylin007/status/2127776373200797959) 跟帖。已读。
+- [@KKaWSB](https://x.com/KKaWSB/status/2127795080220274699)，2026-12-01 16:00:54 UTC，2026-12-02 00:00:54 Asia/Shanghai。已读全文。
+- The Verge 2026-12-01 公布的开场陈述：https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress 。本次打开并核对该文引用的要点。
+- The Hill 标注的书面陈述 PDF：https://thehill.com/wp-content/uploads/sites/2/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf 。本轮检索到链接，未逐页校对。
+- 相关报道：https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html ；金融时报链接 https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343 （本轮以 The Verge 引述为主）。
