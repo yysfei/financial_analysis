@@ -9,6 +9,14 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-01 | 英伟达 11 月 30 日官方新闻稿确认与 Crusoe、Highrise AI、Nebius、SDS AI 在以色列部署超过 20 万颗 Blackwell 与 Rubin GPU，分阶段到 2030 年。新闻稿未写这是为听证或避开出口禁令而宣布，也未点名以色列电力公司「专门配套」。不能据此把问询写成走过场，也不能自动买入 NVDA | [黄仁勋复职后的国会调查声明](reports/research/2026/hqinjarsy-nvidia-congress-after-reinstatement/README.md) |
+| 2026-12-01 | 东方港湾海外基金 2026 年三季度 13F 原文确认前五大为 GOOG 26.92%、NVDA 19.16%、INTC 14.39%、MU 10.94%、SNDK 9.33%，申报市值约 14.69 亿美元。该份申报没有 Anthropic 或两倍杠杆产品。13F 是滞后快照，不能自动跟仓 | [东方港湾三季度 13F 前五大可对原文，「Anthropic + 两倍杠杆」不在申报里](reports/research/2026/jonylin-butbin-q3-2026-13f/README.md) |
+| 2026-12-01 | 渣打香港官方页面确认可用 SC Mobile 预填申请，但仍须到分行完成开户。欢迎优惠里的 10,000 港元是新资金回赠条件，不是已核到的官方最低开户额。作者所称通行证路径未见对等官方条款。不能自动开户或转账 | [渣打香港可预填申请，但仍须到分行；「1 万港币门槛全面放开」未经官方最低额核验](reports/investment/2026/oxmason-sc-hk-easy-banking-10k/README.md) |
+| 2026-12-01 | 「奈雪创始人夫妇资不抵税、潜在补税 22 亿」已被公司方面否认；彭心称消息不实、运营正常。22 亿是市场推算，不是已确认税额。不是交易或申报方法 | [奈雪「资不抵税、潜在补税 22 亿」已被公司否认](reports/research/2026/tun2049-nayuki-tax-rumor/README.md) |
+| 2026-12-01 | 爱朋医疗公告 2026-033 确认公司及全资子公司补缴税款及滞纳金 569.91 万元，已缴纳、不涉及行政处罚，计入 2026 年当期损益。公告未写税种或原因。不是交易或避税方法 | [爱朋医疗补税 569.91 万元，不涉及行政处罚，原因未披露](reports/research/2026/chinatax-aipeng-tax-makeup/README.md) |
+| 2026-12-01 | Polymarket 公共页 jamesbonder007 总盈亏约 +3.98 万美元，与宣传的 39,065 美元同一量级，138 个市场与「140 笔」接近。可见持仓多为高价「否」，但不都是临近结算。胜率和月度不亏损未经逐笔核对。跟帖带邀请。不是无风险收益，不能自动下单或跟单 | [jamesbonder007 接近高价买入，不是已验证的临近结算无风险收益](reports/investment/2026/linda-jamesbonder007-near-settlement/README.md) |
+| 2026-12-01 | 「比赛取消就按 50/50 结算、90 天赚 17.1 万美元」不是无风险套利。若赛事完成，低价一侧仍可能亏光。Polymarket US 体育 FAQ 现写到期无官方结果时按最后公允价结算，不是自动 50/50。成绩本轮未核。不能自动下单或连接钱包 | [取消赛事 50/50 不是固定规则，17.1 万美元成绩未核对](reports/investment/2026/mash3ry-polymarket-cancel-5050/README.md) |
+| 2026-12-01 | 11 月 30 日标普 +0.65%、纳指 +1.45%、道指 +0.10%、罗素 2000 +0.03% 可对公开行情。RBRK 盘后约跌 15.45%，不是「约 20%」。等权重落后 95 个基点和 12 日均线本轮未对到原表。窄幅上涨不是交易规则，不能自动下单 | [11 月 30 日主要指数涨幅可对，RBRK 盘后不是「约 20%」](reports/research/2026/stalpha-nov30-narrow-rally/README.md) |
 | 2026-12-01 | Anthropic 已正式公布格密码理论论文，CIRG 11 月 30 日声明确认：新量子算法在现行 ML-KEM / ML-DSA 参数下是「银河尺度」，对今天的安全系统没有实际影响，也不是对 RSA 或比特币椭圆曲线的破解。原结论不变，不能连接钱包或自动下单 | [AI 会不会破解比特币密码学](reports/research/2026/oragnes-chamath-ai-bitcoin-crypto/README.md) |
 | 2026-12-01 | 众议院情报委员会领导层被移出黄仁勋本周闭门笔录问询，可对少数党首席议员 Himes 声明和 Axios 报道；问询改由外交事务委员会与对华特别委员会主导。这不是调查结束，也不能自动理解成利好并买入 NVDA | [黄仁勋复职后的国会调查声明](reports/research/2026/hqinjarsy-nvidia-congress-after-reinstatement/README.md) |
 | 2026-12-01 | 国务院令第 852 号公布《跨境赌博防治条例》，2027-01-01 施行；第十八条把「利用虚拟货币转移资金」列入涉赌资金监管，银行和支付机构须监测、报告并可视风险限制业务。这不是单独的数字货币禁令，也不是交易信号，不能用于设计规避或自动转账 | [《跨境赌博防治条例》可对国令第 852 号：虚拟货币资金转移被列入涉赌资金监管](reports/research/2026/chenke-crossborder-gambling-ordinance/README.md) |

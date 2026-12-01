@@ -28,3 +28,11 @@
 - 众议院情报委员会民主党新闻稿：https://democrats-intelligence.house.gov/news/documentsingle.aspx?DocumentID=1524 ，*Himes Statement on House Intel's Exclusion from Huang, Teter Transcribed Interviews*。本次打开全文。
 - Axios 2026-11-30 报道：https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop 。本次打开全文。
 - 本轮未打开 Politico 与华盛顿邮报全文（Politico 页请求超时），也未打开外交事务委员会周一新闻稿原文，也未打开英伟达公司回应。
+
+## 2026-12-01 12 时扫描追加
+
+- [@StAlphaResearch 12:07 帖](https://x.com/StAlphaResearch/status/2127615583638442066)，2026-12-01 04:07:38 UTC，12:07:38 Asia/Shanghai。已读全文。
+- [@StAlphaResearch 09:10 帖](https://x.com/StAlphaResearch/status/2127570885729005729)，2026-12-01 01:10:02 UTC。已读全文。指数与 RBRK 数字的核对见 [11 月 30 日窄幅上涨核验](../stalpha-nov30-narrow-rally/README.md)。
+- 英伟达 2026-11-30 新闻稿：https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout 。本次打开全文。
+- 本轮未打开以色列电力公司声明，也未打开《耶路撒冷邮报》关于 Hagit 电厂改造的报道全文。
+- 本轮未核作者所写东南亚出口封堵、海外机房警告和周五财报时间表的官方原文。
