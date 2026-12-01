@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-01 | Anthropic 已正式公布格密码理论论文，CIRG 11 月 30 日声明确认：新量子算法在现行 ML-KEM / ML-DSA 参数下是「银河尺度」，对今天的安全系统没有实际影响，也不是对 RSA 或比特币椭圆曲线的破解。原结论不变，不能连接钱包或自动下单 | [AI 会不会破解比特币密码学](reports/research/2026/oragnes-chamath-ai-bitcoin-crypto/README.md) |
+| 2026-12-01 | 众议院情报委员会领导层被移出黄仁勋本周闭门笔录问询，可对少数党首席议员 Himes 声明和 Axios 报道；问询改由外交事务委员会与对华特别委员会主导。这不是调查结束，也不能自动理解成利好并买入 NVDA | [黄仁勋复职后的国会调查声明](reports/research/2026/hqinjarsy-nvidia-congress-after-reinstatement/README.md) |
 | 2026-12-01 | 国务院令第 852 号公布《跨境赌博防治条例》，2027-01-01 施行；第十八条把「利用虚拟货币转移资金」列入涉赌资金监管，银行和支付机构须监测、报告并可视风险限制业务。这不是单独的数字货币禁令，也不是交易信号，不能用于设计规避或自动转账 | [《跨境赌博防治条例》可对国令第 852 号：虚拟货币资金转移被列入涉赌资金监管](reports/research/2026/chenke-crossborder-gambling-ordinance/README.md) |
 | 2026-12-01 | 黄岛区税务局通知书截图文号青黄税通〔2026〕9908 号、落款 11 月 26 日，责成居民个人 10 个工作日内提供 2023–2024 年境外所得明细和凭证，最高可罚款 5 万元，可对配图 OCR。本轮未见官网同文送达。这是资料提供通知，不是已确定的补税决定或避税方法，不能自动申报 | [黄岛区税务局通知书截图：责成提供 2023–2024 年境外所得资料](reports/research/2026/chinatax-huangdao-overseas-income-notice/README.md) |
 | 2026-12-01 | Entropy 上新的是 NVDL 的 15 倍永续合约，不是把官方 2 倍 ETF 改成 15 倍。当时未平仓大约只有 2 万美元，资金费率很高。叠加日重置和杠杆后路径依赖很强，不是已验证方法，不能连接钱包或自动下单 | [Entropy 上新的是 NVDL 的 15 倍永续，不是官方 2 倍 ETF 改成 15 倍](reports/investment/2026/entropyio-nvdl-15x-perp/README.md) |

@@ -21,3 +21,10 @@
 
 - 原帖提到的民主党联名信、参议员 Booker 的信，以及 NPR 报道
 - 英伟达关于独立委员会调查和配合政府调查的公司公告全文
+
+## 2026-12-01 08 时扫描追加
+
+- [@Jonylin007 08:01 帖](https://x.com/Jonylin007/status/2127553597608955922)，2026-12-01 00:01:20 UTC，08:01:20 Asia/Shanghai。已读全文。引用的是作者更早的投资框架长文 https://x.com/Jonylin007/status/2116186096144953701 ，与本事实核对无关。
+- 众议院情报委员会民主党新闻稿：https://democrats-intelligence.house.gov/news/documentsingle.aspx?DocumentID=1524 ，*Himes Statement on House Intel's Exclusion from Huang, Teter Transcribed Interviews*。本次打开全文。
+- Axios 2026-11-30 报道：https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop 。本次打开全文。
+- 本轮未打开 Politico 与华盛顿邮报全文（Politico 页请求超时），也未打开外交事务委员会周一新闻稿原文，也未打开英伟达公司回应。

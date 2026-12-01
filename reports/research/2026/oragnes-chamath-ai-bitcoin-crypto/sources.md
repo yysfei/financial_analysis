@@ -61,3 +61,11 @@
 - WIRED 2026-11-30 报道：https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/ 。本轮打开。
 - 本轮未打开论文 PDF，也未再次打开 CIRG 声明页，也未独立重算标题的 SHA3-256。
 
+## 2026-12-01 08 时扫描追加
+
+- [@oragnes 08:12 帖](https://x.com/oragnes/status/2127556282567860224)，2026-12-01 00:12:00 UTC，08:12:00 Asia/Shanghai。已读全文；引用 Anthropic 官方帖。
+- [@dotey 07:43 帖](https://x.com/dotey/status/2127549067517370653)，2026-12-01 07:43:20 Asia/Shanghai。已读全文，属于对官方说明和 CIRG 声明的转述整理。
+- Anthropic 官方帖：https://x.com/AnthropicAI/status/2127538548119339339 。本次在时间线引用中读取全文；具体发布时间未单独用编号接口再查，不晚于 07:43:20 已被引用。
+- CIRG 声明：https://cirg.org/statements/1/ ，标题 *Initial Assessment of Anthropic’s Findings on Lattice Cryptography*，标注 November 30, 2026。本次打开全文。
+- alphaXiv 摘要页：https://www.alphaxiv.org/abs/2611.quantum-algorithms-module-lattices ，*Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices*，Submitted 30 Nov 2026。本次打开摘要页，未下载或逐页复核 PDF 全文，也未打开其余三篇论文全文。
+- 本轮未打开 Anthropic 官网可能存在的配套新闻页，也未独立重算此前流传标题的哈希。

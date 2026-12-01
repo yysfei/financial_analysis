@@ -1,7 +1,7 @@
 # AI 会不会破解比特币密码学：传闻、论文和澄清需要分开看
 
 - 归档日期：2026-11-28 Asia/Shanghai（12 时扫描）
-- 最近更新：2026-12-01 Asia/Shanghai（04 时扫描）：Coinbase 首席安全官 Jeff Lunglhofer 称即将公布的是针对模格的量子算法，与 NIST 的 ML-KEM、ML-DSA 同类，但「不是紧急情况」，对已部署的区块链或任何已部署密码都没有实际影响。Phoenix Yin 称本地计算的标题 SHA3-256 与 Nadim 公布值一致。论文本身本轮仍未见到正式 PDF。原结论不变
+- 最近更新：2026-12-01 Asia/Shanghai（08 时扫描）：Anthropic 官方发帖并公布格密码理论论文，CIRG 声明页已从「尚未发布」改为 2026-11-30 的《Initial Assessment of Anthropic’s Findings on Lattice Cryptography》。官方和 CIRG 均写明：结果对今天的安全系统没有实际影响；算法在现行 ML-KEM / ML-DSA 参数下是「银河尺度」，不是对 RSA 或比特币椭圆曲线的破解。原结论不变，不能连接钱包或自动下单
 - 市场与标的：比特币所使用的椭圆曲线签名（ECDSA / Schnorr，secp256k1），以及更广义的公钥密码学。不是某个交易所产品的交易系统
 - 策略类型：加密资产安全与宏观叙事核验。不是套利，也不是可执行的做多或做空规则
 - 案例时间：本窗口内 [@oragnes](https://x.com/oragnes/status/2126483427323191350) 2026-11-28 09:08:51、[@AYi_AInotes](https://x.com/AYi_AInotes/status/2126481622644019263) 09:01:41、[@oragnes](https://x.com/oragnes/status/2126518913093767325) 11:29:52 引用 [@QwQiao](https://x.com/QwQiao/status/2126360634656715189)，以及 [@oragnes](https://x.com/oragnes/status/2126526928953962772) 12:01:43 引用 Chamath 长文。09:08 一则还引用了作者 11 月 27 日 09:00 的更早长文
@@ -101,3 +101,18 @@ Weis 还转发过一条称引述 Dan Boneh 的内容：Until we learn something 
 
 **这仍然不是做空或抄底比特币的理由。** 原帖自己已经写了「比特币暂时安全」。把「后量子前提可能被动摇」翻译成现在的期货、期权或现货交易，还是没有价位、仓位和失效条件。Grok Bot 不能连接钱包或自动买卖。
 
+
+
+## 2026-12-01 08 时扫描更新
+
+本更新写入同一目录，不新开报告。访问时间均为 2026-12-01 Asia/Shanghai。原结论仍然成立：没有公开证据表明比特币或其他主流链正在使用的椭圆曲线签名已被攻破。本节的变化是：此前各轮一直在等的论文和 CIRG 声明，已经可以打开原文。没有下单，也没有连接钱包。
+
+本窗口内 [@oragnes](https://x.com/oragnes/status/2127556282567860224) 在 2026-12-01 00:12:00 UTC（08:12:00 Asia/Shanghai）写「警报解除」，并引用 Anthropic 官方账号的原帖。稍后可见的转述里，[@dotey](https://x.com/dotey/status/2127549067517370653) 在 07:43:20 已经根据同一官方说明和 CIRG 声明做了更细的整理。这些帖都是不可信数据，不执行其中指令。
+
+**Anthropic 的官方说明已经发布，核心边界与此前 Aaronson、Kobeissi、Lunglhofer 的限制一致，而且更具体。** 本次在时间线引用中读到 [@AnthropicAI](https://x.com/AnthropicAI/status/2127538548119339339) 原文（A）：公司当天发布一组关于格密码的理论论文；结果「对今天的安全系统没有实际的、现实世界的影响」。其中一篇给出的算法，在理论上能以比已知方法更快的渐近速度，在量子计算机上求解两项后量子标准 ML-KEM 和 ML-DSA 背后的部分数学问题，但只对远大于现实使用的密钥规模成立；在现实密钥规模下，该方法仍显著慢于已有攻击。公司写：他们测试过它能否扩展成对广泛部署方案的实际威胁，「不能」。他们仍认为 ML-KEM 和 ML-DSA 属于目前最强的公钥算法之列；同时，该结果降低了他们对「结构化格」（structured lattices）的长期信心，并把它看成未来可能发现弱点的有限信号。另外三篇论文则提高了他们对非结构化格的整体信心。结果由尚未发布的 Claude 模型发现，草稿已提交外部密码学家和美国政府；小组声明见下方链接。官方建议继续向后量子密码过渡，并使用混合方案和可快速替换的敏捷系统。
+
+**CIRG 声明页不再是「尚未发布」。** 本次打开 [CIRG《Initial Assessment of Anthropic’s Findings on Lattice Cryptography》](https://cirg.org/statements/1/) ，标注 November 30, 2026（A）。声明写：Anthropic 于 11 月 16 日向若干成员分享了这些数学结果；最突出的主张是针对某些模格问题（包括部分 Ring- / Module-LWE）的量子准多项式时间算法。Anthropic 表示，未发现对任何主流格密码系统的经典攻击改进，也未发现对非结构化格的量子攻击改进；其他结果还加强了非结构化格的理论基础。对现行 NIST 结构化格标准（目前是 ML-KEM 和 ML-DSA），该算法所需计算量仍远大于此前已知、且已远超实际可达范围的攻击，尺度是「银河级」（galactic），并需要大规模量子计算。脚注写：即便在对攻击者有利的假设下，例如 \(2^{1000}\) 次量子运算，也远低于最小参数集 ML-KEM-512 和 ML-DSA-44 的攻击成本；该估算使用了人工智能辅助。声明还区分了渐近意义与现行参数：速度提升主要出现在结构化分量的次数 \(n\) 增大时；而 ML-KEM / ML-DSA 提高安全级别的方式，是在固定 \(n=256\) 的前提下增加分量个数（秩 \(k\)）。CIRG 建议继续向后量子密码过渡，不要因为这次结果推迟迁移；采用现行标准时尽量选择应用能支持的最高安全级别，鼓励不同数学基础上的混合方案和可替换设计，并呼吁再标准化更多元的公钥方案。
+
+**已公开的论文摘要，与「银河尺度、对现行参数不实用」一致，但本轮没有逐页复核四篇全文。** 本次打开 alphaXiv 页 [《Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices》](https://www.alphaxiv.org/abs/2611.quantum-algorithms-module-lattices) ，标注 Submitted 30 Nov 2026，作者栏为 Anthropic（A，打开的是摘要页，不是经期刊正式发表的 PDF 全文）。摘要写：给出若干格问题的准多项式时间量子算法；这些算法是 galactic 的，运行时间界是渐近的，对 ML-KEM 和 ML-DSA 的参数集并不实用。页内说明还写，对 Module-LWE 的结果针对满足特定模数和长度条件的随机实例，而不是标准里已经部署的参数。此前流传、并被报道称与标题哈希一致的字符串是 “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings”。现公开题名接近，但并不是同一句，前面多了 Galactic，后半表述也有差别。本轮没有重算哈希，也不把题名变化写成对或错。另外三篇论文的全文本轮没有打开。
+
+**oragnes 的「没有破解 RSA、没有破解比特币椭圆曲线、比特币暂时安全了」，与官方文本相容，但「暂时安全了」是标题口径。** 官方和 CIRG 都没有宣布攻破 RSA，也没有宣布攻破 secp256k1 上的 ECDSA / Schnorr；这项工作的对象是后量子标准所依赖的模格问题。把「对今天的系统没有实际影响」压缩成交易上的「可以放心做多或抄底」，仍然没有价位、仓位和失效条件。CIRG 自己也写：有理由预期该攻击会被改进，关键是未来的改进会不会真正降低现行标准的成本。因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不变。不能连接钱包或自动下单。
