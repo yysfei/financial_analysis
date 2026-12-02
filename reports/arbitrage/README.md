@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-02 | stepahead 官方页总盈亏约 +14.09 万美元、约 3.13 万个市场，与宣传的 13.74 万美元量级接近，但 economic_pnl 约 12.82 万、realized_market_pnl 仅约 4.76 万，可见同一 15 分钟盘两边数量并不相等。不能写成已锁定的完整集合套利 | [stepahead 的公开页支持约 14 万美元量级盈利，但不能证明收益全部来自「涨跌两边买齐、价差锁定」](2026/mash3ry-polymarket-stepahead-complete-set/README.md) |
+| 2026-12-02 | linda 再次宣传 viniangusso「23 天赚 10,774 美元、6,692 笔」。当前接口是约 57 天、6,175 个市场、26,515 笔、trade_pnl 约 3.03 万美元，与这组旧口径对不上。既有结论不变 | [Polymarket 比特币五分钟涨跌的微观结构与钱包宣传](2026/polymarket-5m-btc-microstructure/README.md) |
 | 2026-12-01 | mash3ry 宣传的「53 万美元完整集合」钱包本轮未核到公共页，三笔举例未对账，并同时推广带邀请的 PolyCop_BOT 跟单。机制不新，成绩未验证，不能自动下单或连接钱包 | [Polymarket 比特币五分钟涨跌的微观结构与钱包宣传](2026/polymarket-5m-btc-microstructure/README.md) |
 | 2026-12-01 | 新宣传帖给出 PredictionsPerps 钱包，平台显示累计约 +140 万美元、成交量约 1.664 亿，但可见持仓主要是方向性涨跌，不能归因到「只做比特币 15 分钟完整集合」。57 笔、546 美元未对账。继续带邀请链接。不能连接钱包或自动下单 | [「38MB 挂机套利机器人」沿用完整集合逻辑](2026/linda-polymarket-38mb-complete-set-bot/README.md) |
 | 2026-11-30 | 宣传毛利 62.3 万美元、费用 31.2 万、返利 13.4 万、净利 44.5 万，加减自洽，但本轮未打开 thestingsnake 账本。机制是赛中双边成本低于 1 美元的完整集合，不是无风险收益，单边成交和费用风险仍在。跟帖带邀请链接。不能连接钱包或自动下单 | [Polymarket 网球高频「双边成本低于 1 美元」：宣传净赚 44.5 万美元，本轮未打开账本](2026/linda-polymarket-tennis-thestingsnake/README.md) |

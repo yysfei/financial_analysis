@@ -69,3 +69,12 @@
 - 美联社报道页本次只读到标题和导语摘要，正文被截短，故不以美联社逐句作为依据：https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e
 - 本轮未打开闭门问询逐字稿，也未打开白宫或英伟达就捐款、万斯致电董事会的对等官方稿。
 
+
+
+## 2026-12-02 20 时扫描补充来源
+
+- [@oragnes 16:38 帖](https://x.com/oragnes/status/2128046123243991275)
+- [@python_xxt 19:02 帖](https://x.com/python_xxt/status/2128082459409662309)
+- NBC News 2026-12-01：https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280
+- CNBC 国债稿 2026-12-02 04:31 ET：https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html
+- CNBC 油价稿：https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html

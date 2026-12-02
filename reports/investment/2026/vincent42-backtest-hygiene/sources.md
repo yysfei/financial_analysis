@@ -24,3 +24,9 @@
 
 
 - 2026-11-28 20 时扫描补充：[@Vincent42_biu 关于过拟合 / 把同一段历史改过头](https://x.com/Vincent42_biu/status/2126612649643585689)，2026-11-28 17:42:20 Asia/Shanghai（09:42:20 UTC）。本次阅读全文。
+
+
+## 2026-12-02 20 时扫描补充来源
+
+- https://x.com/Vincent42_biu/status/2128048128414859706
+- https://x.com/Vincent42_biu/status/2128062280227250339

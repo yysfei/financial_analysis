@@ -102,3 +102,11 @@ GET https://data-api.polymarket.com/v2/activity?user=<wallet>&limit=100
 | 来源 | 访问结果 | 支撑的主张 | 明确不支撑的主张 |
 | --- | --- | --- | --- |
 | [时间线原帖 @mash3ry](https://x.com/mash3ry/status/2127646987277439465) 及其引用的 PolyCop_BOT 说明帖 | 2026-12-01 已读全文 | 将「极端行情下买一侧地板价、凑成完整集合」的宣传和跟单机器人引入时间线 | 本轮未打开钱包公共页，不能把 53 万美元或三笔举例写成已验证成绩；跟单步骤不是本笔记的操作说明 |
+
+
+## 2026-12-02 20 时扫描补充来源
+
+- https://x.com/linda6248130564/status/2128051930589192424
+- 跟帖：https://x.com/linda6248130564/status/2128051933365895264
+- 再次读取：https://data-api.polymarket.com/v2/user-stats?user=0x03b4c58b1bb31007cb97e2c8f2216d33c805d29c
+- 相邻但不合并：[stepahead 完整集合宣传](../mash3ry-polymarket-stepahead-complete-set/README.md)
