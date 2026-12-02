@@ -24,3 +24,6 @@
 ## 相邻但不合并
 
 - [Polymarket 电竞尾盘](../../2026/chenke-polymarket-esports-late-game/README.md)
+- 2026-12-02 16 时扫描更新原帖：https://x.com/linda6248130564/status/2127995173535932858
+- 跟帖（带 via=k3H86f8）：https://x.com/linda6248130564/status/2127995175775748406
+- 交叉阅读：[5 天新号重注 Astralis 击败 Spirit](../mash3ry-polymarket-astralis-spirit/README.md)

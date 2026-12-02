@@ -16,3 +16,5 @@
 - 币安关于永续合约自动结算的官方规则页或当次复核结论。
 
 所有时间均为 Asia/Shanghai，除非另有注明。
+- 2026-12-02 16 时扫描更新原帖：https://x.com/chenke20266/status/2128038406819336623
+- 交叉阅读：[特朗普媒体比特币抵押融资与可转债回购](../chenke-trump-media-btc-secured-loan/README.md)
