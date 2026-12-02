@@ -9,6 +9,16 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-03 | NVIDIA 官方新闻稿确认 Kyber Galaxy 为与 SpaceX 共同设计的空间级 Vera Rubin NVL72，连接 72 颗 Rubin GPU 和 36 颗 Vera CPU；2027 年进入轨道来自官方博客。这是产品与发射计划，不是已建成的算力，不能自动买卖 NVDA 或 SPCX | [NVIDIA 官方确认与 SpaceX 共同设计 Kyber Galaxy：72 颗 Rubin GPU 的轨道 NVL72 平台，计划 2027 年进入轨道，不是已建成的算力，也不能自动买卖 NVDA 或 SPCX](reports/research/2026/wangyun-kyber-galaxy-2027/README.md) |
+| 2026-12-03 | 中国 2026 年 2 月八部门虚拟货币通知可对央行官网；11 月 28 日比特币收盘约 5.93 万美元、11 月 25 日现货 ETF 净流出 4.531 亿美元可对第三方数据。「一接盘就暴跌」是作者推演，不是交易规则，不能自动下单 | [中国未开放境内比特币交易、2026 年 2 月通知可对官方原文；「一接盘就暴跌」是作者推演，不是已验证交易规则](reports/research/2026/wangyun-china-btc-not-catching/README.md) |
+| 2026-12-03 | 越南 2026 年三季度 GDP 增长 9.95%、前九个月消费名义增速 13.4% 可对官方统计；13.4% 是现价口径，实际约 7.8%。把中国消费业态复制到越南不是已验证投资方法 | [越南 2026 年三季度 GDP 增长 9.95%、前九个月消费名义增速 13.4% 可对官方统计；把中国消费业态复制到越南不是已验证投资方法](reports/research/2026/rachidsettas-vietnam-consumer-2026/README.md) |
+| 2026-12-03 | 「先看完这 20 个 GitHub 再让 AI 动实盘」是工具清单，不是已验证交易系统；Jane Street、彭博等开源的是库或模拟器，不是可跟单策略，不能自动下单 | [「先看完这 20 个 GitHub 再让 AI 动实盘」是一份工具清单，不是已验证的交易系统；机构开源库也不等于可跟单策略](reports/investment/2026/waveking-20-github-ai-trading-tools/README.md) |
+| 2026-12-03 | Pulsar 官方账号宣布 2026 年 12 月 Pro 返现上调，但产品页未见完整阶梯条款，不能把「5%」写成无上限规则。原帖带邀请码，不能自动开卡 | [Pulsar 官方账号宣布 2026 年 12 月 Pro 返现上调，但不能把「5%」写成无上限规则；原帖带邀请码，也不是已验证的稳妥现金流](reports/investment/2026/oxrisker-pulsar-dec-5pct-cashback/README.md) |
+| 2026-12-03 | 作者新帖把澳门蚂蚁年容量写成「一年 50 万人民币、一个月约 24 万」，数字自己对不上，第三方指南的年限额也不是同一口径，仍未打开官方说明。不是盈利方法，不能自动转账 | [汇丰 Pulse 经澳门蚂蚁转回内地：这是作者的一笔截图经验，不是官方指引，更不是规避审核的方案](reports/investment/2026/oxmason-hsbc-pulse-macau-ant/README.md) |
+| 2026-12-03 | @oragnes 长文把「低并发单流约 94%」写成接近 B200，但官方闲时收入和媒体转述的单卡吞吐仍是竞品的约三到四成；财经报道把中国转运市场八卡 B200 写成约 1800 万元，与国际市场约 300 万—370 万元不是同一口径。不能自动买卖 NVDA 或华为 | [DeepSeek 开源昇腾推理路径可对官方说明，但「比 GB200 便宜 36%」是作者用未核租金报价测算，不能自动买卖英伟达或华为](reports/research/2026/minlibuilds-deepseek-ascend-inference-cost/README.md) |
+| 2026-12-03 | MOJO 官方中文账号列举五款当期稳定币理财宣传利率，最高一款名称含 Risk Capital，且含锁定期和额度上限，仍不是已验证收益率，不能自动申购或连接钱包 | [MOJO Earn 是交易所理财和 Morpho 金库的聚合入口，「稳定币最高 22%+」不是已验证收益率](reports/investment/2026/yijiangren-mojo-earn-22pct/README.md) |
+| 2026-12-03 | 作者再次称电竞实盘全是正数但利润很薄，仍无独立账单。策略结论不变，不能自动下单或连接钱包 | [Polymarket 电竞尾盘：逻辑是结算滞后，不是已验证的无风险收益](reports/investment/2026/chenke-polymarket-esports-late-game/README.md) |
+
 | 2026-12-02 | stepahead 官方页总盈亏约 +14.09 万美元、约 3.13 万个市场，与宣传的 13.74 万美元量级接近，但 economic_pnl 约 12.82 万、realized_market_pnl 仅约 4.76 万，可见同一 15 分钟盘两边数量并不相等。不能写成已锁定的完整集合套利，不能自动下单或连接钱包 | [stepahead 的公开页支持约 14 万美元量级盈利，但不能证明收益全部来自「涨跌两边买齐、价差锁定」](reports/arbitrage/2026/mash3ry-polymarket-stepahead-complete-set/README.md) |
 | 2026-12-02 | User982751655 的 economic_pnl 184,810 美元与「扣费后 18.5 万」几乎一致，但接口是 711 个市场、8,676 笔成交，不是 98 笔赢 93 笔；可见持仓还包括伊朗和电影盘。信息差故事未验证，不能自动下单或连接钱包 | [User982751655 的累计盈亏约 18.5 万美元可以对上，但「只做五国地方选举、98 笔赢 93 笔」与公开页不符](reports/investment/2026/mash3ry-polymarket-latam-europe-elections/README.md) |
 | 2026-12-02 | BuddhaYTorrance 页眉 121 个市场、总盈亏约 +9.47 万美元与宣传量级一致，可见持仓有 94 美分附近的合约，也有 6 美分的长线 Yes 和已亏光的 48 美分、70 美分仓位。不是已验证的临近结算无风险收益 | [BuddhaYTorrance 的公开页支持约 9.47 万美元盈利和 121 个市场，但可见持仓不都是「结果已定才买 90–97 美分」](reports/investment/2026/linda-buddhaytorrance-near-settlement/README.md) |

@@ -28,3 +28,10 @@
 
 - 更新帖：https://x.com/0xmason/status/2127387922651656456 ，2026-11-30 13:03:00 UTC（21:03:00 Asia/Shanghai）。已读全文，可见两张配图链接。
 - 本轮仍未打开微信、支付宝、AlipayHK 或蚂蚁银行的官方说明。
+
+
+## 2026-12-03 00 时扫描追加
+
+- 更新帖：https://x.com/0xmason/status/2128142646388424819 ，2026-12-02 15:02:00 UTC（23:02:00 Asia/Shanghai）。已读全文。再次引用 https://x.com/0xmason/status/2100895609054192086 ，该文章全文本轮仍未打开。
+- 第三方指南对支付宝（澳门）向内地汇款限额的转述（不是官方说明）：例如 https://www.travelclassroom.net/news/alipay-macau.html
+- 本轮仍未打开汇丰、蚂蚁银行、支付宝（澳门）官方说明。

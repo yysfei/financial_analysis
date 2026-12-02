@@ -36,3 +36,10 @@
 - [把 GTA 6 非官方移植写成 CUDA 壁垒已破](../python-xxt-nvda-cuda-moat/README.md)：讨论的是软件生态壁垒，不是本轮的推理单位成本测算。
 
 所有时间均为 Asia/Shanghai，除非另注明。
+
+
+## 2026-12-03 00 时扫描追加
+
+- 更新长文：https://x.com/oragnes/status/2128154014214971449 ，2026-12-02 15:47:10 UTC（23:47:10 Asia/Shanghai）
+- 《财经》报道的长桥/华尔街见闻转载（2026-12-02）：https://longbridge.com/zh-CN/news/307448129
+- 9 月彭博对 DeepSeek 采购至少 16 万颗昇腾 950DT 计划的报道方向：https://news.bloomberglaw.com/artificial-intelligence/deepseek-plans-big-huawei-ai-chip-order-to-power-new-data-center
