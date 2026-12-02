@@ -9,8 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-02 | 伯克希尔官方新闻稿确认沃伦·巴菲特于 2026-12-01 逝世，享年 96 岁；9 月已完成荣誉董事长与董事会主席交接。Yahoo Finance 显示 BRK-B 当天常规收盘 573.72 美元（收盘早于公告），19:19 EST 盘后 567.82 美元、约跌 1.03%，这不是下一正式交易日结果，也不是买卖信号 | [伯克希尔公告确认巴菲特于 2026-12-01 逝世，管理层已在 9 月完成交接；盘后约跌 1% 不是交易信号](reports/research/2026/oragnes-buffett-passing/README.md) |
+| 2026-12-02 | 亚马逊 12 月 1 日发布开放权重模型 Ergo。Bedrock 标价每百万输入 1 美元、输出 3 美元，以及 MXFP4 626 GB、BF16 2.22 TB，可对官方模型卡。AWS「约 26%」只对到 Synergy 的二次转述。这是产品观察，不能自动买卖 AMZN 或 NVDA | [亚马逊发布开放权重模型 Ergo：官方参数、定价和权重体积可对，不是已验证的买卖信号](reports/research/2026/minlibuilds-amazon-ergo/README.md) |
+| 2026-12-02 | 作者新帖写「电竞实盘100正数」，并称利润低到不够电费和 token。这是作者陈述，附件视频本轮未逐帧核对，不能写成已验证的 100 笔实盘账单。既有教程规则和纸面样本限制仍成立，不能自动下单或连接钱包 | [Polymarket 电竞尾盘：逻辑是结算滞后，不是已验证的无风险收益](reports/investment/2026/chenke-polymarket-esports-late-game/README.md) |
 | 2026-12-02 | DeepSeek 官方确认开源昇腾生产级推理代码，并公布 950DT 闲时约 118 元/卡小时、P50 首字时延 277 ms。官方问答另给出 SM100 闲时 47.5 美元/加速器小时。作者把竞品写成 GB200，以及每百万输出 1.32 元对 2.08 元、一张卡一年剩约 89.4 万元，是未核租金报价上的测算，不能自动买卖英伟达或华为 | [DeepSeek 开源昇腾推理路径可对官方说明，但「比 GB200 便宜 36%」是作者用未核租金报价测算，不能自动买卖英伟达或华为](reports/research/2026/minlibuilds-deepseek-ascend-inference-cost/README.md) |
-| 2026-12-02 | 新教程把电竞尾盘买入区间写成 0.85—0.99，并写必须在比赛进行中下单，因为结束后盘口通常会关闭。作者称纸面 5 战 5 胜、合计 +0.212 USDC，另称 DeepSeek 纸面全赢、实盘一笔也赢但很少。样本很小，视频未逐帧核对，不是已验证系统，不能自动下单或连接钱包 | [Polymarket 电竞尾盘：逻辑是结算滞后，不是已验证的无风险收益](reports/investment/2026/chenke-polymarket-esports-late-game/README.md) |
 | 2026-12-02 | 鲍曼 12 月 1 日证词确认将「很快敲定」巴塞尔 III 与 GSIB 框架，CET1 降幅 4.8%、5.2%、7.8% 可对 3 月提案估算，但规则尚未最终生效。eSLR「约 5 万亿美元」是监管头寸空间，不是已经放出的现金。GENIUS Act 实施规则 2027-01-18 生效。不能据此自动买入银行股或加密资产 | [鲍曼称巴塞尔 III 终局方案和 GSIB 框架将很快敲定，CET1 降幅是 3 月提案估算，不是已经生效的放水](reports/research/2026/oragnes-basel-gsib-genius-liquidity/README.md) |
 | 2026-12-02 | 12 月 1 日闭门问询已举行。黄仁勋书面开场陈述可对 The Verge 英文稿：称遵守出口管制，未向其判断会转运的客户出售受限芯片，据其所知 Megaspeed 未向中国转运，并称从未向 Alice Huang 提供敏感或保密信息。这是当事人陈述，不是调查结论。12 月 3 日公开听证仍是观察窗口，不能自动买卖 NVDA | [黄仁勋复职后的国会调查声明](reports/research/2026/hqinjarsy-nvidia-congress-after-reinstatement/README.md) |
 | 2026-12-02 | 转数快接银联「12 月中上线、首批约 9 家、中资为主」目前是媒体转述的市场消息，项目仍在内部测试，未见金管局或银联国际正式公告。微信香港 / AlipayHK 汇损 1.3%–1.7% 和零手续费未经核对。不能自动开户或转账 | [转数快接银联「12 月中上线、首批 9 家」目前是媒体消息，不是已公布的官方开通；汇损和零手续费未核](reports/research/2026/oxmason-fps-unionpay-mid-dec/README.md) |
