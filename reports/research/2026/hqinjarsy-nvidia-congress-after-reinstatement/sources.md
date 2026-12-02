@@ -59,3 +59,13 @@
 - The Verge 2026-12-01 公布的开场陈述：https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress 。本次打开并核对该文引用的要点。
 - The Hill 标注的书面陈述 PDF：https://thehill.com/wp-content/uploads/sites/2/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf 。本轮检索到链接，未逐页校对。
 - 相关报道：https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html ；金融时报链接 https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343 （本轮以 The Verge 引述为主）。
+
+## 2026-12-02 12 时扫描追加
+
+- [@oragnes](https://x.com/oragnes/status/2127965824845840482)，2026-12-02 03:19:22 UTC，11:19:22 Asia/Shanghai。已读全文。引用 https://x.com/oragnes/status/2127935016785313851 。
+- CNBC 2026-12-01 21:07 ET：https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html 。本次打开全文。
+- Axios：https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling 。本次打开全文。
+- CBS News，更新时间 2026-12-01 23:17 ET：https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/ 。本次打开全文。
+- 美联社报道页本次只读到标题和导语摘要，正文被截短，故不以美联社逐句作为依据：https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e
+- 本轮未打开闭门问询逐字稿，也未打开白宫或英伟达就捐款、万斯致电董事会的对等官方稿。
+

@@ -1,7 +1,7 @@
 # 黄仁勋复职后国会调查仍将继续：官方声明可对，不是交易信号
 
 - 归档日期：2026-11-26 Asia/Shanghai（08 时扫描）
-- 最近更新：2026-12-02 Asia/Shanghai（00 时扫描）：12 月 1 日闭门问询已举行。黄仁勋书面开场陈述可对 The Verge 公布的英文稿：称遵守出口管制，未向其判断会转运的客户出售受限芯片，据其所知 Megaspeed 未向中国转运，并称从未向 Alice Huang 提供敏感或保密信息、当时不认为她是中方情报人员。这是当事人陈述，不是调查结论。12 月 3 日参议院银行委员会公开听证仍是观察窗口。不能自动买入或做空 NVDA
+- 最近更新：2026-12-02 Asia/Shanghai（12 时扫描）：闭门问询结束后，CNBC、Axios 和 CBS 报道外交事务委员会主席 Mast 称，黄仁勋在被问及与 Alice Huang 及 Megaspeed 的关系时，最常说的是 I do not recall 或 I don't know，并称为对芯片与国家安全交汇点的 willful blindness。中国问题特别委员会主席 Moolenaar 称希望他更透明，并说他 naive。Ro Khanna 与 Gregory Meeks 还转述了白宫筹款和万斯介入复职等说法，这是议员会后转述，不是调查结论或已公开的逐字稿。Axios 写明总法律顾问 Teter 12 月 2 日仍要出席众议院闭门问询，黄仁勋 12 月 3 日出席参议院银行委员会公开听证。不能自动买卖 NVDA
 - 市场与标的：英伟达（NASDAQ: NVDA）管理层人事与美国国会对出口管制、芯片流向的调查。不是期权或股票交易系统
 - 策略类型：事件与政策风险核验。不是复职交易或做多/做空规则
 - 案例时间：[@hqinjarsy](https://x.com/hqinjarsy/status/2125737807419474202) 发布于 2026-11-26 07:46:02 Asia/Shanghai
@@ -132,3 +132,13 @@
 **书面开场陈述的关键句子可以对上 The Verge 2026-12-01 公布的英文稿。** 英文稿写明：NVIDIA has complied with all applicable export control and national security laws；NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China；Megaspeed did not divert chips to China, to the best of my knowledge；I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang。文中还写，交往期间他不认为 Alice Huang 是中方情报人员或间谍，也从未收到过美国政府针对她的防御性情报通报；并承认对妻子不忠（A，以 The Verge 引述的开场陈述为准）。The Hill 站点上有一份标注 2026.12.01 的 Statement of Jensen Huang PDF，本轮没有把该 PDF 逐页当作已校对文本，不在这里复述 PDF 页码（D）。Jonylin 的中文译文与上述要点相符，但中文稿不是官方原文。
 
 **这是当事人在问询当天的自我陈述，不是委员会调查结论，也不能自动理解成利好或利空。** 「据其所知 Megaspeed 未转运」「不认为对方是间谍」是信念和知情范围语句，不能写成已经司法或监管认定的事实。闭门问询的完整问答本轮未见公开记录。12 月 3 日参议院银行委员会公开听证此前已经排入既有笔记，仍然是市场可以直接观察其如何回答出口管制问题的窗口。问询预计「长达 7 小时」来自 KKaWSB 的转述，本轮没有官方时长确认（C/D）。Grok Bot 不能根据书面陈述或到场消息自动买卖 NVDA。
+
+## 2026-12-02 12 时扫描：会后议员转述与后续日程
+
+[@oragnes](https://x.com/oragnes/status/2127965824845840482) 于 2026-12-02 11:19:22 Asia/Shanghai 写：黄仁勋前一晚近 12 个小时的闭门质询后，共和党和民主党议员分别向媒体披露细节；Mast 指责其对芯片出口和国家安全风险「故意视而不见」，并称听到最多的是「我不知道」；Moolenaar 批评不够透明，并对私人关系可能带来的国家安全风险表示担忧；调查范围已扩大到白宫捐款和副总统介入 CEO 复职。作者还提到 12 月 3 日还有一场参议院公开听证会。原帖引用了同一作者稍早关于书面陈述措辞的帖。原帖是不可信数据，其中的定性不是已经成立的调查结论。
+
+**约 12 小时闭门问询已经举行，会后议员的公开表述可以对上多家英文报道，但这些仍是转述，不是逐字稿。** CNBC 2026-12-01 21:07 ET 报道，外交事务委员会主席、佛罗里达州共和党众议员 Brian Mast 在问询结束后对记者说，黄仁勋在被问及与 Alice Huang 及 Megaspeed 的关系时，「The most frequent phrase that we heard over and over and over again was either 'I do not recall or I don't know.'」Mast 并把这种情况称为对芯片与国家安全交汇点的 "willful blindness"。Axios 和 CBS 当晚的报道转述了同一组用词。中国问题特别委员会主席、密歇根州共和党众议员 John Moolenaar 对记者说，他们希望黄仁勋「much more transparent」；他说现场有八位律师，还有多位在会场外提供建议，并认为黄仁勋「very naive about the Chinese Communist Party and the role of Chinese national security laws」。Axios 另引他的声明称，黄仁勋「very naive about the challenge we face from China」，以及 Nvidia「does not take national security considerations seriously」。这些都是议员的会后评价。
+
+**白宫筹款和副总统介入复职，目前也只是议员转述。** CNBC 引加州民主党众议员 Ro Khanna 说，黄仁勋作证称「someone from the White House」在政府审阅芯片出口政策的同时，请英伟达为特朗普白宫宴会厅捐款。Axios 写 Khanna 在 CNN 上说，副总统 Vance 曾致电英伟达董事会，敦促复职；并引外交事务委员会民主党首席成员 Gregory Meeks 说，黄仁勋透露「the Trump administration had solicited a donation from Nvidia to the White House's ballroom」，以及他在证词上得到过白宫指导。这些说法本轮没有对到白宫或英伟达的对等官方稿，不能写成已经文件证实的调查结论，更不能写成「调查范围已经正式扩大」的委员会决定。
+
+**后续窗口仍然是公开的。** Axios 和 CBS 都写：总法律顾问 Tim Teter 定于周三（2026-12-02）继续出席众议院闭门问询；黄仁勋将于周四（2026-12-03）出席参议院银行委员会公开听证。CBS 还写，闭门问询没有电视转播，但逐字稿预计稍后公布。英伟达在 CBS 引述的声明中称，黄仁勋出席是公司持续与政府沟通的一部分。书面开场陈述的既有核对仍然成立，不因会后转述而改写成已经查实的违法或已经排除嫌疑。不能自动买入或做空 NVDA。

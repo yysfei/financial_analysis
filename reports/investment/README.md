@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-02 | mash3ry 把天气盘窄温档买 NO 写成「稳赚的规则漏洞」，并给出 sailor82 三天 10,870 美元、整月 5,193 美元。窄档 NO 是公开合约结构，不是漏洞；官方盈亏本轮未核到。带邀请链接和跟单机器人，不能自动下单或连接钱包 | [sailor82：天气盘窄温档买 NO 不是规则漏洞，成绩本轮未核](2026/mash3ry-polymarket-sailor82-weather-no/README.md) |
+| 2026-12-02 | mash3ry 称 fantasy7788 靠 CS2 冠军赛累计盈利 217 万美元，并与 fantasy8877 构成「真假美猴王」。官方盈亏、三笔重仓和身份本轮均未核到。这是方向性冷门重注，不是尾盘套利，不能自动下单或连接钱包 | [fantasy7788：电竞冷门重注不是已验证策略，217 万美元本轮未核](2026/mash3ry-polymarket-fantasy7788-underdog/README.md) |
 | 2026-12-02 | 作者新帖写「电竞实盘100正数」，并称利润低到不够电费和 token。这是作者陈述，附件视频本轮未逐帧核对，不能写成已验证的 100 笔实盘账单。既有教程规则和纸面样本限制仍成立，不能自动下单或连接钱包 | [Polymarket 电竞尾盘：逻辑是结算滞后，不是已验证的无风险收益](2026/chenke-polymarket-esports-late-game/README.md) |
 | 2026-12-02 | TipRanks 官方 MCP 可把分析师一致预期、目标价和 Smart Score 接入 Claude 等工具，接口是只读投研数据。评分和一致预期不是交易信号，不能自动下单 | [TipRanks 官方 MCP 可把分析师一致预期和 Smart Score 接入 Claude 等工具，这是投研数据接口，不是交易信号](2026/bober-tipranks-claude-mcp/README.md) |
 | 2026-12-02 | Bitget rToken 官方说明是代币化美股经济敞口而非直接持股，可作保证金和借贷。作者是体验官，存在利益冲突。「7 号 23 小时」对应美国现货夜盘计划启动日美东 12 月 6 日（北京时间 12 月 7 日 10:00），与 rToken 部分代码 24/7 不是同一件事。不能开户、下单或连接钱包 | [Bitget rToken 是代币化美股敞口而非直接持股，可作保证金和借贷；作者是体验官。23 小时交易官方启动日是美东 12 月 6 日](2026/yijiangren-bitget-rtoken-tokenized-stocks/README.md) |
