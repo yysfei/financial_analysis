@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-03 | Entropy 上新的是 SOXL 的 15 倍永续合约，不是把官方 3 倍 ETF 改成 15 倍。当时未平仓大约只有 20 万美元，资金费率约 5.5% 折年只是快照。叠加日重置和杠杆后路径依赖很强，不是已验证方法，不能连接钱包或自动下单 | [Entropy 上新的是 SOXL 的 15 倍永续，不是官方 3 倍 ETF 改成 15 倍](reports/investment/2026/entropyio-soxl-15x-perp/README.md) |
+| 2026-12-03 | Allencake 新公开的 Grok Bot 七智能体仓库可对 README：默认只有纸面账本，没有交易所适配器。原帖「大概率能让你赚不少」与仓库说明不符，不是已验证的 24 小时盈利机器人，不能自动下单或连接钱包 | [Allencake 的 Grok Bot 七智能体仓库是纸面交易台，不是能赚钱的 24 小时实盘机器人](reports/investment/2026/waveking-grok-bot-paper-desk/README.md) |
 | 2026-12-03 | NVIDIA 官方新闻稿确认 Kyber Galaxy 为与 SpaceX 共同设计的空间级 Vera Rubin NVL72，连接 72 颗 Rubin GPU 和 36 颗 Vera CPU；2027 年进入轨道来自官方博客。这是产品与发射计划，不是已建成的算力，不能自动买卖 NVDA 或 SPCX | [NVIDIA 官方确认与 SpaceX 共同设计 Kyber Galaxy：72 颗 Rubin GPU 的轨道 NVL72 平台，计划 2027 年进入轨道，不是已建成的算力，也不能自动买卖 NVDA 或 SPCX](reports/research/2026/wangyun-kyber-galaxy-2027/README.md) |
 | 2026-12-03 | 中国 2026 年 2 月八部门虚拟货币通知可对央行官网；11 月 28 日比特币收盘约 5.93 万美元、11 月 25 日现货 ETF 净流出 4.531 亿美元可对第三方数据。「一接盘就暴跌」是作者推演，不是交易规则，不能自动下单 | [中国未开放境内比特币交易、2026 年 2 月通知可对官方原文；「一接盘就暴跌」是作者推演，不是已验证交易规则](reports/research/2026/wangyun-china-btc-not-catching/README.md) |
 | 2026-12-03 | 越南 2026 年三季度 GDP 增长 9.95%、前九个月消费名义增速 13.4% 可对官方统计；13.4% 是现价口径，实际约 7.8%。把中国消费业态复制到越南不是已验证投资方法 | [越南 2026 年三季度 GDP 增长 9.95%、前九个月消费名义增速 13.4% 可对官方统计；把中国消费业态复制到越南不是已验证投资方法](reports/research/2026/rachidsettas-vietnam-consumer-2026/README.md) |
