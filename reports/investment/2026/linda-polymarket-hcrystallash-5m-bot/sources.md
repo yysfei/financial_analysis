@@ -20,3 +20,11 @@
 ## 未打开
 
 - 全量 activity 与机器人源码或托管说明
+
+
+## 2026-12-03 20 时追加
+
+- https://x.com/mash3ry/status/2128433441570250838
+  - 发布时间：2026-12-03T10:17:31.000Z（2026-12-03 18:17:31 Asia/Shanghai）
+  - 链接：https://polymarket.com/zh/@hcrystallash?via=wan
+- 再次打开 https://polymarket.com/@hcrystallash ：总盈亏约 +$298.7K，Markets Traded 151,992，总成交量约 33.1M，持仓价值约 $1,032.59，最大赢利约 $2,268.83

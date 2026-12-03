@@ -39,3 +39,30 @@
 - https://x.com/KKaWSB/status/2128372705028366843
 - https://bitcoin.org/bip/360/
 - https://bip361.org/
+
+
+## 2026-12-03 20 时追加
+
+### 原帖与转述
+
+- https://x.com/oragnes/status/2128421595085689262 （长文：https://x.com/i/article/2128408077972209664）
+- https://x.com/BiteyeCN/status/2128404428218863677
+- https://x.com/entropyIO/status/2128408550942855522 及被转发的 https://x.com/i/status/2128407538853159025
+- https://x.com/entropyIO/status/2128408840421171652
+- https://x.com/tychozzz/status/2128421423903600955
+- https://x.com/chenke20266/status/2128421662634992084
+- https://x.com/innomad_io/status/2128451578759958877
+- https://x.com/yijiangren/status/2128462667841192152
+- https://x.com/MinLiBuilds/status/2128462017757659555
+- https://x.com/HoodyLiu/status/2128446182771044523
+- https://x.com/AlchainHust/status/2128443809612919279
+
+### 本轮打开的页面
+
+| 来源 | 访问结果 | 支撑的主张 | 明确不支撑的主张 |
+| --- | --- | --- | --- |
+| https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography | 本次打开新闻稿 | 2035 年总体目标；高价值和高影响系统 2030 年完成密钥建立、2031 年完成数字签名迁移 | 不是比特币已被破解的证据 |
+| https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf | 本次检索并阅读官方 PDF 中关于时间表的段落 | 历史迁移通常 10–20 年；EO 14412 与 OMB M-26-15 的 2030/2031 截止日期 | 不能把联邦系统时间表写成比特币协议激活日 |
+| https://blog.cloudflare.com/pq-is-still-safe | 本次打开 2026-12-01 全文 | Anthropic 格密码论文为理论研究；已部署 ML-KEM/ML-DSA 仍被评估为安全；发文日人类流量的 73% 已使用后量子加密 | 不能用这篇博客否定 NSA 要求提前迁移 |
+| https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears | 本次打开，文内时间为 2026-12-03 06:48 ET | 报道自 UTC 午夜最多约跌 11%、一度跌破 53,000 美元；清算、ETF 流入和贵金属对比 | 文章里同时出现过约 55,211.79 美元的页面行情戳，不能指定唯一现价 |
+| crypto.news 等对 Hunter Beast 减持的报道 | 本次检索并阅读转述 | @cryptoquick 称因无法承受波动卖出一部分，并称没有内幕 | 不能把未证明归属的大额转入写成他的卖单 |
