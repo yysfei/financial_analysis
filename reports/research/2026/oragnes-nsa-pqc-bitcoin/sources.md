@@ -66,3 +66,13 @@
 | https://blog.cloudflare.com/pq-is-still-safe | 本次打开 2026-12-01 全文 | Anthropic 格密码论文为理论研究；已部署 ML-KEM/ML-DSA 仍被评估为安全；发文日人类流量的 73% 已使用后量子加密 | 不能用这篇博客否定 NSA 要求提前迁移 |
 | https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears | 本次打开，文内时间为 2026-12-03 06:48 ET | 报道自 UTC 午夜最多约跌 11%、一度跌破 53,000 美元；清算、ETF 流入和贵金属对比 | 文章里同时出现过约 55,211.79 美元的页面行情戳，不能指定唯一现价 |
 | crypto.news 等对 Hunter Beast 减持的报道 | 本次检索并阅读转述 | @cryptoquick 称因无法承受波动卖出一部分，并称没有内幕 | 不能把未证明归属的大额转入写成他的卖单 |
+
+## 2026-12-04 00 时追加
+
+- https://x.com/oragnes/status/2128504292642562150
+- https://x.com/EV_Trapper/status/2128368929223438652
+- https://x.com/MrRyanChi/status/2128514576891166866
+- https://x.com/chenke20266/status/2128522123136442421
+
+本轮打开了 EV_Trapper 原帖和 MrRyanChi 长文全文。挑战图中的题目格式与 oragnes 转述方向一致，但本轮没有把图片中的全部数学符号做成逐字校对表。各链迁移时间表、CIRG 估算和 Coinbase 约 690 万枚统计未打开原始来源。
+
