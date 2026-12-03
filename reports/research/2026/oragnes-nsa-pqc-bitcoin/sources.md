@@ -28,3 +28,14 @@
 - 2015/2016 年 CNSA 套件官方 PDF 原文
 - Anthropic 被作者称为「涉及格密码学」的那篇研究原文
 - 各主要交易所、托管人或比特币客户端的 PQC 路线图
+
+## 2026-12-03 16 时追加
+
+- https://x.com/elonmusk/status/2128358091607642482 （「Very important to upgrade your cryptography...」，链接 NSA 新闻稿）
+- https://x.com/elonmusk/status/2128373091260633307 （「Ur btc is safe (for now)」）
+- https://x.com/oragnes/status/2128379107503403088
+- https://x.com/oragnes/status/2128365296817938789
+- https://x.com/miles_mazy/status/2128399085296066781
+- https://x.com/KKaWSB/status/2128372705028366843
+- https://bitcoin.org/bip/360/
+- https://bip361.org/

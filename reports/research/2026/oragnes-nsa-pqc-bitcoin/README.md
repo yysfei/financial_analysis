@@ -1,6 +1,7 @@
 # NSA 要求加快转向后量子密码：联合声明写明尚非即时广泛威胁，不能写成比特币已被破解
 
 - 归档日期：2026-12-03 Asia/Shanghai（12 时扫描）
+- 最近更新：2026-12-03 Asia/Shanghai（16 时扫描）
 - 市场与标的：美国政府关于后量子密码（PQC）迁移的官方指引，以及比特币使用的 secp256k1 / SHA-256 是否已被实用性破解。不是交易策略
 - 策略类型：密码学与加密资产风险的事实核验。不是套利，也不是「现在买入或卖出比特币」的信号
 - 案例时间：主帖 [@oragnes](https://x.com/oragnes/status/2128283364155384235) 发布于 2026-12-03T00:21:10.000Z（2026-12-03 08:21:10 Asia/Shanghai）；后续帖 [中本聪 2010 年讨论](https://x.com/oragnes/status/2128307421743575378) 在 09:56:46；[@KKaWSB](https://x.com/KKaWSB/status/2128338296824901989) 转述八家公司联名声明在 11:59:27
@@ -70,3 +71,19 @@
 | 日期（Asia/Shanghai） | 检查 | 改动 | 仍开放 |
 | --- | --- | --- | --- |
 | 2026-12-03 | 首轮：两则 oragnes 原帖、KKaWSB 转述、NSA 新闻稿、CISA 联合声明、八家公司联名页、中本聪档案 | 新建笔记 | 披露细节、CNSA 原文逐句、各平台迁移时间表 |
+| 2026-12-03 16 时 | 马斯克转发 NSA 稿并另写「Ur btc is safe (for now)」；核对 BIP-360 与 BIP-361 公开草案 | 文末追加补充节，不改写既有结论 | BIP-360 地址前缀逐字核对、SHRINCS 报告原文、各草案激活时间表 |
+
+## 2026-12-03 16 时补充：马斯克转发不是「比特币已被证实失守」，BIP-360 与 BIP-361 仍是草案
+
+同一下午时间线里，[@miles_mazy](https://x.com/miles_mazy/status/2128399085296066781)、[@oragnes](https://x.com/oragnes/status/2128365296817938789)、[@KKaWSB](https://x.com/KKaWSB/status/2128372705028366843) 等人把马斯克 13:18 Asia/Shanghai 的帖子读成「亲自证实、行业巨震」。该帖正文是：「Very important to upgrade your cryptography. Older protocols are no longer secure.」并链接 [NSA 2026-12-02 新闻稿](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)。稍后马斯克另写：「Ur btc is safe (for now)」。这与既有结论一致：官方在催迁移，并没有宣布比特币已被实用性破解；把转发 NSA 稿写成「大饼已经被解开」，超出原文。
+
+[@oragnes](https://x.com/oragnes/status/2128379107503403088) 补充了四条比特币社区路线，并正确写明它们都还在草案阶段、没有激活日程。本轮打开了公开草案页，核对如下。
+
+**BIP-360（P2MR）存在，核心机制与原帖方向一致。** [BIP 360: Pay-to-Merkle-Root](https://bitcoin.org/bip/360/) 提议一种接近 Taproot、但去掉密钥路径花费的新输出类型，目标是抵抗对已长期暴露公钥的「长期暴露」量子攻击；草案写明，它本身还不能抵御交易在内存池等待确认时的「短期暴露」攻击，后者可能需要另提后量子签名方案（A）。原帖写它不含后量子签名算法、先打地基，这一层可以核对。本轮没有把「bc1z」地址前缀写成已在草案里逐字核到（D）。
+
+**BIP-361 也存在，但是有争议的迁移与日落草案，不是已经激活的冻结。** [BIP-361](https://bip361.org/) 由包括 Jameson Lopp 在内的作者提出：在后量子输出类型落地之后，Phase A 禁止再向量子脆弱地址打入资金；Phase B 在激活后的一个被充分公告的标志日——草案正文写的是激活五年后——使 ECDSA/Schnorr 花费失效（A）。原帖把节奏写成「激活 3 年后禁止再往老地址打钱，再过 2 年封死普通转账」。3+2 的拆分与当前草案页「Phase B 为激活五年后」并不逐句相同，不能把原帖的两年分段写成已定规则（A/C）。Phase C 仍写明待研究。支持与反对意见都还是共识争论，没有激活时间表。
+
+Fireblocks PQB 的成本从约 59 美元降到约 3 美元、仍需可接受这类交易的矿工通道，已在既有 [PQB 笔记](../oragnes-fireblocks-pqb/README.md) 核对，本篇不重写。SHRINCS 等签名方案本轮没有打开新的安全分析报告原文（D）。
+
+既有结论不改写：这是加速迁移的官方呼吁和仍在讨论的协议草案，不是已经证实的比特币破解，也不是买卖信号。不能自动迁移资金或连接钱包。
+
