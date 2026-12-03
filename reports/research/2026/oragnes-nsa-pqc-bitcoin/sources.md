@@ -76,3 +76,13 @@
 
 本轮打开了 EV_Trapper 原帖和 MrRyanChi 长文全文。挑战图中的题目格式与 oragnes 转述方向一致，但本轮没有把图片中的全部数学符号做成逐字校对表。各链迁移时间表、CIRG 估算和 Coinbase 约 690 万枚统计未打开原始来源。
 
+
+
+## 2026-12-04 04 时追加
+
+- [@yijiangren 2026-12-04 00:16:51 Asia/Shanghai](https://x.com/yijiangren/status/2128523870730944812)，引用 CZ 原帖。已读全文。
+- [CZ 原帖](https://x.com/cz_binance/status/2128499619986657387)。已读全文。
+- BNB Chain 官方博客 2026-12-03：https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security 本次打开全文。支撑：4–8 周是测试网目标，约 2027 年 1 月；尚未宣布主网激活日；BEP-713 / BEP-736；用户现阶段不必转移资金。不支撑：把 CZ 的「4 到 8 周转向 PQC」写成主网已经切换。
+- [@RachidSettas 01:00:02](https://x.com/RachidSettas/status/2128534736201212296)。已读全文；联名声明和论文与既有材料重复，RSA-2048 传闻在原文中也写明未证实。
+- [@blackanger 引用 oragnes 减持帖](https://x.com/blackanger/status/2128555119474274679)；[@blackanger 蜜罐帖](https://x.com/blackanger/status/2128543173421195445)。未超出既有补充范围。
+- [@MrRyanChi 转发 connectfarm1](https://x.com/MrRyanChi/status/2128554012471386397)，https://x.com/connectfarm1/status/2128509587531968556 。已读可见正文。

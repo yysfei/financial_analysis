@@ -20,3 +20,13 @@
 - 富瑞、汇丰研究报告原文。
 - 2026-11-25 的最新行情与股本。
 - 配图文字。
+
+
+## 2026-12-04 04 时追加
+
+- MiniMax 官方博客：https://www.minimax.io/blog/m4 本次打开。支撑：2.74T / 66B 激活 / 1M 上下文，以及 0.80 / 3.10 / 0.05 美元的 API 报价。950DT 对 GB300 的 3 倍吞吐量是公司主张，并引用 SemiAnalysis 的 Kimi 数据，本轮未复测。
+- 官方介绍帖（被时间线引用）：https://x.com/MiniMax_AI/status/2128508504067436763 。已读可见正文，含 Open weights to follow、100 TPS 和 0.8 / 3.1 美元报价。
+- [@AYi_AInotes](https://x.com/AYi_AInotes/status/2128525232860451003) 及其引用的 https://x.com/AYi_AInotes/status/2128507316261859705
+- [@MinLiBuilds](https://x.com/MinLiBuilds/status/2128530938892267669)、[@servasyy_ai](https://x.com/servasyy_ai/status/2128531117972324763)
+- 腾讯行情接口（本次读取，第三方）：https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk00100,day,,,10,qfq 以及同期报价字段。2026-12-03 收盘 132.6 港元、涨跌幅 19.14%、最高 137.3 港元、成交额 4,784,731,054.22 港元。不是港交所官方公告。
+- 《动区》2026-12-03 17:30：https://www.blocktempo.com/minimax-m4-m78-leaked-demos-hk-stock-surge-19-percent/ 该文发稿时仍写官方尚未确认 M4；其后官方博客已发布，价格数字可与腾讯接口互相对照。

@@ -90,3 +90,13 @@
 - The Independent 2026-12-02：https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-testimony-congress-nvidia-trump-ballroom-b3095549.html 。本次打开全文，用于 2,500 万美元和 50%/25% 的会后口述转述。
 - The Deep Dive 对同一组口述的二次转述：https://thedeepdive.ca/half-of-nvidias-china-chip-sales-was-trumps-initial-demand-lawmaker-says/ 。只作对照，不以其中未打开的证券文件数字作为已核事实。
 - 本轮仍未打开闭门问询逐字稿，也未打开白宫、商务部或英伟达就捐款金额和分成比例的对等官方稿。
+
+
+## 2026-12-04 04 时扫描追加
+
+- [@GoSailGlobal 01:11:55](https://x.com/GoSailGlobal/status/2128537727859937338)，引用 https://x.com/GoSailGlobal/status/2128337479233409200
+- [@TinkerBofe 01:07:16](https://x.com/TinkerBofe/status/2128536557455827417)
+- 参议院银行委员会官方听证页：https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls 本次打开。
+- 书面证词 PDF：https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf 本次依据已读到的书面陈述内容核对关键句子。
+- CNBC 滚动报道，页面更新 2026-12-03 2:19 PM EST：https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html 本次打开。盘中「下跌约 1%」不是官方收盘价。
+- AP 报道标题页本次打开不完整，不以未读全文作为依据：https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df

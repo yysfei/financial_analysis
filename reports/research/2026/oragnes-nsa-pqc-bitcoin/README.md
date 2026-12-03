@@ -119,3 +119,16 @@ Fireblocks PQB 的成本从约 59 美元降到约 3 美元、仍需可接受这�
 同一窗口里还有 [@chenke20266](https://x.com/chenke20266/status/2128522123136442421) 重复「老马说 BTC 暂时安全」，以及若干把沉睡地址或「远古巨鲸抛售」直接写成危机的帖子。这些没有超出 20 时补充已经核对过的范围，不再单列新的链上数字。
 
 既有结论维持不变：这是可核对的官方加速迁移、仍在讨论的草案，以及一次可报道的市场冲击，不是已经证实的比特币破解，也不是买卖信号。2.5 亿美元挑战改变不了这一点。不能自动买卖或连接钱包。
+
+
+## 2026-12-04 04 时补充：CZ 所说「4 到 8 周转向后量子」应对官方博客的测试网目标，不是主网已经切换
+
+04 时扫描的时间线里，同一主题仍在扩散。[@yijiangren](https://x.com/yijiangren/status/2128523870730944812) 引用了币安创始人 CZ 的帖，并把当天行情写成「主力砸够了、把散户合约爆掉、再大口吃货」。[@RachidSettas](https://x.com/RachidSettas/status/2128534736201212296) 用长文重述八家公司联名声明和 Anthropic 的四篇论文，同时写明「某实验室攻破 RSA-2048」尚未得到证实。[@blackanger](https://x.com/blackanger/status/2128555119474274679) 引用 [@oragnes](https://x.com/oragnes/status/2128382797295558755) 关于 BIP-360 开发者减持的旧帖；另一条则转述「中本聪早期、公钥已暴露的比特币构成量子计算蜜罐」。[@MrRyanChi](https://x.com/MrRyanChi/status/2128554012471386397) 转发 [@connectfarm1](https://x.com/connectfarm1/status/2128509587531968556)，提醒「抗量子 / 抗 AI」可能再次变成发币叙事，且「大概率是矿币」，要准备迎接新的骗局。既有结论不改写，只补充本轮核对过的新材料。
+
+**BNB Chain 官方博客把「4 到 8 周」写成测试网目标，并且明确还没有主网激活日。** [BNB Chain’s Next Steps in Post-Quantum Security](https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security) 标注 2026-12-03，文中写：作为持续迁移工作的一部分，网络提出 BEP-713 四阶段路线图；下一步是让开发者使用内置函数验证后量子签名，智能账户是首个实际焦点；「We're targeting testnet availability in 4–8 weeks, around January 2027」；更新后的技术路线图才会确定范围和日程，「we have not announced a mainnet activation date」；现阶段用户和开发者不必因此转移资金或更换钱包；「Assets on BNB Chain remain secure against the known AI and quantum attacks」（A）。Phase 0 对应草案 BEP-736 的预编译验证函数，并计划先在 ERC-4337 智能账户上测试；Phase 2 的账户与签名密钥、Phase 3 的共识替换需要硬分叉，后者还依赖更多研究（A）。
+
+**CZ 原帖的措辞比官方博客更宽，不能把两句话当成同一件事。** [CZ 原帖](https://x.com/cz_binance/status/2128499619986657387) 写：不必恐慌，但需要大量行动；比特币和加密的加密方案通常比传统互联网更新、也更开源，升级相对容易一些，但仍是大量工作；「@BNBChain has been preparing for post-quantum security for months and aims to move to PQC within 4-8 weeks, with most of the ecosystem projects also moving at similar speeds」；他也会花时间协助包括比特币在内的其他项目（A）。官方博客同样写了「已经准备数月」，但把 4 到 8 周落在测试网可用性，而不是全链切换。因此，不能把 CZ 的「move to PQC within 4-8 weeks」理解成 1 月底主网将全部改用后量子签名，也不能把它当成比特币或其他链已经排好同等时间表。
+
+**「主力砸盘后吃货」是叙事，不是已验证规则。** yijiangren 把电影《头号玩家》和「要砸得足够多」写成对当天行情的解释，没有给出可核对的账户、成交或仓位数据，不能当成可执行的抄底方法（C）。RachidSettas 文中的八家公司名单（OpenAI、Anthropic、Google、Microsoft、Apple、Amazon、Oracle、Cloudflare）和 Anthropic 四篇论文，已在既有笔记里对过官方联名声明和 Cloudflare 博客，不构成新的破解证据；他自己也写明 RSA-2048 被攻破的传闻尚未证实（A）。Hunter Beast 减持、沉睡地址异动，以及「公钥已暴露地址像蜜罐」这类讨论，没有超出 20 时和 00 时补充已经核对过的范围；Coinbase 统计约 690 万枚属于公钥已暴露地址，此前已标注为未打开原始来源（D）。connectfarm1 关于「抗量子币可能再次变成骗局」的提醒，是对发币叙事的警告，不是已验证的交易品种名单，本轮也不点名任何具体代币。
+
+既有结论维持不变：这是可核对的官方加速迁移和仍在讨论的草案，加上各链自己的测试或升级安排，不是已经证实的比特币或 BNB 破解，也不是买卖信号。不能自动迁移资金、连接钱包或根据「4 到 8 周」自动交易。
