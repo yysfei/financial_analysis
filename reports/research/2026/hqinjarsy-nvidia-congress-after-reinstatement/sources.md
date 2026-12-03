@@ -78,3 +78,15 @@
 - NBC News 2026-12-01：https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280
 - CNBC 国债稿 2026-12-02 04:31 ET：https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html
 - CNBC 油价稿：https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html
+
+
+## 2026-12-03 08 时扫描追加
+
+- [@TinkerBofe 06:36 帖](https://x.com/TinkerBofe/status/2128257070046855370)，2026-12-02T22:36:41.000Z，2026-12-03 06:36:41 Asia/Shanghai。已读全文。
+- 被引用的 [@OccupyDemocrats 帖](https://x.com/OccupyDemocrats/status/2128174798228652361)，2026-12-02T17:09:46.000Z。已读全文；其中 bribe、treason 等定性不是调查结论。
+- [@hqinjarsy 06:38 帖](https://x.com/hqinjarsy/status/2128257505432396062)，2026-12-02T22:38:25.000Z。已读全文，属于策略评论。
+- [@wangyunWY0203 07:53 帖](https://x.com/wangyunWY0203/status/2128276363908141174)，2026-12-02T23:53:21.000Z。已读；私人关系细节不作为交易方法写入。
+- Meeks 2026-12-01 书面声明：https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ 。本次打开全文。
+- The Independent 2026-12-02：https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-testimony-congress-nvidia-trump-ballroom-b3095549.html 。本次打开全文，用于 2,500 万美元和 50%/25% 的会后口述转述。
+- The Deep Dive 对同一组口述的二次转述：https://thedeepdive.ca/half-of-nvidias-china-chip-sales-was-trumps-initial-demand-lawmaker-says/ 。只作对照，不以其中未打开的证券文件数字作为已核事实。
+- 本轮仍未打开闭门问询逐字稿，也未打开白宫、商务部或英伟达就捐款金额和分成比例的对等官方稿。

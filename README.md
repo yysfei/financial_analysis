@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-03 | Durov 在迪拜大会上公布新闻流、Mac 本地代理、免费云和 GRAM 钱包内质押，方向可对会议报道；Telemarket 是社区预测市场，官方费用页给出吃单公式且平台自称不抽成，但不是「看完新闻立刻交易」的已上线闭环，也不是已验证收益率。不能自动下单或连接钱包 | [Durov 在 Blockchain Life 2026 公布新闻流、钱包内质押和社区预测市场：产品方向可对二次报道，不是已验证收益方法](reports/research/2026/oragnes-telegram-blockchain-life-2026/README.md) |
+| 2026-12-03 | 桑德斯 12 月 2 日在参议院发表准备讲稿，称 AI 是国家紧急状态，并要求暂停先进 AI、禁止超级智能，可对官方页面。同名法案 9 月 23 日已提出，但「接下来几周立法」只是意愿，不是已通过的法律，不能自动买卖 NVDA 或其他 AI 资产 | [桑德斯在参议院宣布「AI 是国家紧急状态」：官方发言稿可对，这是立法呼吁，不是已通过的禁令或交易信号](reports/research/2026/dotey-sanders-ai-national-emergency/README.md) |
+| 2026-12-03 | Meeks 书面声明确认黄仁勋在宣誓后表示现在同意部分芯片曾被转运，并称政府曾向英伟达募捐白宫宴会厅、公司在批准 H200 对华销售前不久完成捐款。2,500 万美元和先 50% 后 25% 分成只出现在会后口述报道中，不是已证实的贿赂结论，也不能写成美股必然暴跌 | [黄仁勋复职后国会调查仍将继续：Meeks 书面声明可对官方页，捐款金额和分成比例仍是会后转述，不是交易信号](reports/research/2026/hqinjarsy-nvidia-congress-after-reinstatement/README.md) |
 | 2026-12-03 | Entropy 上新的是 SOXL 的 15 倍永续合约，不是把官方 3 倍 ETF 改成 15 倍。当时未平仓大约只有 20 万美元，资金费率约 5.5% 折年只是快照。叠加日重置和杠杆后路径依赖很强，不是已验证方法，不能连接钱包或自动下单 | [Entropy 上新的是 SOXL 的 15 倍永续，不是官方 3 倍 ETF 改成 15 倍](reports/investment/2026/entropyio-soxl-15x-perp/README.md) |
 | 2026-12-03 | Allencake 新公开的 Grok Bot 七智能体仓库可对 README：默认只有纸面账本，没有交易所适配器。原帖「大概率能让你赚不少」与仓库说明不符，不是已验证的 24 小时盈利机器人，不能自动下单或连接钱包 | [Allencake 的 Grok Bot 七智能体仓库是纸面交易台，不是能赚钱的 24 小时实盘机器人](reports/investment/2026/waveking-grok-bot-paper-desk/README.md) |
 | 2026-12-03 | NVIDIA 官方新闻稿确认 Kyber Galaxy 为与 SpaceX 共同设计的空间级 Vera Rubin NVL72，连接 72 颗 Rubin GPU 和 36 颗 Vera CPU；2027 年进入轨道来自官方博客。这是产品与发射计划，不是已建成的算力，不能自动买卖 NVDA 或 SPCX | [NVIDIA 官方确认与 SpaceX 共同设计 Kyber Galaxy：72 颗 Rubin GPU 的轨道 NVL72 平台，计划 2027 年进入轨道，不是已建成的算力，也不能自动买卖 NVDA 或 SPCX](reports/research/2026/wangyun-kyber-galaxy-2027/README.md) |
