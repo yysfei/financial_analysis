@@ -9,6 +9,17 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-04 | OKX 双币赢是官方非保本结构化产品，低买和高卖规则可对服务条款；宣传中的极高参考年化本轮未核到实时报价，不是无风险收益，不能代为申购 | [OKX 双币赢是官方非保本结构化产品，低买和高卖规则可对服务条款；宣传中的极高参考年化不是无风险收益](reports/investment/2026/yijiangren-okx-dual-investment/README.md) |
+| 2026-12-04 | macks22 公开页全期 trade_pnl 约 +107.17 万美元、131 个市场，可见持仓符合「高价买 NO 并持有」；76.2% 胜率未经成交复核，不是无风险债券，不能自动下单或连接钱包 | [macks22 公开页全期约 +107 万美元、131 个市场，可见持仓符合「高价买 NO 并持有」；76.2% 胜率未经成交复核，不是无风险债券](reports/investment/2026/mash3ry-polymarket-macks22-high-no/README.md) |
+| 2026-12-04 | ohioai「1 美分博反转两个月赚 7.08 万」与官方口径对不上：页眉 trade_pnl 约 +10.95 万美元，费用后 position_pnl 约 +7.17 万美元，市场数是 26,959 不是 19,716。不能写成已验证彩票策略，不能自动下单或连接钱包 | [ohioai「1 美分博反转两个月赚 7.08 万」与官方口径对不上：页眉约 +10.95 万美元，费用后约 +7.17 万美元，市场数也不是 19,716](reports/investment/2026/linda-polymarket-ohioai-1cent/README.md) |
+| 2026-12-04 | BTC DVOL 在 2026-12-04 08:00 UTC 这一小时最高 95.64 可对 Deribit 接口；「高波动率等于要跌」被作者否定，但破 80 之后的历史规则本轮未核，不是交易信号 | [BTC DVOL 在 2026-12-04 08:00 UTC 这一小时最高 95.64 可对 Deribit 接口；「高波动率等于要跌」被作者否定，但破 80 之后的历史规则本轮未核](reports/investment/2026/amy6tina-dvol-after-80/README.md) |
+| 2026-12-04 | AI 短剧和数字人收入如何纳税：中国青年报 11 月 24 日报道与代扣办法可对，但不能把「45% 变成 25%」写成已验证节税方法，不能据此筹划或申报 | [AI 短剧和数字人收入如何纳税：中国青年报 11 月 24 日报道与代扣办法可对，但不能把「45% 变成 25%」写成已验证节税方法](reports/research/2026/chinatax-ai-digital-human-tax/README.md) |
+| 2026-12-04 | 出口退税的制度初衷是目的地征税、避免双重增值税，不是出口每卖 100 元就奖励 13 元；差额退税率是产业政策工具，不是套利方法 | [出口退税的制度初衷是目的地征税、避免双重增值税，不是出口每卖 100 元就奖励 13 元](reports/research/2026/chinatax-export-vat-rebate/README.md) |
+| 2026-12-04 | 重庆长寿 2022 年黄金变票案：涉案金额超 300 亿元、84 家企业、黄金 10283 公斤可对人民网报道；这是虚开犯罪，不是可变现的盈利方法 | [重庆长寿 2022 年黄金变票案：涉案金额超 300 亿元、84 家企业、黄金 10283 公斤可对报道；这是虚开犯罪，不是可变现的盈利方法](reports/research/2026/chinatax-chongqing-gold-fapiao/README.md) |
+| 2026-12-04 | Ledger 官方确认部分经分销渠道回流的设备被装入窃取助记词的植入件，并说明芯片和系统未被攻破；原帖里的 8600 万美元损失和股权细节不是这篇声明的内容，不能写成所有 Ledger 都已中招 | [Ledger 官方确认部分经 CryptoBilis 流入的设备被装入窃取助记词的植入件；原帖里的损失金额和股权细节不是这篇声明的内容](reports/research/2026/huanusa-ledger-cryptobilis-implant/README.md) |
+| 2026-12-04 | Nadim Kobeissi 称 128 位安全强度椭圆曲线可能被部分削弱、但尚未被实际攻破，并主张两到三年内迁移；oragnes 转述可对原帖。既有「尚非即时广泛威胁、不是已证实破解」结论不变，不能自动买卖或连接钱包 | [NSA 要求加快转向后量子密码：联合声明写明尚非即时广泛威胁，不能写成比特币已被破解](reports/research/2026/oragnes-nsa-pqc-bitcoin/README.md) |
+| 2026-12-04 | 同一作者又把 gabagool22 写成「21 岁开发者用 Mac Mini 做 BTC 15 分钟自动化」，同时窗口里还在重复「东京 19 岁视频」；页眉仍约 +86.77 万美元、28,620 个市场。三套来源叙事互相冲突，公共页都无法证明。不能自动下单或连接钱包 | [gabagool22 的页面盈亏是真的，「12 岁游戏改套利机器人」对不上](reports/research/2026/linda-gabagool22-12yo-arb-story/README.md) |
+| 2026-12-04 | linda 再次用 UP+DOWN 小于 1 的完整集合规则宣传机器人，并把 @mo-money、@crouchpredictions 当作样本。crouchpredictions 页眉约 +24.57 万美元接近 trade_pnl，费用后 position_pnl 约 7.07 万美元，且有大额返佣，不能把页眉写成锁定套利净利。既有结论不变，不能自动下单或连接钱包 | [Polymarket 完整集合：mo-money 收益故事](reports/arbitrage/2026/polymarket-mo-money-complete-set/README.md) |
 | 2026-12-04 | 浙江土地增值税清算新规可对官方 2026 年第 6 号公告全文，2027-01-01 施行，适用于全省（不含宁波）；这是征管口径统一，不是避税或投资方法 | [浙江土地增值税清算新规可对官方公告全文，2027-01-01 施行，不是避税或投资方法](reports/research/2026/chinatax-zhejiang-land-vat-2027/README.md) |
 | 2026-12-04 | 「智赋万企」到 2028 年底的五项量化目标可对工信部通知，但「赚钱方向写进政策」是作者引申，不是已验证创业方法 | [「智赋万企」量化目标可对工信部通知，但「赚钱方向写进政策」是作者引申，不是已验证创业方法](reports/research/2026/rachidsettas-miit-zhifuwanqi-ai-sme/README.md) |
 | 2026-12-04 | 《纽约时报》采访可对：特朗普称对黄仁勋的支持有限度，并说「很容易就会改变主意」；这是公开表态，不是调查结论，不能自动买卖 NVDA | [黄仁勋复职后国会调查仍将继续：特朗普称支持有限度、很容易改变主意，不是调查结论](reports/research/2026/hqinjarsy-nvidia-congress-after-reinstatement/README.md) |

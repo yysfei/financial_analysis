@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-04 | linda 再次用 UP+DOWN 小于 1 的完整集合规则宣传机器人，并把 @mo-money、@crouchpredictions 当作样本。crouchpredictions 页眉约 +24.57 万美元接近 trade_pnl，费用后 position_pnl 约 7.07 万美元，且有大额返佣，不能把页眉写成锁定套利净利。既有结论不变，不能自动下单或连接钱包 | [Polymarket 完整集合：mo-money 收益故事](2026/polymarket-mo-money-complete-set/README.md) |
 | 2026-12-02 | stepahead 官方页总盈亏约 +14.09 万美元、约 3.13 万个市场，与宣传的 13.74 万美元量级接近，但 economic_pnl 约 12.82 万、realized_market_pnl 仅约 4.76 万，可见同一 15 分钟盘两边数量并不相等。不能写成已锁定的完整集合套利 | [stepahead 的公开页支持约 14 万美元量级盈利，但不能证明收益全部来自「涨跌两边买齐、价差锁定」](2026/mash3ry-polymarket-stepahead-complete-set/README.md) |
 | 2026-12-02 | linda 再次宣传 viniangusso「23 天赚 10,774 美元、6,692 笔」。当前接口是约 57 天、6,175 个市场、26,515 笔、trade_pnl 约 3.03 万美元，与这组旧口径对不上。既有结论不变 | [Polymarket 比特币五分钟涨跌的微观结构与钱包宣传](2026/polymarket-5m-btc-microstructure/README.md) |
 | 2026-12-01 | mash3ry 宣传的「53 万美元完整集合」钱包本轮未核到公共页，三笔举例未对账，并同时推广带邀请的 PolyCop_BOT 跟单。机制不新，成绩未验证，不能自动下单或连接钱包 | [Polymarket 比特币五分钟涨跌的微观结构与钱包宣传](2026/polymarket-5m-btc-microstructure/README.md) |

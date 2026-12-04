@@ -1,6 +1,7 @@
 # Polymarket 完整集合：mo-money 收益故事
 
 - 归档日期：2026-11-20 Asia/Shanghai
+- 最近更新：2026-12-04 Asia/Shanghai（20 时扫描）：linda 再次用 UP+DOWN 小于 1 的完整集合规则宣传机器人，并把 @mo-money、@crouchpredictions 当作样本。crouchpredictions 页眉约 +24.57 万美元接近 trade_pnl，费用后 position_pnl 约 7.07 万美元，且有大额返佣，不能把页眉写成锁定套利净利。既有结论不变
 - 链：Polygon 上的 Polymarket 头寸。抽样交易在 Polygon，chain id 137。完整集合规则不表示每一笔都是同一个区块里的原子套利
 - 策略类型：同一条件的 YES 与 NO 组成完整集合。毛价差不是净盈利的充分条件
 - 案例时间：原帖 `2026-11-19T09:44:38.000Z`，即北京时间 2026-11-19 17:44:38。账户统计记录时点为北京时间 2026-11-20 02:00:01
@@ -393,3 +394,18 @@ headline 与 economic_pnl 相差 14,355.68 美元。48,849.52 美元不是已扣
 2026-11-24，@linda6248130564 的 https://x.com/linda6248130564/status/2125162911966589141 （17:41:36 Asia/Shanghai）把 https://polymarket.com/ja/profile/0x0ca4e9d27ff826a109ecbf74754fb66b93f277a6?via=k3H86f8 宣传为 YES+NO 套利 Bot，累计超 273,000 美元。同一地址在更早几分钟的帖子里又被写成只做 BTC 五分钟。本轮打开后，页面展示的就是 GoodFallen。公开页累计 +$280.5K，可见活动是五分钟涨跌，同一市场里还有双边库存。详细数字和字段边界写在 [五分钟 BTC 报告 2026-11-24 附录](../polymarket-5m-btc-microstructure/README.md)。
 
 「纸面价差不是净利」仍然成立，但不能因此把该钱包的平台盈亏归因到完整集合锁定套利。本账户 mo-money、@bosona 和 @goodfallen 是不同地址（或至少是不同的宣传样本与已归档样本），收益不相加。既有结论不改：YES+NO 小于 1 不是净利充分条件。
+
+
+## 2026-12-04 20 时补充：linda 再次宣传完整集合机器人，并把 @mo-money 和 @crouchpredictions 当作样本；页眉大额盈亏仍不能自动等于锁定套利
+
+本段只追加新的宣传样本和官方接口口径，不改写上文的机制结论、四笔链上样本和既有 @bosona / @goodfallen 附录，收益不相加。本轮没有连接钱包或下单。
+
+[@linda6248130564](https://x.com/linda6248130564/status/2128797713907208365) 于 2026-12-04 18:25:00 Asia/Shanghai 写：一台机器人只盯 BTC 15 分钟盘，UP+DOWN 大于或等于 1 美元就跳过，小于 1 美元就同时买两边，结算拿回 1 美元；一上午扫 4 万多条报价、出手 29 次、净赚 2,487 美元，累计已到六位数，命中率 83%，单边成交失败时会平掉认亏。跟帖把钱包指向 [@mo-money](https://polymarket.com/@mo-money)。稍后 [2128785981025456341](https://x.com/linda6248130564/status/2128785981025456341) 用同一套 UP+DOWN 规则，宣传「一天只看两次、四条命令、目前盈利超过 10 万美元」，跟帖指向 [@crouchpredictions](https://polymarket.com/@crouchpredictions)。两帖都带 \`via=k3H86f8\` 和跟单邀请。
+
+**这仍是完整集合机制，不是新规则。** YES+NO 或 UP+DOWN 合计低于 1 美元时双边买入、结算回收 1 美元，与既有结论是同一类结构。毛价差在扣除费用、部分成交和库存之后，仍不一定是净利。
+
+**@crouchpredictions 的官方接口把「页眉六位数」和费用后的市场盈亏拆开了，不能把页眉直接写成锁定套利净利。** 2026-12-04 20 时打开公共页：CrouchPredictions，Joined Apr 2026，Markets Traded 38,467，Total PnL +$245.7K，Biggest Win $11.9K，Total Volume 79.5M。Gamma public-search 给出 proxyWallet \`0x21f4c1a1be34a39a7bc20985df4b7e5a39fb691d\`。data-api v2 在同一地址上给出：trade_pnl 245,664.59 美元，与页眉同一量级；position_pnl 只有 70,742.67 美元，realized_market_pnl 70,739.65 美元；maker_rebate 130,784.01 美元，taker_rebate 73,147.67 美元，fees_paid −174,921.91 美元，trade_count 4,308,493（A）。也就是说，宣传里「超过 10 万美元」低于页眉，但页眉本身更接近 trade_pnl；费用后的持仓盈亏大约只有 7.1 万美元，并且存在很大的返佣和费用。这不能证明这些盈利全部来自同时买入 UP 与 DOWN 并锁定价差，更不能把返佣当成无风险套利。作者提到的「一个半小时从 +3,251.67 跑到 +3,754.25、50 胜 10 负」，本轮没有对账单（D）。
+
+**@mo-money 公共页本轮再次看到大额正的页眉盈亏，同样不能自动等于本帖「一上午 2,487 美元」。** 本轮打开 https://polymarket.com/@mo-money ：Joined Aug 2025，Markets Traded 121,767，Total PnL +$657.3K，当日盈亏约 +$9,453.75，可见持仓仍包含短时比特币涨跌盘。本轮 public-search 该用户名的返回体过大，没有在本段重新核对代理地址是否仍是上文的 \`0x32ed2e546b187ca15e2841edc82b22c713cf8ec3\`，因此不以这组页眉数字覆盖 11 月记录的接口字段。即便是同一账户，2,487 美元也只是作者宣称的上午成绩，不是本轮按成交对过的时段净利（D）。
+
+既有结论不改：机制可以讨论，YES+NO 或 UP+DOWN 小于 1 不是净利充分条件，平台累计盈亏不能自动等于锁定套利。不能自动下单、跟单或连接钱包。
