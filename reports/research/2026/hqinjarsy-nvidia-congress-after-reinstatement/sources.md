@@ -100,3 +100,16 @@
 - 书面证词 PDF：https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf 本次依据已读到的书面陈述内容核对关键句子。
 - CNBC 滚动报道，页面更新 2026-12-03 2:19 PM EST：https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html 本次打开。盘中「下跌约 1%」不是官方收盘价。
 - AP 报道标题页本次打开不完整，不以未读全文作为依据：https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df
+
+## 2026-12-04 08 时扫描追加
+
+- [@hqinjarsy 07:31:49](https://x.com/hqinjarsy/status/2128633333399826671)。已读可见全文；逐条问答未对公开逐字稿。
+- [@hqinjarsy 07:15:58](https://x.com/hqinjarsy/status/2128629343312293937)。已读可见全文；作者自行写明闭门转录稿未公布。
+- [@Jonylin007 06:54:32](https://x.com/Jonylin007/status/2128623952318669167)。已读正文。
+- [@TinkerBofe 07:06:24](https://x.com/TinkerBofe/status/2128626935928693181)。已读正文；12 月 9 日机密听证未对委员会官方日程。
+- Bloomberg Law：https://news.bloomberglaw.com/tech-and-telecom-law/trump-says-nvidia-investigation-should-end-if-nothing-is-found 本次依据检索到的报道要点核对特朗普「查不出重要问题就应结束」的方向。
+- The Wrap：https://www.thewrap.com/media-platforms/politics/trump-attacks-elizabeth-warren-over-nvidia-ceo-jensen-huang-questions/
+- 联合早报英文稿：https://www.zaobao.com.sg/en/news/world/trump-again-backs-jensen-huang-pressures-us-congress-end-investigation
+- TechCrunch：https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/
+- CNBC 收盘综述：https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html 本次用于补充英伟达「收低约 0.8%」。仍不是交易所官方结算价单。
+- 本轮仍未打开 12 月 3 日参议院公开质询逐字稿，也未打开 12 月 1–2 日众议院闭门访谈转录稿。

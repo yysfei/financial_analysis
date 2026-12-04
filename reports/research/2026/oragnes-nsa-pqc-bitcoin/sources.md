@@ -86,3 +86,13 @@
 - [@RachidSettas 01:00:02](https://x.com/RachidSettas/status/2128534736201212296)。已读全文；联名声明和论文与既有材料重复，RSA-2048 传闻在原文中也写明未证实。
 - [@blackanger 引用 oragnes 减持帖](https://x.com/blackanger/status/2128555119474274679)；[@blackanger 蜜罐帖](https://x.com/blackanger/status/2128543173421195445)。未超出既有补充范围。
 - [@MrRyanChi 转发 connectfarm1](https://x.com/MrRyanChi/status/2128554012471386397)，https://x.com/connectfarm1/status/2128509587531968556 。已读可见正文。
+
+## 2026-12-04 08 时追加
+
+- [@oragnes 04:19:53](https://x.com/oragnes/status/2128585034064167256)，引用联盟原帖。已读全文。
+- [Bitcoin Security Consortium 原帖](https://x.com/BTCconsortium/status/2128559616460194182) 发布于 2026-12-03T18:38:53.000Z。本次打开全文（含 note_tweet）。支撑：公开材料未证明对 secp256k1 的可实际执行攻击，也未把 SHA-256 卷进公开声明；区分 harvest-now-decrypt-later 与比特币授权花费。不支撑：把联盟声明写成新的破解证明或「已经绝对安全」。
+- [@oragnes 08:00:01](https://x.com/oragnes/status/2128640429356695883)。已读正文；配图未逐帧做成语录年表。
+- [@tvytlx 07:05:00](https://x.com/tvytlx/status/2128626584911519769)，引用 Cloudflare 联名声明帖。已读全文；联名声明与既有材料重复，基础设施换锁时间表是评论。
+- Strategy 2026-07-23 新闻稿：https://www.strategy.com/press/leading-financial-institutions-bitcoin-companies-launch-the-bitcoin-security-consortium_07-23-2026 本次打开全文。支撑：九家创始成员名单；三年合计 1500 万美元为成员各自独立认捐；联盟不主导协议。不支撑：把 1500 万写成已到账的统筹资金池，或本轮新承诺。
+- CNBC 2026-12-03 收盘综述，页面更新 4:34 PM EST：https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html 本次依据检索到的收盘段落核对主要股指和部分个股。道指、标普、纳指收盘可对美联社同日整理：https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407
+- 本轮未打开 Anthropic、闪迪或量子概念小盘的交易所官方收盘价单，也未打开各成员 1500 万美元认捐的拨付账单。
