@@ -1,5 +1,6 @@
 # Gemini-TradingAgents：开源四模型委员会是投研工具，不是已验证对冲基金
 
+- 最近更新：2026-12-05 Asia/Shanghai（04 时扫描）：Bober_smart 把同一类 Gemini-TradingAgents 工作流写成 Gemini 4 Neon「交易模型第一」，并重复 TimesFM 365 天 BTC 高 33%。至少有公开交易榜把 Neon 排在第 16、账户增长 0.00%，「第一」对不上。既有「不是已验证对冲基金」的结论不变，不能自动下单
 - 归档日期：2026-11-28 Asia/Shanghai（00 时扫描）
 - 市场与标的：开源命令行工具 `gemini-tradingagents`，可对股票等标的生成研究报告，并可选接入 Alpaca 模拟盘。原帖把它写成「AI 对冲基金」
 - 策略类型：投研工具与多智能体工作流评估。不是套利，也不是已验证的实盘交易系统
@@ -35,3 +36,9 @@
 - 成本风险：默认和深度模式明显贵于 0.50 美元，且依赖计费项目。
 - 执行风险：Yahoo Finance 等数据源、回测和 walk-forward 都可能有前瞻偏差；README 并未提供经独立复核的样本外成绩。
 - 归属风险：文中「Jane Street rules」来自公开材料的转写，README 自己写明与 Jane Street 无隶属，也提醒注意假冒。
+
+## 2026-12-05 04 时扫描更新：Bober 宣传「Gemini 4 Neon 交易模型第一」，与至少一份公开榜单不符
+
+本轮时间线出现 [@Bober_smart](https://x.com/Bober_smart/status/2128941133233348745) 于 2026-12-05 03:54:54 Asia/Shanghai 的长帖，稍后又在回复里称「看起来确实很像」。流程描述与既有笔记中的 Gemini-TradingAgents 高度重合：多模型互相拆台、KILL 文件、单笔亏损限制约 1%、`--fast`、Alpaca 模拟盘，以及把 TimesFM 和「365 天 BTC 测试比基准高 33%」写在一起。既有仓库 README 已能对上分工、KILL、1% 和模拟盘；33% 这一成绩当时就没有出现在 README 里，本轮仍不采信（D）。
+
+**「claimed the #1 spot for trading AI models」对不上本轮看到的一份公开榜。** 检索到的 AI Trading Arena 排行把 Gemini 4 Neon 列在 28 个模型中的第 16，账户增长为 0.00%，且尚未出现已评分的交易（C）。这不是对该工具或该模型的全面评定，但足以说明：不能把原帖的「第一」当成已经核验的排位。推荐当天就接入实盘或把 API 密钥交给自动流程，仍然不合适。既有结论保留：这是投研工具，不是已验证对冲基金。Grok Bot 不能代为安装后自动下单。
