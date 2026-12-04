@@ -96,3 +96,14 @@
 - Strategy 2026-07-23 新闻稿：https://www.strategy.com/press/leading-financial-institutions-bitcoin-companies-launch-the-bitcoin-security-consortium_07-23-2026 本次打开全文。支撑：九家创始成员名单；三年合计 1500 万美元为成员各自独立认捐；联盟不主导协议。不支撑：把 1500 万写成已到账的统筹资金池，或本轮新承诺。
 - CNBC 2026-12-03 收盘综述，页面更新 4:34 PM EST：https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html 本次依据检索到的收盘段落核对主要股指和部分个股。道指、标普、纳指收盘可对美联社同日整理：https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407
 - 本轮未打开 Anthropic、闪迪或量子概念小盘的交易所官方收盘价单，也未打开各成员 1500 万美元认捐的拨付账单。
+
+## 2026-12-04 12 时扫描补录
+
+- https://x.com/oragnes/status/2128649228260130874 （2026-12-04 08:34:59 Asia/Shanghai）
+- https://x.com/oragnes/status/2128650991667204553 （2026-12-04 08:41:59 Asia/Shanghai）
+- https://x.com/oragnes/status/2128662418243145818 （2026-12-04 09:27:23 Asia/Shanghai）
+- https://x.com/oragnes/status/2128682209901261220 （2026-12-04 10:46:02 Asia/Shanghai）
+- Matt Corallo 原帖：https://x.com/TheBlueMatt/status/2128598941738709310
+- CoinDesk，2026-12-03：https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027
+  - 本轮打开。核对「最高优先级」和「2027 年 1 月底前起草提案」的表述；并转述金融时报称联合宣布的发现未破解 RSA-2048。
+- Rob Joyce 的公开评论本轮只对照了 TokenPost 等报道的转述，未打开讲话逐字稿。

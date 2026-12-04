@@ -113,3 +113,14 @@
 - TechCrunch：https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/
 - CNBC 收盘综述：https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html 本次用于补充英伟达「收低约 0.8%」。仍不是交易所官方结算价单。
 - 本轮仍未打开 12 月 3 日参议院公开质询逐字稿，也未打开 12 月 1–2 日众议院闭门访谈转录稿。
+
+## 2026-12-04 12 时扫描补录
+
+- https://x.com/StAlphaResearch/status/2128673883113070940
+  - 发布时间：2026-12-04T02:12:57.000Z（2026-12-04 10:12:57 Asia/Shanghai）
+- The Hill：https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/
+- Axios，2026-12-03：https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang
+- USA Today 相关报道：https://www.usatoday.com/story/news/politics/2026/12/03/howard-lutnick-senate-subpoena-nvidia/93071514007/
+  - 本轮依据检索综述核对：委员会授权，若 Lutnick 缺席 12 月 17 日听证，主席可签发传票。未打开传票文本或送达回证。
+- MarketWatch、Quartz 等报道把英伟达该份 Form 10-Q 的截止日期写成 2026-12-04。本轮未打开 EDGAR 查询是否已经递交。
+- Fleet Intelligence、招募情报界人士等陈述，本轮未打开听证逐字稿。

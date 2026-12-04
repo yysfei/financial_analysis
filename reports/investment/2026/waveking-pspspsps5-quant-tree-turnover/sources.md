@@ -36,3 +36,13 @@
 - [一人AI基金、策略工厂与 MIT Trader skill](../waveking-ai-prompt-trading-desk/README.md)
 - [Bitget Agenthub MCP 与 Grok Bot 执行层](../waveking-bitget-agenthub-mcp/README.md)
 - [Polymarket 5 分钟 BTC 微观结构](../../../arbitrage/2026/polymarket-5m-btc-microstructure/README.md)
+
+## 2026-12-04 12 时扫描补录
+
+- https://x.com/mash3ry/status/2128687411211432356
+  - 发布时间：2026-12-04T03:06:42.000Z（2026-12-04 11:06:42 Asia/Shanghai）
+  - 原文把主页写成带邀请参数的 https://polymarket.com/zh-hant/@pspspsps5?via=wan
+- 再次读取：GET https://data-api.polymarket.com/v2/value?user=0xb0F85BAa97990910A3E8ac2B4A58A322F01eCeF5
+- 再次读取：GET https://data-api.polymarket.com/v2/user-pnl?user=0xb0F85BAa97990910A3E8ac2B4A58A322F01eCeF5&interval=1m
+- 再次读取：GET https://data-api.polymarket.com/v2/user-pnl?user=0xb0F85BAa97990910A3E8ac2B4A58A322F01eCeF5&interval=1w
+- interval=all 本轮因返回体超过抓取上限被截断，最末累计值改用 1m/1w 在 2026-12-04 04:00 UTC 的同一组数字。
