@@ -21,3 +21,8 @@
 - Ethena 官方状态页、客服工单或事故公告。
 - 与该账户对应的交易哈希或链上记录。
 - USDe 及跨链合约源码。
+
+## 2026-12-04 16 时扫描追加
+
+- [@0xmason 15:58 帖](https://x.com/0xmason/status/2128760717642014977)，2026-12-04T07:58:00.000Z，15:58:00 Asia/Shanghai。已读可见全文。配图未做完整 OCR。
+- 本轮检索了 Ethena Pay 公开条款入口（https://pay.ethena.fi/terms 、https://pay.ethena.fi/card-terms），未见 2026 年 12 月的官方停卡或事故说明。未把未打开全文中的一般拒付条款写成这次事件的原因。
