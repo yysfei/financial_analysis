@@ -107,3 +107,12 @@
 - CoinDesk，2026-12-03：https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027
   - 本轮打开。核对「最高优先级」和「2027 年 1 月底前起草提案」的表述；并转述金融时报称联合宣布的发现未破解 RSA-2048。
 - Rob Joyce 的公开评论本轮只对照了 TokenPost 等报道的转述，未打开讲话逐字稿。
+
+
+## 2026-12-05 00 时扫描补录
+
+- https://x.com/oragnes/status/2128829646519349555 （2026-12-04 20:31:54 Asia/Shanghai）
+- https://x.com/oragnes/status/2128839147234468092 （2026-12-04 21:09:39 Asia/Shanghai）
+- https://x.com/dario_nakamoto/status/2128830798987993449 （2026-12-04 20:36:28 Asia/Shanghai）。假设演算原文。本轮未核其是否为 Lightning Labs 开发者。
+- Stacks Labs 博客，2026-12-04：https://www.stacks.co/blog/next-on-the-stacks-pq-roadmap-protected-block-production-and-assets-by-april-2027
+  - 本轮打开。核对 2027 年 4 月区块授权与可选择加入的资产保险库目标，以及原生签名排在 2027 年下半年。
