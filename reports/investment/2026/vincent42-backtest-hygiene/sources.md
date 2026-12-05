@@ -30,3 +30,10 @@
 
 - https://x.com/Vincent42_biu/status/2128048128414859706
 - https://x.com/Vincent42_biu/status/2128062280227250339
+
+## 2026-12-05 16 时扫描补充
+
+- https://x.com/Vincent42_biu/status/2129118362756424081 （市场环境变化）
+- https://x.com/Vincent42_biu/status/2129100810831426006 （过拟合复述）
+- https://x.com/Vincent42_biu/status/2129064234197921862 （先查执行和成本；落在上一窗口，本轮因回复一并记录）
+- https://x.com/xzjianyu/status/2129121799007014944 （把偏差拆成信号、执行和成本）

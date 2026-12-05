@@ -116,3 +116,10 @@
 - https://x.com/dario_nakamoto/status/2128830798987993449 （2026-12-04 20:36:28 Asia/Shanghai）。假设演算原文。本轮未核其是否为 Lightning Labs 开发者。
 - Stacks Labs 博客，2026-12-04：https://www.stacks.co/blog/next-on-the-stacks-pq-roadmap-protected-block-production-and-assets-by-april-2027
   - 本轮打开。核对 2027 年 4 月区块授权与可选择加入的资产保险库目标，以及原生签名排在 2027 年下半年。
+
+## 2026-12-05 16 时扫描补充
+
+- https://x.com/AYi_AInotes/status/2129096242084925740 及其跟帖 https://x.com/AYi_AInotes/status/2129096249462649154
+- 被引用原帖 https://x.com/star_okx/status/2129049239540146647
+- 二次报道只作存在性背景，例如 https://thedefiant.io/news/security/okx-offers-10-million-or-more-for-proposed-quantum-fund
+- 本轮没有打开一份已经设立的基金章程或拨款凭证。
