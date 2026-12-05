@@ -123,3 +123,13 @@
 - 被引用原帖 https://x.com/star_okx/status/2129049239540146647
 - 二次报道只作存在性背景，例如 https://thedefiant.io/news/security/okx-offers-10-million-or-more-for-proposed-quantum-fund
 - 本轮没有打开一份已经设立的基金章程或拨款凭证。
+
+## 2026-12-06 00 时扫描补充
+
+- https://x.com/Xuegaogx/status/2129229524890157330 ，引用的币安中文账号文章 https://x.com/i/article/2129129096710074368
+- https://x.com/yijiangren/status/2129245218868511050 ，再次引用 https://x.com/star_okx/status/2129049239540146647
+- https://x.com/oragnes/status/2129226949650461020 ，并引用其此前已在笔记中出现的 https://x.com/oragnes/status/2128307421743575378
+- https://x.com/AYi_AInotes/status/2129231038505189792 及跟帖 https://x.com/AYi_AInotes/status/2129231045450944673
+- 币安官方公告（本轮请求返回 202、正文为空，故不以逐句文本为 A）：https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a
+- 二次报道只作方向对照，例如 Investing.com、The Defiant、Cointelegraph 对冷钱包迁移和至少 1000 万美元承诺的转述。
+- 中本聪关于丢失比特币和签名算法迁移的 Bitcointalk 档案页本轮未重新打开。
