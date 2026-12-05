@@ -37,3 +37,8 @@
 - https://x.com/Vincent42_biu/status/2129100810831426006 （过拟合复述）
 - https://x.com/Vincent42_biu/status/2129064234197921862 （先查执行和成本；落在上一窗口，本轮因回复一并记录）
 - https://x.com/xzjianyu/status/2129121799007014944 （把偏差拆成信号、执行和成本）
+
+## 2026-12-05 20 时扫描补充
+
+- https://x.com/Vincent42_biu/status/2129133829210206478 （仓位过大也可能亏光）
+- https://x.com/Vincent42_biu/status/2129150119169912951 （杠杆加过头，长期成绩可能下降）

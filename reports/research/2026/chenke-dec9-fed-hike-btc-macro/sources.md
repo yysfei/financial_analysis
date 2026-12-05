@@ -22,3 +22,8 @@
 - CME FedWatch 官方工具 2026-12-03 15:45 Asia/Shanghai 的原始概率表
 - 15:45 的比特币逐笔成交
 - 12 月 2 日美国现货比特币 ETF 流向
+
+## 2026-12-05 20 时扫描补充
+
+- https://x.com/Jonylin007/status/2129176407129440359 及三张 CME Group 页面截图（19:22–19:26 Asia/Shanghai）。本轮已读图中可见数字，没有另外打开 CME FedWatch 实时页。
+- https://x.com/Jonylin007/status/2129186249340498425 （「市场定价 3 次加息」）
