@@ -2,6 +2,7 @@
 
 - 归档日期：2026-12-05 Asia/Shanghai（04 时扫描）
 - 最近更新：2026-12-05 Asia/Shanghai（08 时扫描）：二次行情源把甲骨文周五收盘写成约 97.50 美元、跌约 9.5%，并称是 2023 年 5 月以来首次收在 100 美元下方；Motley Fool 还写剩余履约义务曾报 6,640 亿美元。这些不是本轮打开的交易所官方结算价。既有「内部目标落后是转述、不是买卖规则」的结论不变
+- 2026-12-05 Asia/Shanghai（12 时扫描）补充见文末：CFO Sarah Friar 在 Axios AI+ 活动上把 ChatGPT 广告「30 亿美元年化」解释为对 Cyber Monday 单日收入的年化，并说还需要时间才能成为稳定 run rate。这与既有「年化收入不是经审计报表」的结论一致，不能自动下单
 - 市场与标的：OpenAI 的内部收入目标与年化收入口径，以及同日美股 AI 相关股票和纳斯达克的价格反应。OpenAI 本身尚未上市
 - 策略类型：公司基本面传闻与市场反应核验。不是已验证的做空或抄底规则
 - 案例时间：[@KKaWSB](https://x.com/KKaWSB/status/2128900036000104820) 发布于 2026-12-05 01:11:36 Asia/Shanghai，引用 [@WSJTech](https://x.com/wsjtech/status/2128671105023877221)
@@ -72,3 +73,13 @@ Grok Bot 适合跟踪后续官方披露和收盘价，不适合把一条未审�
 **「约 3,000 亿美元五年期合同、折合年均 600 亿美元」本轮没有独立核到官方合同页。** Motley Fool 确认 OpenAI 是甲骨文 AI 数据中心的重要客户，并提到 2025 年 7 月关于新增 4.5 吉瓦容量的协议，但在本轮打开的段落里没有逐字核对「3,000 亿美元 / 五年」这一句（D）。把年均 600 亿美元和约 500 亿美元的年化收入比大小，只是在转述成立时的算术，不能写成已经披露的履约时间表。StockAnalysis 还转述路透：五年期 CDS 利差一度走阔到 3.85%，2031 年债券收益率报 8.47%，评级为 BBB-；这些同样是二次转述，本轮未打开 Markit 或评级机构原页（C）。
 
 既有结论不变：OpenAI 内部目标落后是媒体对知情人士的转述，不是经审计报表，也不是可执行的买卖规则。不能自动下单。
+
+## 2026-12-05 12 时补充：ChatGPT 广告「30 亿美元年化」是对 Cyber Monday 单日收入的外推
+
+本轮覆盖 2026-12-05 08:11:02 至 12:10:03 Asia/Shanghai。美股周五常规交易已结束。
+
+[@KKaWSB](https://x.com/KKaWSB/status/2129022496955633824) 在 09:18:13 写道：OpenAI 的 CFO 自己说漏了嘴，ChatGPT 广告 30 亿美元的年化收入是拿一天算出来的；并转述「网络星期一那天，只是一天，我不想夸大，但我们年化出了 30 亿美元，离 20 亿还不到一个月。」原帖附有视频。
+
+**这条转述可以和二次报道中的原话对上，但它加强的是既有结论，而不是新的买卖信号。** [Adweek](https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/) 报道，OpenAI 首席财务官 Sarah Friar 在旧金山 Axios AI+ Summit 上说，ChatGPT 广告业务最近达到 30 亿美元年化收入，该数字是对 Cyber Monday（零售广告最忙的日子之一）广告支出做的年化；Friar 说「It will take a bit for that to become a steady run rate」，并把增长部分归因于广告已扩展到约 90 个国家，以及超过 10 万广告主使用过该平台（C）。OfficeChai 对同一场活动的报道给出了更完整的转述：「And what was remarkable over the cyber period, so Black Friday through Cyber Monday, is on Cyber Monday, it is taking a one day, so I don’t wanna oversell it, but we annualized a three billion dollar run rate in less than a month from when we hit two billion. Now, it’ll take a bit for that to become kind of a steady run rate.」（C）本轮没有打开 Axios 活动的官方逐字稿或 OpenAI 原始材料（D），因此这些句子按二次报道中的引语处理，不是已经核对的逐字录音。
+
+作者「拿一天算出来」「不想夸大」「离 20 亿还不到一个月」与上述转述同一量级。这并不能把 30 亿美元写成已经实现的 2026 年广告收入，也不能用来修正或推翻此前关于整体年化收入仍约 500 亿美元、较内部四季报目标低近 20% 的转述。相反，它说明 run rate 可以按更短、更旺的窗口外推，口径风险比「用近几个月外推一年」更大。既有「不是经审计报表、不是可执行买卖规则」的结论不变。不能自动下单。

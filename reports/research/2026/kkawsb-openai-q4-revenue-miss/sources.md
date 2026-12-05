@@ -21,3 +21,11 @@
 - 《华尔街日报》付费原文 https://on.wsj.com/4Bdv30h。
 - 纳斯达克、NYSE 或 Nasdaq-100 期货的官方结算价单。
 - OpenAI 给投资人的原始材料或经审计财务报表。
+
+## 2026-12-05 12 时补充来源
+
+| 来源 | 访问结果 | 支撑的主张 | 明确不支撑的主张 |
+| --- | --- | --- | --- |
+| [@KKaWSB 09:18 帖](https://x.com/KKaWSB/status/2129022496955633824) | 已读全文 | 作者把 30 亿美元广告年化概括为对网络星期一单日收入的外推 | 不能把转述当成官方逐字稿 |
+| [Adweek：ChatGPT Ads Hit a $3B Run Rate](https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/) | 本轮打开 | Friar 在 Axios AI+ 上提到 30 亿美元年化，并说明是按 Cyber Monday 年化，且还需要时间才能成为稳定 run rate | 不是经审计的 2026 年广告收入 |
+| [OfficeChai 对同一场活动的报道](https://officechai.com/ai/openais-3-billion-ads-run-rate-is-calculated-by-annualizing-a-single-days-sales-on-cyber-monday-reveals-cfo-sarah-friar/) | 本轮打开 | 给出含「I don’t wanna oversell it」「less than a month from when we hit two billion」的转述 | 不是官方逐字稿或原始录音 |
