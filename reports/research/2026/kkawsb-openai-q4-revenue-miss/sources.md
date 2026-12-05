@@ -12,6 +12,10 @@
 | [CNBC Morning Squawk：Fears over OpenAI's revenue target weighs on Nasdaq futures](https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html) | 本轮打开，Published Fri, Dec 4 2026 10:19 AM EST | 盘前期货承压，英伟达盘前约跌逾 4% | 不能替代午间或收盘数字 |
 | [Investing.com 转载的路透稿](https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184) | 本轮经检索打开转述 | 与 500 亿美元、低近 20%、GPT-6.2 的数量级一致；路透写明当时无法立即独立核实 | 不能把转述升级成路透的独立审计 |
 
+| [StockAnalysis：Oracle falls 9.5%](https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/) | 本轮打开，标注 Dec 4, 2026 4:07 PM ET | 称收于 97.50 美元、跌 9.5%，并转述 CDS 与债券收益率 | 不是交易所官方结算价单 |
+| [Motley Fool：Oracle closed below $100](https://www.fool.com/investing/2026/12/04/oracle-stock-just-closed-below-usd100-for-the-first-time-since-2023-here-s-the-1-number-to-watch-during-earnings-on-dec-14/) | 本轮打开，标注 Dec 4, 2026 at 4:46PM EST | 称约 97.46 美元、约跌 9.5%，2023 年 5 月以来首次收在 100 美元下方，剩余履约义务写成 6,640 亿美元 | 未在该文逐字核到 3,000 亿美元五年期合同 |
+| [@Jonylin007 转述](https://x.com/Jonylin007/status/2128988240145523177) 与 [@ChloeGalaxyKD 原帖](https://x.com/ChloeGalaxyKD/status/2128912353270050881) | 已读全文 | 盘中跌超 7%、跌破 100 美元，以及 3,000 亿 / 6,640 亿的合同转述 | 盘中数字不能代替收盘；3,000 亿本轮未核到官方合同页 |
+
 ## 未访问或未打开
 
 - 《华尔街日报》付费原文 https://on.wsj.com/4Bdv30h。
