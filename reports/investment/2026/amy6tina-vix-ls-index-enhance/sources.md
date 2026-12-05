@@ -54,3 +54,14 @@ FRED 系列 VIXCLS 页面 https://fred.stlouisfed.org/data/VIXCLS 在 2026-11-25
 - https://x.com/Amy6Tina/status/2125807006883930128
   - 发布时间：2026-11-26T04:21:00.000Z（2026-11-26 12:21:00 Asia/Shanghai）
 - X Article：https://x.com/i/article/2125806319731126272
+
+
+## 2026-12-06 04 时扫描
+
+| 材料 | 地址 | 访问时间 | 用到的字段或内容 |
+| --- | --- | --- | --- |
+| `@Amy6Tina` CAOS 实盘说明帖 | https://x.com/Amy6Tina/status/2129254547185103356 | 2026-12-06 04 时扫描，用户已连接的 X 账号读取主页时间线全文 | 2026-12-05T16:40:18.000Z（2026-12-06 00:40:18 Asia/Shanghai）；本周开始做 CAOS、尚未赚钱；VIX 晴雨表最高 10% 才进场；口罩那一波涨 39%；反转时损失温和；0.2–1.5 个百分点损耗；#QQQ尾部策略。可见正文无微信入口 |
+| Alpha Architect CAOS 产品页 | https://funds.alphaarchitect.com/caos/ | 2026-12-06 Asia/Shanghai，`webFetch` | Tail Risk ETF；标普 500 保护性认沽、认沽价差、box spread；费用 0.63%/0.63%；AUM 787.10、股份 8,603,847；截至 2026-11-30 的净值：YTD 2.04%、1 年 1.86%、3 年年化 3.37%、成立以来年化 3.39%；截至 2026-09-30 的标准化净值：1 年 1.07%、3 年年化 3.62%、成立以来年化 3.34%；截至 2026-12-04 的 30 日中位买卖价差 0.08；持仓表标注 Effective Date 2026-12-07，可见以 SPY/SPX 为主、QQQ 腿很小 |
+| CAOS 摘要说明书（2026-02-01） | https://etfarchitect.com/wp-content/uploads/compliance/etf/summary_prospectus/CAOS_Summary_Prospectus.pdf | 同上，下载后 `pdftotext` | 净费用 0.63%；截至 2025-09-30 财年换手率 90%；错位事件定义（数月内跌幅一般大于 25%、预期波动一般大于 50）；Protection Ratio 与保护性期权 1%–10% 资产；box spread 作为现金替代 |
+| CAOS 投资案例 PDF（数据截至 2026-09-30） | https://funds.alphaarchitect.com/wp-content/uploads/compliance/etf/education/investment_case_caos.pdf | 同上 | 「through 3/16」+39.2%，同时标注美股「through 3/23」−30.2%；完整快崩窗口 2020-02-19 至 2020-03-23 净值为 +20.56%（美国 Large Blend −33.57%）；Liberation Day +4.25%；Volmageddon +2.50%；成立以来累计 53.58%、CAGR 3.34%（相对核心债券类别平均） |
+| CAOS 事实说明书 PDF | https://funds.alphaarchitect.com/wp-content/uploads/compliance/etf/education/factsheet_caos.pdf | 同上 | 与产品页 2026-09-30 标准化收益一致；buy-and-hold 表述；费用 0.63%/0.63% |
