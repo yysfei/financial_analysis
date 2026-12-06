@@ -144,3 +144,15 @@
 - https://x.com/dotey/status/2129365734069329958 （正文转述声明，但引用帖 2128932614069444731 是预训练 loss 曲线，不是声明原帖）
 - https://x.com/Smartpigai/status/2129341230794596674
 - AP、BBC、The Verge 同日报道只作存在性对照，结论以两家官网声明原文为准。
+
+## 2026-12-06 20 时补充
+
+| 来源 | 访问结果 | 支撑的主张 | 明确不支撑的主张 |
+| --- | --- | --- | --- |
+| [Matt Huang 长文](https://x.com/matthuang/status/2129274509308088643)（2026-12-06 01:59:37 Asia/Shanghai） | 已读全文 | 理论性、经典而非量子；今天尚非迫在眉睫；威胁取决于「如果被改进」；这是简报后的理解 | 不是已发表的实用攻击，也没有点名某一条曲线已被攻破 |
+| [转发摘要 @entropymarkets](https://x.com/entropymarkets/status/2129491424857231697) / [@entropyIO](https://x.com/entropyIO/status/2129492395133927462) | 已读 | 方向上对应「普通计算机上的理论攻击」 | 省略了「尚非迫在眉睫」和「若被改进」 |
+| [马斯克 12-03 14:17](https://x.com/elonmusk/status/2128373091260633307)、[12-04 18:19](https://x.com/elonmusk/status/2128796425622552680)、[12-05 回复 Tyler](https://x.com/elonmusk/status/2129035369157210433) | 已读原文 | 「暂时安全」「目前没有即时风险」以及对 Winklevoss 升级时间表的 💯 | 不是技术证明或买卖信号 |
+| [@tetsuoai 密钥空间原帖](https://x.com/tetsuoai/status/2129182671544947039) | 已读全文 | 作者给出约 10^77 的密钥空间和暴力穷举估算 | 本轮未取到马斯克对该帖英文原回复的 ID |
+| [KKaWSB 转述 DocumentingBTC 视频](https://x.com/KKaWSB/status/2129509373550702635) | 已读帖文 | 「一天一把则约 60 年」的算术可以复算 | 不能把假设速率写成安全边界，也未独立核对地址清单 |
+| 特斯拉股东大会转述，如 [Bitcoin.com](https://news.bitcoin.com/featured/elon-musk-bitcoin-long-term-future-good-engineered-scarcity-tesla/) | 本轮打开二次报道 | 「长期前景是好的」「工程化稀缺性」的引述 | 未打开官方逐字稿 |
+| [@tvytlx 对联合声明的长文](https://x.com/tvytlx/status/2129550170006409642) | 已读 | 与 08 时已核声明同向 | 无新的可核事实，不单开段落 |

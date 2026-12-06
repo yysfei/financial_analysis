@@ -18,3 +18,11 @@
 - 未打开日本银行 12 月会议官方日历页做逐字摘录。
 - 未自行计算隔夜指数掉期隐含概率。
 - 未单独核对东京 CPI，也未对照 9 月加息前的讲话原文。
+
+## 2026-12-06 20 时补充
+
+| 来源 | 访问结果 | 支撑的主张 | 明确不支撑的主张 |
+| --- | --- | --- | --- |
+| [转发帖 @entropyIO](https://x.com/entropyIO/status/2129492419989438576) / [原转 @entropymarkets](https://x.com/entropymarkets/status/2129492211066904733) | 已读全文 | 把「路透转述共同社、已告知政府、12 月 17–18 日加 25 个基点至 1.5%」引入时间线 | 不是日本银行官方声明 |
+| [共同社英文稿 2026-12-06](https://english.kyodonews.net/articles/-/93644) | 本轮打开 | 消息人士称已告知政府、拟在 12 月 17–18 日把利率从 1.25% 调至 1.5%；最终决定仍要评估市场情况 | 不是已经加息，也不是无条件承诺 |
+| 路透电转载：[Investing.com](https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540)、[Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/boj-told-japan-government-plans-091925529.html) | 本轮打开转载页 | 路透转述共同社，并写业务时间外未能联系到日本银行和首相官邸置评 | 本轮未打开路透本站需登录的原文页 |
