@@ -131,3 +131,11 @@
 - 《纽约时报》中文网：特朗普态度转变，称对黄仁勋的支持有限度，刊发日期 2026-12-04，采访时间为周四（2026-12-03）电话采访：https://cn.nytimes.com/usa/20261204/trump-nvidia-jensen-huang/
   - 本次打开中文译稿。支撑：支持有限度；共和党人可「自由」调查；「我希望全部真相大白」；「很容易就会改变主意」。本轮未打开英文原版对译。
 - ABC News 与 The Hill 等同日英文标题指向同一采访，仅作交叉检索，不以未打开全文中的额外细节为准。
+
+
+## 2026-12-07 04 时扫描补充
+
+- [Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)，标注 December 4, 2026。本轮打开新闻稿全文。完整逐字稿 PDF 本轮没有逐页核对，因此新闻稿里的次数统计和页码指向保持为委员会自己的表述。
+- [@wangyunWY0203](https://x.com/wangyunWY0203/status/2129617043821650090)，2026-12-06T16:40:44.000Z（2026-12-07 00:40:44 Asia/Shanghai）。已读全文。
+- [@AYi_AInotes 转发](https://x.com/AYi_AInotes/status/2129614749851865201)，2026-12-06T16:31:37.000Z（2026-12-07 00:31:37 Asia/Shanghai）。其原始长帖为 https://x.com/AYi_AInotes/status/2129589509520322714 ，发布于上一轮窗口，本轮只把流传问答集与官方新闻稿摘要对照，没有把长帖逐句当成逐字稿。
+- 未打开：逐字稿 PDF 的逐页核对、法院判决或新的行政处罚决定。

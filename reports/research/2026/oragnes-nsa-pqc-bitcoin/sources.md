@@ -156,3 +156,15 @@
 | [KKaWSB 转述 DocumentingBTC 视频](https://x.com/KKaWSB/status/2129509373550702635) | 已读帖文 | 「一天一把则约 60 年」的算术可以复算 | 不能把假设速率写成安全边界，也未独立核对地址清单 |
 | 特斯拉股东大会转述，如 [Bitcoin.com](https://news.bitcoin.com/featured/elon-musk-bitcoin-long-term-future-good-engineered-scarcity-tesla/) | 本轮打开二次报道 | 「长期前景是好的」「工程化稀缺性」的引述 | 未打开官方逐字稿 |
 | [@tvytlx 对联合声明的长文](https://x.com/tvytlx/status/2129550170006409642) | 已读 | 与 08 时已核声明同向 | 无新的可核事实，不单开段落 |
+
+
+## 2026-12-07 04 时扫描补充
+
+- [@AYi_AInotes 主帖](https://x.com/AYi_AInotes/status/2129621322460541058)，2026-12-06T16:57:44.000Z（2026-12-07 00:57:44 Asia/Shanghai）。已读全文，并引用 Anthropic 原帖。
+- [@AYi_AInotes 跟帖](https://x.com/AYi_AInotes/status/2129621325287473363)，2026-12-06T16:57:45.000Z（2026-12-07 00:57:45 Asia/Shanghai）。
+- [@AnthropicAI 原帖](https://x.com/AnthropicAI/status/2129264898932899987)，2026-12-05T17:21:26.000Z（2026-12-06 01:21:26 Asia/Shanghai）。正文指向 Anthropic 官方页。
+- [OpenAI 联合声明全文](https://openai.com/index/joint-statement-recent-advances-cryptography/)，标注 December 5, 2026。本轮再次打开全文。
+- [Anthropic 同文](https://www.anthropic.com/news/joint-statement-cryptography)，标注 Dec 5, 2026。本轮再次打开全文。
+- [@Crypto_146827](https://x.com/Crypto_146827/status/2129613434719485952)，2026-12-06T16:26:23.000Z（2026-12-07 00:26:23 Asia/Shanghai）。已读全文。附件为视频，本轮未逐帧核验，记为 D。
+- [@KKaWSB 转述特斯拉股东大会](https://x.com/KKaWSB/status/2129626249081520450)，2026-12-06T17:17:18.000Z（2026-12-07 01:17:18 Asia/Shanghai）。配视频来自 https://x.com/ZhouTalks/status/2128687045543596224/video/1 ，不是特斯拉官方逐字稿。
+- 未打开：孙宇晨采访原片或逐字稿、美国加密资产立法进度的官方说明、任何「华尔街因这份声明卖币」的持仓或成交数据。

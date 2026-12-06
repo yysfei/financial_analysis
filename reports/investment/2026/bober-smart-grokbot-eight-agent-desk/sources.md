@@ -54,3 +54,11 @@
 - [@Bober_smart 03:38 帖](https://x.com/Bober_smart/status/2127487562713616889)，2026-11-30 19:38:56 UTC，2026-12-01 03:38:56 Asia/Shanghai。已读全文；仍引用 2026-08-24 指南 https://x.com/bober_smart/status/2091901718061531571 。
 - 本轮未打开钱包、交易哈希或对账单，也未逐帧核验附件视频。
 
+
+
+## 2026-12-07 04 时扫描打开的材料
+
+- 成绩帖：https://x.com/Bober_smart/status/2129574755858559288 （2026-12-06T13:52:42.000Z，2026-12-06 21:52:42 Asia/Shanghai）。正文与 note_post 全文已读。附件为 14 秒视频 https://video.twimg.com/amplify_video/2129574724384522240/vid/avc1/1080x1920/Lig33frzGo64EcZ8.mp4 ，本轮未逐帧核验，记为 D。该帖再次引用 2026-08-24 指南帖 https://x.com/Bober_smart/status/2091901718061531571 。
+- 抓取时成绩帖 public_metrics：收藏 2,052、曝光 385,390、喜欢 880、回复 94、转发 78、引用 3。撰写时未再次刷新。
+- 跟帖：https://x.com/Bober_smart/status/2129642287231910340 （2026-12-06T18:21:02.000Z，2026-12-07 02:21:02 Asia/Shanghai）。全文为风险免责声明。
+- 未打开：任何可核对外的钱包、交易哈希、交易所对账单或代币合约。
