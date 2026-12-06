@@ -36,3 +36,12 @@
 | [Sidley 对圆桌的综述](https://www.sidley.com/en/insights/newsupdates/2026/09/sec-roundtable-highlights-key-considerations-for-24-hour-trading) | 本次阅读公开页 | 转述海外账户约占隔夜成交股数 37%，机构约 7% | 这是对工作人员材料的转述，不是新的原始统计 |
 | [FINRA 博客 2026-12-01](https://www.finra.org/media-center/blog/when-markets-go-overnight-finra-goes-with-them-20261201) | 本次打开 | 计划 12 月 6 日起接近 23×5，仍取决于行业就绪；TRF 周日 21:00 ET 至周五 20:00 ET，周一至周四 20:00–21:00 技术暂停 | 不能证明已经上线，也不能覆盖全部交易所产品 |
 | FINRA 延长时段投资者说明 / 规则 2265 相关材料 | 经检索确认长期存在的风险提示 | 延长时段可能流动性更薄、价差更宽、价格更难预测 | 不是对 8 月成交数字的统计来源 |
+
+## 2026-12-07 00 时增补
+
+| 来源 | 访问结果 | 支撑的主张 | 明确不支撑的主张 |
+| --- | --- | --- | --- |
+| [时间线新帖 @python_xxt](https://x.com/python_xxt/status/2129576298603569536) | 2026-12-07 已读全文 | 用北京时间写出周一 10:00 开、周二至周五 09:00–10:00 暂停、周六 09:00 收市，并提示夜盘流动性、价差和券商开通差异 | 不能证明已经成功上线，也不能覆盖全部券商账户 |
+| [Nasdaq 23/5 信息页](https://www.nasdaq.com/23-5-trading) | 本轮再次打开 | 计划 2026-12-06 引入新时段，营销表述仍写 9:00 p.m.–4:00 a.m. ET；周日晚开始、周五 8:00 p.m. 结束，每日 8:00–9:00 p.m. 暂停 | 营销页的 4:00 a.m. 不能覆盖 FAQ / 交易员提示中的 3:55 a.m. 取消规则 |
+| [Nasdaq 全球交易时段 FAQ](https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs) | 本轮再次打开 | 新时段 9:00 p.m.–3:55 a.m. ET；3:55 取消未成交单；启动日仍写 2026-12-06，并保留 SIP 就绪等前提；Nasdaq Texas / PSX / 期权交易所不跟随 | 不能证明写稿时已经上线 |
+| [Equity Trader Alert #2026-72](https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-72)（2026-11-20） | 本轮再次打开 | 12 月 6 日起 9:00 p.m.–3:55 a.m. ET，3:55 结束并取消未成交单；结束时刻仍可能修订 | 不是上线当日的系统状态 |

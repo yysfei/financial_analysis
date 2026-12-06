@@ -37,3 +37,8 @@
 - 美国财政部日度收益率页本轮打开但未解析出 12 月 4 日具体数字：https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
 - FactIQ、orbitalmacro 等二次源把 2026-12-04 的 10 年期收盘写在约 5.01%。
 - 巴菲特 2020 年 2 月 CNBC 访谈的多次转述，本轮未打开节目逐字稿。
+
+## 2026-12-07 00 时扫描补充
+
+- https://x.com/Crypto_146827/status/2129607721494495413 ，2026-12-07 00:03:41 Asia/Shanghai。已读全文。
+- [Polymarket：Fed Decision in December?](https://polymarket.com/event/fed-decision-in-december-20260729232808632)，本轮打开时页面标注 odds as of Dec 6, 2026, 16:22 UTC：25 bps increase 约 97%，No change 约 2%，50+ bps increase 约 1%，降息两档 <1%，成交量约 $110.0M。本轮未同时打开 CME FedWatch 实时页。
