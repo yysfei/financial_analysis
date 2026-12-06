@@ -133,3 +133,14 @@
 - 币安官方公告（本轮请求返回 202、正文为空，故不以逐句文本为 A）：https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a
 - 二次报道只作方向对照，例如 Investing.com、The Defiant、Cointelegraph 对冷钱包迁移和至少 1000 万美元承诺的转述。
 - 中本聪关于丢失比特币和签名算法迁移的 Bitcointalk 档案页本轮未重新打开。
+
+## 2026-12-06 08 时扫描补充
+
+- OpenAI 联合声明全文，2026-12-05：https://openai.com/index/joint-statement-recent-advances-cryptography/
+- Anthropic 同文：https://www.anthropic.com/news/joint-statement-cryptography
+- https://x.com/AnthropicAI/status/2129264898932899987
+- https://x.com/oragnes/status/2129326659484737666
+- https://x.com/KKaWSB/status/2129332232850735448
+- https://x.com/dotey/status/2129365734069329958 （正文转述声明，但引用帖 2128932614069444731 是预训练 loss 曲线，不是声明原帖）
+- https://x.com/Smartpigai/status/2129341230794596674
+- AP、BBC、The Verge 同日报道只作存在性对照，结论以两家官网声明原文为准。

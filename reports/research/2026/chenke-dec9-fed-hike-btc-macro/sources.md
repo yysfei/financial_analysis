@@ -27,3 +27,13 @@
 
 - https://x.com/Jonylin007/status/2129176407129440359 及三张 CME Group 页面截图（19:22–19:26 Asia/Shanghai）。本轮已读图中可见数字，没有另外打开 CME FedWatch 实时页。
 - https://x.com/Jonylin007/status/2129186249340498425 （「市场定价 3 次加息」）
+
+## 2026-12-06 08 时扫描补充
+
+- https://x.com/KKaWSB/status/2129366492777201913
+- bitcoin.onl，Bitstamp 2026-12-01 收盘 59,625.05 美元：https://bitcoin.onl/price/2026/12/01
+- bitcoin.onl，Bitstamp 2026-12-04 收盘 45,413.76 美元、最低 41,666.00 美元：https://bitcoin.onl/price/2026/12/04
+- 12 月 5 日收盘：本轮打开 bitcoin.onl 当日页返回 404。二次源包括 Twelve Data / Coinbase 约 42,751 美元，以及 Investing.com 等综合源约 43,056–43,454 美元，未作为单一官方收盘。
+- 美国财政部日度收益率页本轮打开但未解析出 12 月 4 日具体数字：https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026
+- FactIQ、orbitalmacro 等二次源把 2026-12-04 的 10 年期收盘写在约 5.01%。
+- 巴菲特 2020 年 2 月 CNBC 访谈的多次转述，本轮未打开节目逐字稿。
