@@ -21,3 +21,10 @@
 - 官方 Data API 的全量 activity 与费用口径
 - 宣传中单笔 375.32→12,265.25 等案例的原始成交
 - 所谓 Quant Drift Kelly 终端的源码或模拟盘
+
+
+## 2026-12-06 12 时扫描补充
+
+- linda 新帖：https://x.com/linda6248130564/status/2129399204426702885 （2026-12-06 10:15:07 Asia/Shanghai）
+- 主页回复：https://x.com/linda6248130564/status/2129399206813245454 ，展开为 https://polymarket.com/ja/@bonereaper?via=k3H86f8
+- 本轮再次打开 https://polymarket.com/@Bonereaper ：总盈亏约 +$1.5M；市场 199,297；成交量约 292.8M；最大赢利约 $22.0K；持仓价值约 $4,222.59；可见持仓含 12 月 5 日 11:20–11:25 PM ET 的比特币五分钟盘及其他资产短周期合约

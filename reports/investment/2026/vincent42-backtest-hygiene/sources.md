@@ -42,3 +42,9 @@
 
 - https://x.com/Vincent42_biu/status/2129133829210206478 （仓位过大也可能亏光）
 - https://x.com/Vincent42_biu/status/2129150119169912951 （杠杆加过头，长期成绩可能下降）
+
+
+## 2026-12-06 12 时扫描补充
+
+- https://x.com/Vincent42_biu/status/2129420253486850527 （半凯利；2026-12-06 11:38:45 Asia/Shanghai）。本次阅读全文。
+- 同窗口 https://x.com/Vincent42_biu/status/2129383228196999179 只是「会不会抄底」的提问，不纳入正文。

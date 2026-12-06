@@ -18,3 +18,11 @@
 ## 同窗口未重写的相关宣传
 
 - https://x.com/linda6248130564/status/2125429310400155942 再次推销五分钟 / 十五分钟高频账户，钱包仍指向截断地址 `0x04283f2fef49d70d8c55ab240450d17a65bf85b`，已在 [五分钟 BTC 微观结构](../../../arbitrage/2026/polymarket-5m-btc-microstructure/README.md) 2026-11-24 附录中评估
+
+
+## 2026-12-06 12 时扫描补充
+
+- 新主帖：https://x.com/linda6248130564/status/2129418988879057278 （2026-12-06 11:33:44 Asia/Shanghai）
+- 钱包回复：https://x.com/linda6248130564/status/2129418991278121344 ，展开为 https://polymarket.com/zh/profile/0x751a2b86cab503496efd325c8344e10159349ea1?via=k3H86f8
+- 邀请回复：https://x.com/linda6248130564/status/2129418993580884424
+- 本轮 Data API v2 读取时间约 2026-12-06 12:21 Asia/Shanghai。可见字段：economic_pnl 1012982.871089；trade_pnl 983393.678486；realized_pnl 979195.82315；volume 260903779.547878；trade_count 416514；biggest_win 35501.251214；fees_paid -5997.869097；deposits null；maker_rebate 28039.6108；fees -31078.903132
