@@ -103,3 +103,8 @@ Q=100、价格 0.48 与 0.49、两腿都按 taker 计费，是假设例子，不
 | 官方英文页 | https://polymarket.com/@goodfallen | Joined Jul 2026；Total PnL +$280.5K；可见五分钟涨跌及同一市场双边库存。完整字段见五分钟报告，不在本目录复写成第二份总盈亏 |
 
 不要把该地址写成 mo-money 或 bosona 的新样本。
+
+## 2026-12-07 16 时交叉
+
+- https://x.com/linda6248130564/status/2129848993677226422
+- 专篇：../linda-polymarket-0x0dbd-updown-completeset-claim/README.md

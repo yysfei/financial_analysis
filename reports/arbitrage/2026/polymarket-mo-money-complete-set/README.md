@@ -1,7 +1,7 @@
 # Polymarket 完整集合：mo-money 收益故事
 
 - 归档日期：2026-11-20 Asia/Shanghai
-- 最近更新：2026-12-04 Asia/Shanghai（20 时扫描）：linda 再次用 UP+DOWN 小于 1 的完整集合规则宣传机器人，并把 @mo-money、@crouchpredictions 当作样本。crouchpredictions 页眉约 +24.57 万美元接近 trade_pnl，费用后 position_pnl 约 7.07 万美元，且有大额返佣，不能把页眉写成锁定套利净利。既有结论不变
+- 最近更新：2026-12-07 Asia/Shanghai（16 时扫描）：linda 用新地址 0x0dbd 再次宣传 YES+NO 小于 1 美元、一个月 76,804 美元。官方字段对不上这组成绩，可见持仓几乎全是短周期涨跌。详细核对见新目录，不与 mo-money / bosona / goodfallen 合并收益。既有机制结论不变
 - 链：Polygon 上的 Polymarket 头寸。抽样交易在 Polygon，chain id 137。完整集合规则不表示每一笔都是同一个区块里的原子套利
 - 策略类型：同一条件的 YES 与 NO 组成完整集合。毛价差不是净盈利的充分条件
 - 案例时间：原帖 `2026-11-19T09:44:38.000Z`，即北京时间 2026-11-19 17:44:38。账户统计记录时点为北京时间 2026-11-20 02:00:01
@@ -409,3 +409,9 @@ headline 与 economic_pnl 相差 14,355.68 美元。48,849.52 美元不是已扣
 **@mo-money 公共页本轮再次看到大额正的页眉盈亏，同样不能自动等于本帖「一上午 2,487 美元」。** 本轮打开 https://polymarket.com/@mo-money ：Joined Aug 2025，Markets Traded 121,767，Total PnL +$657.3K，当日盈亏约 +$9,453.75，可见持仓仍包含短时比特币涨跌盘。本轮 public-search 该用户名的返回体过大，没有在本段重新核对代理地址是否仍是上文的 \`0x32ed2e546b187ca15e2841edc82b22c713cf8ec3\`，因此不以这组页眉数字覆盖 11 月记录的接口字段。即便是同一账户，2,487 美元也只是作者宣称的上午成绩，不是本轮按成交对过的时段净利（D）。
 
 既有结论不改：机制可以讨论，YES+NO 或 UP+DOWN 小于 1 不是净利充分条件，平台累计盈亏不能自动等于锁定套利。不能自动下单、跟单或连接钱包。
+
+## 2026-12-07 16 时补充：新地址 0x0dbd 被写成完整集合月入 76,804 美元，不是可以把平台盈亏归因到锁定套利的新样本
+
+本段只追加交叉说明，不改写上文机制结论和既有样本，收益不相加。本轮没有连接钱包或下单。
+
+[@linda6248130564](https://x.com/linda6248130564/status/2129848993677226422) 于 2026-12-07 16:02:25 把钱包 `0x0dbd0e1d5999a401263dc26cbf1597f2be0cfcd5` 宣传为只做 BTC、ETH、SOL、XRP、DOGE、BNB，核心规则 YES+NO < 1 美元，一个月 76,804 美元、32,168 个市场、成交额 5.1M。这是新地址，不是 GoodFallen。本轮 `user-stats` 的 realized_market_pnl 约 3.34 万美元、economic_pnl 约 3.78 万美元、trade_pnl 约 5.12 万美元，没有任何字段等于 76,804 美元；前 500 条持仓几乎全是 5–15 分钟涨跌。详细数字和费用见 [0x0dbd 专篇](../linda-polymarket-0x0dbd-updown-completeset-claim/README.md)。既有结论不改：YES+NO 小于 1 不是净利充分条件。推荐链接仍带 via=k3H86f8。

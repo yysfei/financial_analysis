@@ -110,3 +110,11 @@ GET https://data-api.polymarket.com/v2/activity?user=<wallet>&limit=100
 - 跟帖：https://x.com/linda6248130564/status/2128051933365895264
 - 再次读取：https://data-api.polymarket.com/v2/user-stats?user=0x03b4c58b1bb31007cb97e2c8f2216d33c805d29c
 - 相邻但不合并：[stepahead 完整集合宣传](../mash3ry-polymarket-stepahead-complete-set/README.md)
+
+## 2026-12-07 16 时
+
+- GoodFallen 新宣传：https://x.com/linda6248130564/status/2129827905513599376
+- 账户页：https://polymarket.com/zh/@goodfallen?via=k3H86f8
+- hqb.prediction 新宣传：https://x.com/linda6248130564/status/2129812249929994444
+- 钱包页：https://polymarket.com/zh-hant/profile/0x76eca4109d0dfe8649d5e3861dfccac67ae7d630?via=k3H86f8
+- user-stats / value / positions / activity for 0x0ca4e9d27ff826a109ecbf74754fb66b93f277a6 and 0x76eca4109d0dfe8649d5e3861dfccac67ae7d630

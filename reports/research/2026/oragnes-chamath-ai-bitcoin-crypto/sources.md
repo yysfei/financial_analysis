@@ -69,3 +69,8 @@
 - CIRG 声明：https://cirg.org/statements/1/ ，标题 *Initial Assessment of Anthropic’s Findings on Lattice Cryptography*，标注 November 30, 2026。本次打开全文。
 - alphaXiv 摘要页：https://www.alphaxiv.org/abs/2611.quantum-algorithms-module-lattices ，*Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices*，Submitted 30 Nov 2026。本次打开摘要页，未下载或逐页复核 PDF 全文，也未打开其余三篇论文全文。
 - 本轮未打开 Anthropic 官网可能存在的配套新闻页，也未独立重算此前流传标题的哈希。
+
+## 2026-12-07 16 时
+
+- https://x.com/oragnes/status/2129798188601352324
+- Chamath 原帖：https://x.com/chamath/status/2129643440791228651

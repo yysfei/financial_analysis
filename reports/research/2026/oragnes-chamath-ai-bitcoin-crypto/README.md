@@ -1,7 +1,7 @@
 # AI 会不会破解比特币密码学：传闻、论文和澄清需要分开看
 
 - 归档日期：2026-11-28 Asia/Shanghai（12 时扫描）
-- 最近更新：2026-12-01 Asia/Shanghai（08 时扫描）：Anthropic 官方发帖并公布格密码理论论文，CIRG 声明页已从「尚未发布」改为 2026-11-30 的《Initial Assessment of Anthropic’s Findings on Lattice Cryptography》。官方和 CIRG 均写明：结果对今天的安全系统没有实际影响；算法在现行 ML-KEM / ML-DSA 参数下是「银河尺度」，不是对 RSA 或比特币椭圆曲线的破解。原结论不变，不能连接钱包或自动下单
+- 最近更新：2026-12-07 Asia/Shanghai（16 时扫描）：Chamath 新帖把当前表现最好的配对写成「做多 AI + 做多密码学 + 做空 Crypto」。oragnes 同意前两腿，但反对把 BTC、ETH 打包做空，并列举若干后量子相关上市公司作为观察对象。产品支持不等于订单已兑现，也不是已验证的多空组合，不能自动下单或连接钱包
 - 市场与标的：比特币所使用的椭圆曲线签名（ECDSA / Schnorr，secp256k1），以及更广义的公钥密码学。不是某个交易所产品的交易系统
 - 策略类型：加密资产安全与宏观叙事核验。不是套利，也不是可执行的做多或做空规则
 - 案例时间：本窗口内 [@oragnes](https://x.com/oragnes/status/2126483427323191350) 2026-11-28 09:08:51、[@AYi_AInotes](https://x.com/AYi_AInotes/status/2126481622644019263) 09:01:41、[@oragnes](https://x.com/oragnes/status/2126518913093767325) 11:29:52 引用 [@QwQiao](https://x.com/QwQiao/status/2126360634656715189)，以及 [@oragnes](https://x.com/oragnes/status/2126526928953962772) 12:01:43 引用 Chamath 长文。09:08 一则还引用了作者 11 月 27 日 09:00 的更早长文
@@ -116,3 +116,11 @@ Weis 还转发过一条称引述 Dan Boneh 的内容：Until we learn something 
 **已公开的论文摘要，与「银河尺度、对现行参数不实用」一致，但本轮没有逐页复核四篇全文。** 本次打开 alphaXiv 页 [《Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices》](https://www.alphaxiv.org/abs/2611.quantum-algorithms-module-lattices) ，标注 Submitted 30 Nov 2026，作者栏为 Anthropic（A，打开的是摘要页，不是经期刊正式发表的 PDF 全文）。摘要写：给出若干格问题的准多项式时间量子算法；这些算法是 galactic 的，运行时间界是渐近的，对 ML-KEM 和 ML-DSA 的参数集并不实用。页内说明还写，对 Module-LWE 的结果针对满足特定模数和长度条件的随机实例，而不是标准里已经部署的参数。此前流传、并被报道称与标题哈希一致的字符串是 “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings”。现公开题名接近，但并不是同一句，前面多了 Galactic，后半表述也有差别。本轮没有重算哈希，也不把题名变化写成对或错。另外三篇论文的全文本轮没有打开。
 
 **oragnes 的「没有破解 RSA、没有破解比特币椭圆曲线、比特币暂时安全了」，与官方文本相容，但「暂时安全了」是标题口径。** 官方和 CIRG 都没有宣布攻破 RSA，也没有宣布攻破 secp256k1 上的 ECDSA / Schnorr；这项工作的对象是后量子标准所依赖的模格问题。把「对今天的系统没有实际影响」压缩成交易上的「可以放心做多或抄底」，仍然没有价位、仓位和失效条件。CIRG 自己也写：有理由预期该攻击会被改进，关键是未来的改进会不会真正降低现行标准的成本。因此，原报告关于「归零或爆炸式上涨都不是可执行规则」的结论不变。不能连接钱包或自动下单。
+
+## 2026-12-07 16 时补充：Chamath 提出「做多 AI 和密码学、做空 Crypto」；oragnes 反对把 BTC、ETH 一并做空
+
+本轮覆盖见 16 时扫描说明。[@oragnes](https://x.com/oragnes/status/2129798188601352324) 于 2026-12-07 12:40:08 引用 [Chamath 原帖](https://x.com/chamath/status/2129643440791228651)。Chamath 写：当前他见过最令人困惑的商业阶段之一；他认为现在表现最好的配对交易是做多 AI、做多密码学、做空 Crypto，理由是 AI 会继续在数学上爬坡并冲击现有加密体系；他又用 P/E 与 CAPE 的对比讨论 AI 生产率繁荣是否可持续，并认为最重要的是从第一性原理去建设 AI 公司。这些是原帖观点（A），不是已经对账的组合收益。
+
+oragnes 的反驳是：做多密码学不等于做空比特币；同意做多 AI 和做多密码学；若做空的是没有现金流的垃圾项目或高杠杆山寨币，他没有意见，但若把 BTC、ETH 打包做空，可能犯大错。他区分 cryptography 与 crypto，并列举若干与后量子或安全相关的上市公司作为观察对象，包括 F5（FFIV）、Marvell（MRVL）、Rambus（RMBS）和 SEALSQ（LAES），同时写明这些公司大多不是纯粹的密码学公司，也不会单独披露后量子业务收入，产品支持不等于订单已经兑现。关于 BTC 和 ETH，他写：比特币已有核心开发者将后量子签名列为优先事项、计划在 2027 年 1 月底前提出相关升级方案；以太坊基金会已成立后量子团队，核心基础设施规划目标约在 2029 年。路线图不等于升级已经完成。这些开发者人数、日期和「9 名核心开发者」等具体说法，本轮没有打开比特币或以太坊基金会的对应页面逐条核对（D），只能记为作者转述（C）。
+
+**既有结论仍然适用：密码学进展和抗量子升级路线，不能自动翻译成做多或做空规则。** Chamath 的三腿配对没有给出工具、仓位、期限和费用；oragnes 的股票名单是主题暴露观察，不是已经验证的盈利方法。不能自动下单或连接钱包。
