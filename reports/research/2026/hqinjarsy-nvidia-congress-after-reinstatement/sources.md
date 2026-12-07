@@ -139,3 +139,10 @@
 - [@wangyunWY0203](https://x.com/wangyunWY0203/status/2129617043821650090)，2026-12-06T16:40:44.000Z（2026-12-07 00:40:44 Asia/Shanghai）。已读全文。
 - [@AYi_AInotes 转发](https://x.com/AYi_AInotes/status/2129614749851865201)，2026-12-06T16:31:37.000Z（2026-12-07 00:31:37 Asia/Shanghai）。其原始长帖为 https://x.com/AYi_AInotes/status/2129589509520322714 ，发布于上一轮窗口，本轮只把流传问答集与官方新闻稿摘要对照，没有把长帖逐句当成逐字稿。
 - 未打开：逐字稿 PDF 的逐页核对、法院判决或新的行政处罚决定。
+
+## 2026-12-07 08 时补充来源
+
+- https://x.com/KKaWSB/status/2129724576758415425
+- https://x.com/LeonShenul/status/2129690937848660390
+- NBC Meet the Press transcript, Dec 6, 2026：https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090 （已打开 Blanche 段落原文）
+- NBC News, Dec 4, 2026, Chris Wright interview：https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905

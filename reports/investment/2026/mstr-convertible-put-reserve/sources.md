@@ -30,3 +30,11 @@
 - MSTR 价格：Yahoo Finance 历史价。2026-09-17 收盘 132.25 美元（第三方历史页交叉）；2026-11-20 开 86.31、高 87.95、低 77.69、收 77.80 美元。https://finance.yahoo.com/quote/MSTR/history/
 - 官方债务表：https://www.strategy.com/debt ，证券数据更新至 2026-11-20 16:00 ET，可转债本金合计 6,714 百万美元。
 - 持仓与均价的较新检索：2026-10-25 材料约 848,517 BTC、均价约 75,446 美元（已在 11-21 报告中）；其后新闻转述 11 月中增持后约 850,849 BTC、均价约 75,452 美元，本轮未重新打开对应 8-K 原文。
+
+## 2026-12-07 08 时补充来源
+
+- 原帖：https://x.com/LeonShenul/status/2129683481521205326 （2026-12-07 05:04:44 Asia/Shanghai）
+- Strategy Inc Form 8-K，Date of Report 2026-11-30：https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm （储备 37.1 亿美元、现金 8.106 亿美元、持仓 852,500 枚）
+- 官方债务表：https://strategy.com/debt （证券数据更新至 2026-12-02 16:00 ET，可转债本金合计 6,714 百万美元）
+- 比特币公开行情：Yahoo Finance 等，2026-12-07 00:07:48 UTC 附近约 46,502.13 美元（C，不是公司官方结算价）
+- 第三季度卖 5,552 枚、买 7,218 枚：Unchained 2026-10-30 报道，https://unchainedcrypto.com/strategy-sold-5552-bitcoin-and-bought-7218-in-q3-as-a-20-9-billion-markup-drove-profit/ （C，10-Q 原文本轮未打开）

@@ -25,3 +25,8 @@
 
 - [AYi 转发](https://x.com/AYi_AInotes/status/2129543981050597863) 及其原帖 [2129445820827074842](https://x.com/AYi_AInotes/status/2129445820827074842)。配图为 Espresso Systems 的 PQSB 摘要页，二次传播未提供新的主网或审计证据。「耶鲁+纽密」不是该标题页上的署名。
 - [$BRO 宣传帖 @linda6248130564](https://x.com/linda6248130564/status/2129494577208021015)：借 PQSB 热度的 meme，带邀请链。不把合约当作推荐，也未核对其自称的市值和权限状态。
+
+## 2026-12-07 08 时补充来源
+
+- https://x.com/MrRyanChi/status/2129715421452374259
+- 引用的 Cointelegraph 帖：https://x.com/i/status/2129477066760314955
