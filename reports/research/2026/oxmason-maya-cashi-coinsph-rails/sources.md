@@ -24,3 +24,6 @@
 - [Gate Money 同名美元账户](../../investment/2026/seanroam-gate-money-own-name-account/README.md)
 
 - 2026-11-28 20 时扫描补充：[@0xmason](https://x.com/0xmason/status/2126602497120690584)，2026-11-28 17:02:00 Asia/Shanghai。本次阅读全文。作者再次称 Cashi 停充。本轮仍未打开官方维护公告。详细交叉见 Neverless 报告的 20 时更新。
+
+- 2026-12-07 12 时更新：https://x.com/0xmason/status/2129735390156259658
+- 同日 Cashi 绑卡故障反馈：https://x.com/0xRisker/status/2129778710849126750
