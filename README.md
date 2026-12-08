@@ -9,6 +9,7 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-08 | Sober 第 39 期斜向价差：卖 12 月 25 日 52,000 Call、买 1 月 29 日 58,000 Call，净付 124 美元；结构算术基本自洽，但「下跌最多亏 124」与其 35,000 一行的 −72 矛盾，晚间两条腿报价和 IV 已回落，没有回测 | [Sober 第 39 期「斜向价差」：净付 124 美元，风险在上涨一侧](reports/investment/2026/soberoption-diagonal-btc-call-spread/README.md) |
 | 2026-12-08 | GetsOnBase 是真实、加入约一个多月、已实现约 129 万美元的足球方向性账户；宣传 133 万美元量级可对，但 23 个归零亏损持仓合计约 -40.6 万美元不在配图里；前三大盈利单约占净盈利 38%，不是可复制规则 | [GetsOnBase 被写成 Polymarket 体育盘「冷门联赛选盘、一个多月累计盈利 133 万美元」；公开接口已实现约 128.96 万美元，量级可对，但 58 个持仓里有 23 个已结算归零的亏损仓位、合计约 -40.63 万美元，配图只列盈利单](reports/investment/2026/mash3ry-polymarket-getsonbase-sports-directional/README.md) |
 | 2026-12-08 | 期权坤哥长文关于 23 小时交易改变期权卖方风险暴露的提醒可以讨论；所列波动率与 gamma 数字未核，四个期权结构没有回测，且带课程引流，不是已验证的期权盈利方法 | [Amy6Tina 转载的期权坤哥长文：23 小时交易会改变隔夜波动率归属，这个风险提醒可以讨论；VIX、做市商 gamma、A 股 IV 分位等数字未核，四个期权结构没有回测，文末是俱乐部引流](reports/investment/2026/amy6tina-kunge-23h-volatility-ownership/README.md) |
 | 2026-12-08 | NIULAI4 是真实、累计显示盈利的短周期比特币盘账户，打法是尾盘方向判断加部分两边对冲；宣传的约 14.8 万美元接近 trade_pnl，已实现约 10.74 万美元且 11 月以来横盘，两边买入样本多数合计成本高于 1 美元，不是已验证可复制系统 | [NIULAI4 被写成「尾盘入场、顺势留方向、不对劲就对冲」的 BTC 5 分钟盘系统；公开接口已实现约 10.74 万美元，11 月以来基本横在 10 万美元上下，两边同时买入的样本多数合计成本高于 1 美元，不是已验证可复制系统](reports/investment/2026/linda-polymarket-niulai4-late-entry-hedge/README.md) |
