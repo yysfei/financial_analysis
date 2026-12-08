@@ -36,3 +36,8 @@
 - Investing.com（文中称转述 Bloomberg）：https://www.investing.com/news/stock-market-news/michael-burry-sells-remaining-nasdaq-100-puts-says-portfolio-is-long-5051231
 - Burry Substack 标题页（正文未打开）：https://michaeljburry.substack.com/p/portpourri-november-25-2026
 
+## 2026-12-08 12 时增补
+
+- 时间线帖：https://x.com/Jonylin007/status/2130128120648724796 （2026-12-08T02:31:34.000Z，2026-12-08 10:31:34 Asia/Shanghai）。引用的是作者自己的涨粉文章 https://x.com/Jonylin007/status/2116186096144953701，不是 Burry 原文
+- Stocktwits（Published Dec 07, 2026 | 7:09 PM EST，即 2026-12-08 08:09 Asia/Shanghai）：https://stocktwits.com/news-articles/markets/equity/not-raining-truly-deep-value-burry-flags-extreme-valuations-after-recalculating-64-stocks/cN503icR9uT 。支撑：只有 JD 低于 IV15；LULU、BIRK、PYPL 刚好在线上方；十月错误漏掉或替换资本费用（资本开支加资本化营销与研发）；超大规模云厂商调整最大；三年高数据中心投入。不支撑：Palantir 隐含回报不到 3.5%；英伟达毛利率 75% 到 60%；做空苹果、Costco、可口可乐、摩根大通
+- 本轮仍未打开 Burry 的 Substack 原文
