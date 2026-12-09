@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-10 | waveking 转译 RohOnChain 的「2027 钱往哪流：投资速查表」：18 个链接里至少瑞银每日观点和路博迈研讨会回放两条不是机构 2027 年展望，图中「14 家里有 X 家」等计数分母不一致且未列机构；电力、黄金、集中度主题在本轮打开的摩根大通私人银行与汇丰 PDF 中有同向表述，是可讨论的配置清单，不是可执行组合 | [2027 钱往哪流速查表](2026/waveking-rohonchain-2027-bank-outlook-cheatsheet/README.md) |
+| 2026-12-10 | irongiant 5 页「一人对冲基金」蓝图：六个 Bot 隔夜分工、样本外 Sharpe ≥ 1.0、deflated Sharpe ≥ 0.95、t ≥ 3.0、2 倍成本仍盈利、≥ 100 笔等门槛和启动提示词写得具体；门槛与同类 8 页蓝图（样本外 Sharpe > 0.5）不一致，示例简报标明 EXAMPLE，没有纸面或实盘成绩 | [irongiant 六 Bot「一人对冲基金」蓝图](2026/irongiant-one-person-hedge-fund-six-bot-blueprint/README.md) |
+| 2026-12-10 | chenke 00:18 帖「跑了一周纸面了 今天接入polymarket实盘跑」：录屏里 OKX 15m OI 面板标注「纸面」，本金 70、12 笔、权益约 78.64（+12.3%）、胜率 67%、10 倍；曲线横轴只到 18:55–23:31；Polymarket 面板也全部标注「纸面」，没有实盘界面 | [OKX 15 分钟 OI 共振纸面合约](2026/chenke-okx-oi-resonance-paper-desk/README.md) |
 | 2026-12-10 | chenke 复盘《折腾90天的Ai交易真实反馈》：电竞实盘自述「50 多笔、胜率 97% 多、1.6U」，但同文又称天气是「目前唯实盘且赚钱的」；「电竞 10U 纸面到 12.8U、接入实盘」所附电竞面板交易数为 0；作者另称两个月「有也只是微利」 | [Polymarket 电竞尾盘：逻辑是结算滞后](2026/chenke-polymarket-esports-late-game/README.md) |
 | 2026-12-10 | chenke 称「天气纸面盘 10U 起跑 52U，现在接入实盘」：所附天气面板盈利为 +$39.98、交易数 226，与 52U 对不上；复盘文章对哪条线实盘赚钱前后矛盾，不是已验证实盘系统 | [chenke：Polymarket 天气多模型价值投注](2026/chenke-polymarket-weather-multimodel-valuebet/README.md) |
 | 2026-12-10 | chenke 复盘里的 OKX 15 分钟 OI 版本改为 10 倍、前 30、不用均线、OI 单根至少增 1.2%、保证金 +50% 止盈 / −60% 止损，与 12 月 7 日的 4 倍加均线版本不同；仍全部纸面、没有成绩 | [OKX 15 分钟 OI 共振纸面合约](2026/chenke-okx-oi-resonance-paper-desk/README.md) |
@@ -290,6 +293,8 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 多机构年度展望的二次汇总与资产配置清单；不是套利，也不是可执行组合 | 全球多资产：AI 使用者、电力、优质债券、等权重 / 全球基金、日本与欧洲、黄金 | 转译自 RohOnChain；18 个链接不都是 2027 年展望；机构计数分母不一致 | [2027 钱往哪流速查表](2026/waveking-rohonchain-2027-bank-outlook-cheatsheet/README.md) |
+| 投研工具与多智能体纸面流程蓝图；不是已验证实盘系统 | 未锁定品种。mandate 示例为美股大盘、BTC、ETH；纸面账户 Alpaca paper | 六道门槛具体，但与同类蓝图数值不一致；示例简报为演示；无成绩 | [irongiant 六 Bot「一人对冲基金」蓝图](2026/irongiant-one-person-hedge-fund-six-bot-blueprint/README.md) |
 | 体育预测市场方向性下注，偏高价买入并频繁中途卖出；宣传称套利，但不是无风险套利，也不是已验证系统 | Polymarket 公共账户 HVAB，网球各级别比赛盘为主 | trade_pnl 约 60.84 万美元可对宣传「60 万」；已实现约 48.88 万、扣费后约 51.62 万；买入加权均价约 0.715；1,144 个市场中 230 个两边都买过但多为单边为主 | [HVAB 的网球方向性下注](2026/linda-polymarket-hvab-tennis-directional/README.md) |
 | 期权买方的事件驱动波动率管理与行权价选择；不是套利，也不是已验证系统 | 科创50ETF（588000）12 月到期看涨期权，2026-11-27 国常会通稿事件 | 标的三天涨跌幅可对日线；期权价格序列仅文章内部自洽；三日节奏只有一次事件样本；文末俱乐部引流 | [期权坤哥：科创50ETF 事件后降波与虚值看涨期权](2026/amy6tina-kunge-star50-event-vol-crush/README.md) |
 | 体育预测市场方向性集中下注；不是双边做市，也不是套利 | Polymarket 公共账户 r2d2rs，NFL 让分盘为主 | 25 个市场 17 胜 8 负、已实现约 39.73 万美元可对；加权平均买入价约 0.54，与「60 美分以上」「买领先方」不符；前两大盈利约占净盈利 64.5% | [r2d2rs 的 NFL 让分盘方向性下注](2026/mash3ry-polymarket-r2d2rs-nfl-spread/README.md) |

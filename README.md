@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-10 | waveking 转译 RohOnChain 的「2027 钱往哪流：投资速查表」：18 个链接里至少瑞银每日观点和路博迈研讨会回放两条不是机构 2027 年展望，图中「14 家里有 X 家」等计数分母不一致且未列机构；电力、黄金、集中度主题在本轮打开的摩根大通私人银行与汇丰 PDF 中有同向表述，是可讨论的配置清单，不是可执行组合 | [2027 钱往哪流速查表](reports/investment/2026/waveking-rohonchain-2027-bank-outlook-cheatsheet/README.md) |
+| 2026-12-10 | irongiant 5 页「一人对冲基金」蓝图：六个 Bot 隔夜分工、样本外 Sharpe ≥ 1.0、deflated Sharpe ≥ 0.95、t ≥ 3.0、2 倍成本仍盈利、≥ 100 笔等门槛和启动提示词写得具体；门槛与同类 8 页蓝图（样本外 Sharpe > 0.5）不一致，示例简报标明 EXAMPLE，没有纸面或实盘成绩 | [irongiant 六 Bot「一人对冲基金」蓝图](reports/investment/2026/irongiant-one-person-hedge-fund-six-bot-blueprint/README.md) |
+| 2026-12-10 | chenke 00:18 帖「跑了一周纸面了 今天接入polymarket实盘跑」：录屏里 OKX 15m OI 面板标注「纸面」，本金 70、12 笔、权益约 78.64（+12.3%）、胜率 67%、10 倍；曲线横轴只到 18:55–23:31；Polymarket 面板也全部标注「纸面」，没有实盘界面 | [OKX 15 分钟 OI 共振纸面合约](reports/investment/2026/chenke-okx-oi-resonance-paper-desk/README.md) |
 | 2026-12-10 | chenke 复盘《折腾90天的Ai交易真实反馈》：电竞实盘自述「50 多笔、胜率 97% 多、1.6U」，但同文又称天气是「目前唯实盘且赚钱的」；「电竞 10U 纸面到 12.8U、接入实盘」所附电竞面板交易数为 0；作者另称两个月「有也只是微利」 | [Polymarket 电竞尾盘：逻辑是结算滞后](reports/investment/2026/chenke-polymarket-esports-late-game/README.md) |
 | 2026-12-10 | chenke 称「天气纸面盘 10U 起跑 52U，现在接入实盘」：所附天气面板盈利为 +$39.98、交易数 226，与 52U 对不上；复盘文章对哪条线实盘赚钱前后矛盾，不是已验证实盘系统 | [chenke：Polymarket 天气多模型价值投注](reports/investment/2026/chenke-polymarket-weather-multimodel-valuebet/README.md) |
 | 2026-12-10 | chenke 复盘里的 OKX 15 分钟 OI 版本改为 10 倍、前 30、不用均线、OI 单根至少增 1.2%、保证金 +50% 止盈 / −60% 止损，与 12 月 7 日的 4 倍加均线版本不同；仍全部纸面、没有成绩 | [OKX 15 分钟 OI 共振纸面合约](reports/investment/2026/chenke-okx-oi-resonance-paper-desk/README.md) |
