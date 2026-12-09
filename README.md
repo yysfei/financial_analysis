@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-09 | 期权坤哥《标的又涨了 3.59%，期权为什么反而跌了 9%？》：科创50ETF 11-27 +17.36%、11-30 +3.59%、12-01 −3.20% 可对公开日线，事件后降波导致虚值看涨期权下跌的机制成立；期权价格和「当日买、次日减、第三日不参与」只有一次事件样本，文末俱乐部引流 | [期权坤哥：科创50ETF 事件后降波与虚值看涨期权](reports/investment/2026/amy6tina-kunge-star50-event-vol-crush/README.md) |
+| 2026-12-09 | mash3ry 称 r2d2rs「专买已经领先的队伍」：25 个市场 17 胜 8 负、已实现约 39.73 万美元可对，但公开成交多是赛前 NFL 让分盘，按金额加权平均买入价约 0.54，只有约 11% 买入金额在 0.60 以上，宣传打法与记录不符 | [r2d2rs 的 NFL 让分盘方向性下注](reports/investment/2026/mash3ry-polymarket-r2d2rs-nfl-spread/README.md) |
 | 2026-12-09 | linda 再次发布「5 个 Grok 盯议员交易、高管买入、Polymarket 大户，100 美元到 864 美元」，这次挂出的钱包 0x3b97… 全部活动是 5 个网球和 UFC 格斗比赛市场，已实现约 +12.17 万美元；证明不了信息差套利，结论不变：不是已验证系统 | [linda 两条 Grok Bot 盈利故事：新挂出的钱包是格斗比赛方向性账户](reports/research/2026/linda-grokbot-two-unverified-pnl-stories/README.md) |
 | 2026-12-09 | StAlpha 借 Burry 做空 PANW、CRWD 推 Check Point（CHKP）：价格从 144.57 到 181.46 美元、FY2026 调整后自由现金流指引 11.36 亿至 11.66 亿美元和约 4.9% 的扣股权激励自由现金流收益率大体可对，但「等板块回调再买」没有触发价位、仓位或退出规则 | [StAlpha 的 Check Point 相对价值与等待回调](reports/investment/2026/stalpha-chkp-pqc-relative-value/README.md) |
 | 2026-12-09 | Anthropic 12 月 15 日最多 3.03 亿股解禁，对照 12 月 21 日纳入纳指 100：日期和约 350 亿美元对 127 亿美元的量级可对，但解禁是可售上限，不是已验证事件交易规则 | [Anthropic 解禁上限对照纳指 100 纳入](reports/investment/2026/kkawsb-ant-lockup-nasdaq100-inclusion/README.md) |
