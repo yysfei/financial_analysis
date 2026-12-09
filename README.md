@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-09 | linda 再次发布「5 个 Grok 盯议员交易、高管买入、Polymarket 大户，100 美元到 864 美元」，这次挂出的钱包 0x3b97… 全部活动是 5 个网球和 UFC 格斗比赛市场，已实现约 +12.17 万美元；证明不了信息差套利，结论不变：不是已验证系统 | [linda 两条 Grok Bot 盈利故事：新挂出的钱包是格斗比赛方向性账户](reports/research/2026/linda-grokbot-two-unverified-pnl-stories/README.md) |
+| 2026-12-09 | StAlpha 借 Burry 做空 PANW、CRWD 推 Check Point（CHKP）：价格从 144.57 到 181.46 美元、FY2026 调整后自由现金流指引 11.36 亿至 11.66 亿美元和约 4.9% 的扣股权激励自由现金流收益率大体可对，但「等板块回调再买」没有触发价位、仓位或退出规则 | [StAlpha 的 Check Point 相对价值与等待回调](reports/investment/2026/stalpha-chkp-pqc-relative-value/README.md) |
 | 2026-12-09 | Anthropic 12 月 15 日最多 3.03 亿股解禁，对照 12 月 21 日纳入纳指 100：日期和约 350 亿美元对 127 亿美元的量级可对，但解禁是可售上限，不是已验证事件交易规则 | [Anthropic 解禁上限对照纳指 100 纳入](reports/investment/2026/kkawsb-ant-lockup-nasdaq100-inclusion/README.md) |
 | 2026-12-09 | 圣诞老人行情：1950 年以来 58/76 次上涨、平均约 +1.25% 可对公开复盘，但 2023–2025 连续三年落空，近十年优势接近普通七日，不是可单独执行的季节性系统 | [圣诞老人行情：长样本胜率可对，近十年优势已接近普通七日](reports/investment/2026/yijiangren-santa-claus-rally/README.md) |
 | 2026-12-09 | OKX 智能定投的成本线、均线和 AHR999 模式可对产品和媒体说明，是执行纪律工具加体验官活动，没有独立证据优于固定定投 | [OKX 智能定投：三种调金额模式可对说明，不是已验证优于固定定投](reports/investment/2026/btcqzy-okx-smart-dca/README.md) |
