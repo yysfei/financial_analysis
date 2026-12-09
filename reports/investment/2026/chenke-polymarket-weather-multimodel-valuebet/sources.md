@@ -79,3 +79,10 @@ def bucket_prob(values, lo, hi): k = sum(1 for v in values if lo <= v < hi); ret
 
 - https://x.com/chenke20266/status/2127067714544132498 （2026-11-29 15:50:36 UTC，23:50:36 Asia/Shanghai）。文章 https://x.com/i/article/2127060520964702208 经由 X 接口阅读全文。天气、观测套利和 23:30 状态表写入本篇；电竞模块见新笔记。
 
+## 2026-12-10 00 时扫描追加
+
+- [@chenke20266 文章帖](https://x.com/chenke20266/status/2130643378782314838)，2026-12-09 20:39:01 Asia/Shanghai（12:39:01 UTC）。文章《折腾90天的Ai交易真实反馈》https://x.com/i/article/2130531292949401602 ，经 X 接口读取正文全文。
+- [@chenke20266「天气纸面盘10U起跑52U」帖](https://x.com/chenke20266/status/2130671263127634011)，2026-12-09 22:29:49 Asia/Shanghai（14:29:49 UTC）。两张面板截图已下载查看：天气标签页盈利 +$39.98、交易数 226；电竞标签页交易数 0。
+- [作者 23:29 引用帖](https://x.com/chenke20266/status/2130686379034296678)，2026-12-09 23:29:53 Asia/Shanghai（15:29:53 UTC）。
+- 本轮未打开作者钱包或 Polymarket 成交记录。
+
