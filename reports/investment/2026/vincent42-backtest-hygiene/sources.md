@@ -48,3 +48,9 @@
 
 - https://x.com/Vincent42_biu/status/2129420253486850527 （半凯利；2026-12-06 11:38:45 Asia/Shanghai）。本次阅读全文。
 - 同窗口 https://x.com/Vincent42_biu/status/2129383228196999179 只是「会不会抄底」的提问，不纳入正文。
+
+## 2026-12-09 20 时扫描补充
+
+- https://x.com/Vincent42_biu/status/2130590776564568440 （「假价格」让均值回归回测偏乐观；2026-12-09 17:10 Asia/Shanghai）。本次阅读全文，附图未识别。
+- https://x.com/Vincent42_biu/status/2130610914827346310 （消失的股票让均值回归回测漏掉亏损；2026-12-09 18:30 Asia/Shanghai）。本次阅读全文。
+- 同窗口 https://x.com/Vincent42_biu/status/2130583730058043717 （相似股票价差）与 https://x.com/Vincent42_biu/status/2130599930532335984 （动量来源）为教科书概念，不纳入正文。
