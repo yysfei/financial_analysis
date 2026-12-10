@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-10 | Sober《A股每年白送 10%？算完这笔账再说》：IM 多头「滚贴水」加 MO 领口三层结构，示例到期盈亏算术自洽（5700 以下 −250 点、6300 以上 +350 点）；「贴水是确定性的底座」不成立，贴水随时间变化大（期货日报 11-23 主力 IM 年化 23.8%、远月约 9%），指数下跌超过折价即亏损，没有回测或实盘账单，且是六节课课程引流 | [Sober：IM 滚贴水 + 期权领口](reports/investment/2026/soberoption-im-discount-roll-collar/README.md) |
+| 2026-12-10 | z007「买红利基金别只盯股息率，得先看它到底买了啥」：中证红利、红利低波、中证红利质量的编制与行业差异可对 21 世纪经济报道；2014 年以来红利质量 +284.60% 领先，2021-09 以来红利低波 +25.49% 领先、红利质量 −6.80%；三条最大回撤都超过三成；是风格识别提醒，不是买卖规则 | [z007：三条红利指数的风格轮动](reports/investment/2026/z007-dividend-index-style-rotation/README.md) |
 | 2026-12-10 | @antibearthesis《How to master the game of money》：Bessembinder 集中度、巴菲特对冲基金赌局、Morningstar 行为差距（基金 9.9% 对投资者 8.7%）和摩根大通「错过最佳 10 天」（80,619 对 35,866 美元）等引用大体可对；「财富日」九个模块是年度个人配置与行为纪律流程，没有回测或实盘成绩，不是能产生超额收益的交易系统 | [财富日与一页操作手册](reports/investment/2026/antibearthesis-wealth-day-operating-manual/README.md) |
 | 2026-12-10 | waveking 转译 RohOnChain 的「2027 钱往哪流：投资速查表」：18 个链接里至少瑞银每日观点和路博迈研讨会回放两条不是机构 2027 年展望，图中「14 家里有 X 家」等计数分母不一致且未列机构；电力、黄金、集中度主题在本轮打开的摩根大通私人银行与汇丰 PDF 中有同向表述，是可讨论的配置清单，不是可执行组合 | [2027 钱往哪流速查表](reports/investment/2026/waveking-rohonchain-2027-bank-outlook-cheatsheet/README.md) |
 | 2026-12-10 | irongiant 5 页「一人对冲基金」蓝图：六个 Bot 隔夜分工、样本外 Sharpe ≥ 1.0、deflated Sharpe ≥ 0.95、t ≥ 3.0、2 倍成本仍盈利、≥ 100 笔等门槛和启动提示词写得具体；门槛与同类 8 页蓝图（样本外 Sharpe > 0.5）不一致，示例简报标明 EXAMPLE，没有纸面或实盘成绩 | [irongiant 六 Bot「一人对冲基金」蓝图](reports/investment/2026/irongiant-one-person-hedge-fund-six-bot-blueprint/README.md) |
