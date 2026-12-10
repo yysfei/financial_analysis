@@ -26,3 +26,16 @@
 - 钱包回复：https://x.com/linda6248130564/status/2129418991278121344 ，展开为 https://polymarket.com/zh/profile/0x751a2b86cab503496efd325c8344e10159349ea1?via=k3H86f8
 - 邀请回复：https://x.com/linda6248130564/status/2129418993580884424
 - 本轮 Data API v2 读取时间约 2026-12-06 12:21 Asia/Shanghai。可见字段：economic_pnl 1012982.871089；trade_pnl 983393.678486；realized_pnl 979195.82315；volume 260903779.547878；trade_count 416514；biggest_win 35501.251214；fees_paid -5997.869097；deposits null；maker_rebate 28039.6108；fees -31078.903132
+
+
+## 2026-12-10 20 时扫描补充
+
+- 新帖：https://x.com/mash3ry/status/2130947487288709489 （2026-12-10 16:47:26 Asia/Shanghai）
+- 钱包链接：https://polymarket.com/zh-hant/@sharky6999?via=wan （推荐参数 `via=wan`）
+- 帖文：「98 美分进场」「总交易量干到 2.61 亿美元，跑了 36500 多个市场，24 个月里 23 个月盈利」
+- 三个典型持仓，已平仓持仓接口：
+  - Will Ethereum reach $3,200 in September? No，均价 0.9151，份额 33,838.26，估算成本约 30,965，已实现 +2,334.14
+  - Will Ethereum reach $2,500 in October? No，均价 0.9172，份额 16,682.30，估算成本约 15,301，已实现 +1,381.29
+  - Will Bitcoin reach $85,000 in November? No，均价 0.9698，份额 20,830.80，估算成本约 20,202，已实现 +627.30
+- 已平仓持仓 36,711 条。均价 ≥0.95 共 34,497 条（94.0%），已实现约 +425,323；其中亏损腿 90 条，合计约 −268,610。最大两条：Bitcoin Up or Down on October 5? Down，均价 0.9906，−73,966.70；Solana Up or Down - January 7, 11AM ET Down，均价 0.99，−63,375.84
+- 全期曲线 2025-01 至 2026-12（24 个自然月，北京时间）：trade_pnl 为负的月份 2026-08 约 −3,178、2026-10 约 −36,858、2026-12 约 −16,552；realized_pnl 为负的月份 4 个

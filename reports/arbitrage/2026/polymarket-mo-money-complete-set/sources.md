@@ -108,3 +108,25 @@ Q=100、价格 0.48 与 0.49、两腿都按 taker 计费，是假设例子，不
 
 - https://x.com/linda6248130564/status/2129848993677226422
 - 专篇：../linda-polymarket-0x0dbd-updown-completeset-claim/README.md
+
+
+## 2026-12-10 20 时扫描补充：@bosona 的「10–30 美分低价反转」
+
+本段只记录本轮新帖和重新读取的官方接口，不替换上文快照，收益不与 mo-money 相加。
+
+| 材料 | 链接 | 本次边界 |
+| --- | --- | --- |
+| 低价反转帖 | https://x.com/linda6248130564/status/2130963594812772662 | 2026-12-10 17:51:27 Asia/Shanghai。「专门埋伏 10–30 美分的低价合约，赌行情反转」「高价合约反而亏钱」「最大回撤只有 8400 美元」。配图：+$557,730，94,864 次盈利 vs 89,001 次亏损 = 51.6%，盈利天数 161 / 190，5 分钟 +$317.6K，15 分钟 +$109.7K |
+| 钱包回复 | https://x.com/linda6248130564/status/2130963597287477681 | 展开为 https://polymarket.com/ja/@bosona?via=k3H86f8 |
+| 概率论老师帖 | https://x.com/linda6248130564/status/2130976357375197649 | 2026-12-10 18:42:09 Asia/Shanghai。同一账户又写成「YES + NO 总价小于 1 美元，就双边买入」。与 17:51 的盈利来源说法冲突 |
+| 地址 | `0xc2ad03f79ca3f3c17d8c7de2612ce0c89b7d40ed` | 沿用 2026-11-23 记录的 @bosona 地址 |
+| 全期曲线 | https://data-api.polymarket.com/v2/user-pnl?user=0xc2ad03f79ca3f3c17d8c7de2612ce0c89b7d40ed&interval=all | 2026-12-10 20:00 点：realized_pnl 509,634；position_pnl 509,916；trade_pnl 567,198；economic_pnl 587,512；maker_rebate 63,674；fees_paid −57,282；volume 37,849,155 |
+| 已平仓持仓 | https://data-api.polymarket.com/v2/positions?user=0xc2ad03f79ca3f3c17d8c7de2612ce0c89b7d40ed&limit=500&status=closed | 185,387 条，125,012 个条件，其中 60,375 个同时有两个结果。正已实现 95,512、负 89,774 |
+
+分档复算（只持有一边的市场，按该结果均价）：0–0.1 约 −2.0 万；0.1–0.2 约 −7.7 万；0.2–0.3 约 −8.8 万；0.5 以上为正。均价低于 0.30 的腿：两边都有持仓的市场约 +123.7 万，只持有一边的市场约 −18.5 万。
+
+三个展示腿及另一条腿：
+
+- Bitcoin Up or Down - October 10, 11:45AM-12:00PM ET：Up 0.226，+2,428.02；Down 0.6174，−1,325.40
+- Bitcoin Up or Down - August 13, 8:15PM-8:20PM ET：Down 0.2426，+2,051.05；Up 0.3993，−102.33
+- Bitcoin Up or Down - September 26, 3:20AM-3:25AM ET：Up 0.1994，+2,013.51；Down 0.2307，−208.69

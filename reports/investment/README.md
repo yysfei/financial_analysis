@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-10 | linda 称 Polymarket「5 万搏出 139 万世界杯收益」：法国夺冠 Yes 腿已实现约 +134.0 万美元、约 2637% 可对，但同一市场 No 腿约 −125.8 万美元，两腿合计约 +8.2 万美元；该市场已按 No 结算。账户 trade_pnl 最大回撤约 432 万美元，不是可复制的方法 | [法国夺冠低价单腿与同一市场的 No 腿](2026/linda-polymarket-worldcup-longshot-leg/README.md) |
+| 2026-12-10 | waveking 开源「量化交易数学」：10 个层级的公式与 Python 函数，本机 pytest 205 passed；是 51bodila/quant-trading-math 的中文整理，学习和核对数字的工具，不产生交易信号，没有收益记录 | [waveking 量化交易数学库](2026/waveking-quant-trading-math-library/README.md) |
+| 2026-12-10 | mash3ry 把 @sharky6999 写成「98 美分进场」「24 个月里 23 个月盈利」：三个典型持仓的本金和利润可对，均价约 0.915、0.917、0.970；0.95 以上 90 条亏损腿合计约 −26.9 万美元，月度 trade_pnl 24 个月里有 3 个月为负。既有结论不变：不是已验证系统 | [Polymarket「99.2% 胜率、1,500U 做到 89.5 万U」：公开盈亏对不上宣传口径](2026/linda-polymarket-sharky6999-hermes-bot/README.md) |
 | 2026-12-10 | mash3ry 称 newbie147「天气盘尾部彩票」累计赚 19,182 美元：12 月 9 日官方 trade_pnl 约 19,186 可对，两笔约 10 美元命中可在成交里找到；12 月 10 日 position_pnl 约 13,192，「187 笔连续命中」对不上，利润集中在两笔，不是已验证可复制系统 | [newbie147 天气盘尾部彩票](2026/mash3ry-polymarket-newbie147-weather-tail/README.md) |
 | 2026-12-10 | chenke 13:07 帖「上一条我还说用这个让的不错，今天就亏损了」：同一 OKX 15m OI 纸面面板从约 +12.3% 反转为 −15.4%（权益 59.22、19 笔、胜率 50%），仍标注纸面，不是已验证盈利方法 | [OKX 15 分钟 OI 共振纸面合约](2026/chenke-okx-oi-resonance-paper-desk/README.md) |
 | 2026-12-10 | Sober《A股每年白送 10%？算完这笔账再说》：IM 多头「滚贴水」加 MO 领口三层结构，示例到期盈亏算术自洽（5700 以下 −250 点、6300 以上 +350 点）；「贴水是确定性的底座」不成立，贴水随时间变化大（期货日报 11-23 主力 IM 年化 23.8%、远月约 9%），指数下跌超过折价即亏损，没有回测或实盘账单，且是六节课课程引流 | [Sober：IM 滚贴水 + 期权领口](2026/soberoption-im-discount-roll-collar/README.md) |
@@ -298,6 +301,8 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 预测市场低价单腿展示的核验；不是套利，也不是可复制方法 | Polymarket 公共账户 0x2c3350…0563（Substantial-Service），法国 2026 世界杯夺冠市场 | Yes 腿约 +134.0 万美元可对，同一市场 No 腿约 −125.8 万美元，两腿合计约 +8.2 万美元；该市场已按 No 结算 | [法国夺冠低价单腿与同一市场的 No 腿](2026/linda-polymarket-worldcup-longshot-leg/README.md) |
+| 开源量化数学公式与 Python 库（投研工具）；不是套利，也不是交易策略 | 不限定品种。概率、统计、时间序列、衍生品、组合风险、微观结构等 10 个层级 | 本机 205 个测试通过；中文整理自 51bodila/quant-trading-math；无信号、无收益记录 | [waveking 量化交易数学库](2026/waveking-quant-trading-math-library/README.md) |
 | 预测市场低价尾部方向性下注；不是套利，也不是已验证可复制系统 | Polymarket 公共账户 newbie147（0x7353…b6c5），多城市次日气温档 | 12 月 9 日 trade_pnl 约 19,186 与「19,182」可对；两笔约 10 美元命中可对；12 月 10 日 position_pnl 约 13,192；「187 笔连续命中」对不上 | [newbie147 天气盘尾部彩票](2026/mash3ry-polymarket-newbie147-weather-tail/README.md) |
 | 股指期货基差（贴水）收益 + 期权领口（卖 Call、买 Put）；方向性权益敞口仍在；不是套利，也不是已验证系统 | 中金所中证 1000 股指期货 IM 多头按月展期，叠加中证 1000 股指期权 MO | 示例到期盈亏算术自洽；「每年白送 10%」是夸大；贴水水平随时间变化；无回测或实盘账单；课程引流 | [Sober：IM 滚贴水 + 期权领口](2026/soberoption-im-discount-roll-collar/README.md) |
 | 红利风格内部的指数选择与配置思路；风险管理提醒；不是套利，也不是择时系统 | A 股红利类指数及基金：中证红利、红利低波、中证红利质量 | 编制与行业差异、区间涨幅可对 21 世纪经济报道（价格指数口径）；无买卖规则 | [z007：三条红利指数的风格轮动](2026/z007-dividend-index-style-rotation/README.md) |
