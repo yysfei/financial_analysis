@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-11 | mm_options 82 秒「鐵鷹日內交易框架」：SPX 当日到期铁鹰六步——正 Gamma、避开 FOMC/CPI、开盘观察 15–30 分钟、卖出行权价放在区间外、止盈为权利金 25%–100%、亏损达权利金 2 倍止损、负 Gamma 仓位减半；规则具体，但没有回测或实盘记录，Gamma 判定方法未给出，不是已验证系统 | [mm_options 的 SPX 日内铁鹰六步框架](2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 2026-12-10 | linda 称 Polymarket「5 万搏出 139 万世界杯收益」：法国夺冠 Yes 腿已实现约 +134.0 万美元、约 2637% 可对，但同一市场 No 腿约 −125.8 万美元，两腿合计约 +8.2 万美元；该市场已按 No 结算。账户 trade_pnl 最大回撤约 432 万美元，不是可复制的方法 | [法国夺冠低价单腿与同一市场的 No 腿](2026/linda-polymarket-worldcup-longshot-leg/README.md) |
 | 2026-12-10 | waveking 开源「量化交易数学」：10 个层级的公式与 Python 函数，本机 pytest 205 passed；是 51bodila/quant-trading-math 的中文整理，学习和核对数字的工具，不产生交易信号，没有收益记录 | [waveking 量化交易数学库](2026/waveking-quant-trading-math-library/README.md) |
 | 2026-12-10 | mash3ry 把 @sharky6999 写成「98 美分进场」「24 个月里 23 个月盈利」：三个典型持仓的本金和利润可对，均价约 0.915、0.917、0.970；0.95 以上 90 条亏损腿合计约 −26.9 万美元，月度 trade_pnl 24 个月里有 3 个月为负。既有结论不变：不是已验证系统 | [Polymarket「99.2% 胜率、1,500U 做到 89.5 万U」：公开盈亏对不上宣传口径](2026/linda-polymarket-sharky6999-hermes-bot/README.md) |
@@ -301,6 +302,7 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 期权卖方的日内区间交易与风险管理流程；不是套利，也不是已验证收租系统 | 标普 500 指数期权的日内铁鹰，帖文标注 $SPXW | 六步规则来自 82 秒视频画面文字；无回测、胜率或实盘记录；Gamma 判定与区间合成方法未给出；片尾有 myspx.trade | [mm_options 的 SPX 日内铁鹰六步框架](2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 预测市场低价单腿展示的核验；不是套利，也不是可复制方法 | Polymarket 公共账户 0x2c3350…0563（Substantial-Service），法国 2026 世界杯夺冠市场 | Yes 腿约 +134.0 万美元可对，同一市场 No 腿约 −125.8 万美元，两腿合计约 +8.2 万美元；该市场已按 No 结算 | [法国夺冠低价单腿与同一市场的 No 腿](2026/linda-polymarket-worldcup-longshot-leg/README.md) |
 | 开源量化数学公式与 Python 库（投研工具）；不是套利，也不是交易策略 | 不限定品种。概率、统计、时间序列、衍生品、组合风险、微观结构等 10 个层级 | 本机 205 个测试通过；中文整理自 51bodila/quant-trading-math；无信号、无收益记录 | [waveking 量化交易数学库](2026/waveking-quant-trading-math-library/README.md) |
 | 预测市场低价尾部方向性下注；不是套利，也不是已验证可复制系统 | Polymarket 公共账户 newbie147（0x7353…b6c5），多城市次日气温档 | 12 月 9 日 trade_pnl 约 19,186 与「19,182」可对；两笔约 10 美元命中可对；12 月 10 日 position_pnl 约 13,192；「187 笔连续命中」对不上 | [newbie147 天气盘尾部彩票](2026/mash3ry-polymarket-newbie147-weather-tail/README.md) |

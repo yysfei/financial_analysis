@@ -9,6 +9,7 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-11 | mm_options 82 秒「鐵鷹日內交易框架」：SPX 当日到期铁鹰六步——正 Gamma、避开 FOMC/CPI、开盘观察 15–30 分钟、卖出行权价放在区间外、止盈为权利金 25%–100%、亏损达权利金 2 倍止损、负 Gamma 仓位减半；规则具体，但没有回测或实盘记录，Gamma 判定方法未给出，不是已验证系统 | [mm_options 的 SPX 日内铁鹰六步框架](reports/investment/2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 2026-12-10 | linda 称 Polymarket「5 万搏出 139 万世界杯收益」：法国夺冠 Yes 腿已实现约 +134.0 万美元、约 2637% 可对，但同一市场 No 腿约 −125.8 万美元，两腿合计约 +8.2 万美元；该市场已按 No 结算。账户 trade_pnl 最大回撤约 432 万美元，不是可复制的方法 | [法国夺冠低价单腿与同一市场的 No 腿](reports/investment/2026/linda-polymarket-worldcup-longshot-leg/README.md) |
 | 2026-12-10 | waveking 开源「量化交易数学」：10 个层级的公式与 Python 函数，本机 pytest 205 passed；是 51bodila/quant-trading-math 的中文整理，学习和核对数字的工具，不产生交易信号，没有收益记录 | [waveking 量化交易数学库](reports/investment/2026/waveking-quant-trading-math-library/README.md) |
 | 2026-12-10 | mash3ry 把 @sharky6999 写成「98 美分进场」「24 个月里 23 个月盈利」：三个典型持仓的本金和利润可对，均价约 0.915、0.917、0.970；0.95 以上 90 条亏损腿合计约 −26.9 万美元，月度 trade_pnl 24 个月里有 3 个月为负。既有结论不变：不是已验证系统 | [Polymarket「99.2% 胜率、1,500U 做到 89.5 万U」：公开盈亏对不上宣传口径](reports/investment/2026/linda-polymarket-sharky6999-hermes-bot/README.md) |
