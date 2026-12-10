@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-10 | @antibearthesis《How to master the game of money》：Bessembinder 集中度、巴菲特对冲基金赌局、Morningstar 行为差距（基金 9.9% 对投资者 8.7%）和摩根大通「错过最佳 10 天」（80,619 对 35,866 美元）等引用大体可对；「财富日」九个模块是年度个人配置与行为纪律流程，没有回测或实盘成绩，不是能产生超额收益的交易系统 | [财富日与一页操作手册](2026/antibearthesis-wealth-day-operating-manual/README.md) |
 | 2026-12-10 | waveking 转译 RohOnChain 的「2027 钱往哪流：投资速查表」：18 个链接里至少瑞银每日观点和路博迈研讨会回放两条不是机构 2027 年展望，图中「14 家里有 X 家」等计数分母不一致且未列机构；电力、黄金、集中度主题在本轮打开的摩根大通私人银行与汇丰 PDF 中有同向表述，是可讨论的配置清单，不是可执行组合 | [2027 钱往哪流速查表](2026/waveking-rohonchain-2027-bank-outlook-cheatsheet/README.md) |
 | 2026-12-10 | irongiant 5 页「一人对冲基金」蓝图：六个 Bot 隔夜分工、样本外 Sharpe ≥ 1.0、deflated Sharpe ≥ 0.95、t ≥ 3.0、2 倍成本仍盈利、≥ 100 笔等门槛和启动提示词写得具体；门槛与同类 8 页蓝图（样本外 Sharpe > 0.5）不一致，示例简报标明 EXAMPLE，没有纸面或实盘成绩 | [irongiant 六 Bot「一人对冲基金」蓝图](2026/irongiant-one-person-hedge-fund-six-bot-blueprint/README.md) |
 | 2026-12-10 | chenke 00:18 帖「跑了一周纸面了 今天接入polymarket实盘跑」：录屏里 OKX 15m OI 面板标注「纸面」，本金 70、12 笔、权益约 78.64（+12.3%）、胜率 67%、10 倍；曲线横轴只到 18:55–23:31；Polymarket 面板也全部标注「纸面」，没有实盘界面 | [OKX 15 分钟 OI 共振纸面合约](2026/chenke-okx-oi-resonance-paper-desk/README.md) |
@@ -293,6 +294,7 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 个人财务规划与行为风险管理流程；长期「指数核心 + 限仓个股」配置思路；不是套利，也不是能产生超额收益的交易系统 | 个人长期配置：现金缓冲、低成本宽基指数、有限比例个股信念仓、下跌备用金；原文以美国账户为例 | 主要研究引用大体可对；示例算术可复算；作者经历和「美国大兵」身份未核；无回测 | [财富日与一页操作手册](2026/antibearthesis-wealth-day-operating-manual/README.md) |
 | 多机构年度展望的二次汇总与资产配置清单；不是套利，也不是可执行组合 | 全球多资产：AI 使用者、电力、优质债券、等权重 / 全球基金、日本与欧洲、黄金 | 转译自 RohOnChain；18 个链接不都是 2027 年展望；机构计数分母不一致 | [2027 钱往哪流速查表](2026/waveking-rohonchain-2027-bank-outlook-cheatsheet/README.md) |
 | 投研工具与多智能体纸面流程蓝图；不是已验证实盘系统 | 未锁定品种。mandate 示例为美股大盘、BTC、ETH；纸面账户 Alpaca paper | 六道门槛具体，但与同类蓝图数值不一致；示例简报为演示；无成绩 | [irongiant 六 Bot「一人对冲基金」蓝图](2026/irongiant-one-person-hedge-fund-six-bot-blueprint/README.md) |
 | 体育预测市场方向性下注，偏高价买入并频繁中途卖出；宣传称套利，但不是无风险套利，也不是已验证系统 | Polymarket 公共账户 HVAB，网球各级别比赛盘为主 | trade_pnl 约 60.84 万美元可对宣传「60 万」；已实现约 48.88 万、扣费后约 51.62 万；买入加权均价约 0.715；1,144 个市场中 230 个两边都买过但多为单边为主 | [HVAB 的网球方向性下注](2026/linda-polymarket-hvab-tennis-directional/README.md) |

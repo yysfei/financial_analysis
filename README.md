@@ -9,6 +9,7 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-10 | @antibearthesis《How to master the game of money》：Bessembinder 集中度、巴菲特对冲基金赌局、Morningstar 行为差距（基金 9.9% 对投资者 8.7%）和摩根大通「错过最佳 10 天」（80,619 对 35,866 美元）等引用大体可对；「财富日」九个模块是年度个人配置与行为纪律流程，没有回测或实盘成绩，不是能产生超额收益的交易系统 | [财富日与一页操作手册](reports/investment/2026/antibearthesis-wealth-day-operating-manual/README.md) |
 | 2026-12-10 | waveking 转译 RohOnChain 的「2027 钱往哪流：投资速查表」：18 个链接里至少瑞银每日观点和路博迈研讨会回放两条不是机构 2027 年展望，图中「14 家里有 X 家」等计数分母不一致且未列机构；电力、黄金、集中度主题在本轮打开的摩根大通私人银行与汇丰 PDF 中有同向表述，是可讨论的配置清单，不是可执行组合 | [2027 钱往哪流速查表](reports/investment/2026/waveking-rohonchain-2027-bank-outlook-cheatsheet/README.md) |
 | 2026-12-10 | irongiant 5 页「一人对冲基金」蓝图：六个 Bot 隔夜分工、样本外 Sharpe ≥ 1.0、deflated Sharpe ≥ 0.95、t ≥ 3.0、2 倍成本仍盈利、≥ 100 笔等门槛和启动提示词写得具体；门槛与同类 8 页蓝图（样本外 Sharpe > 0.5）不一致，示例简报标明 EXAMPLE，没有纸面或实盘成绩 | [irongiant 六 Bot「一人对冲基金」蓝图](reports/investment/2026/irongiant-one-person-hedge-fund-six-bot-blueprint/README.md) |
 | 2026-12-10 | chenke 00:18 帖「跑了一周纸面了 今天接入polymarket实盘跑」：录屏里 OKX 15m OI 面板标注「纸面」，本金 70、12 笔、权益约 78.64（+12.3%）、胜率 67%、10 倍；曲线横轴只到 18:55–23:31；Polymarket 面板也全部标注「纸面」，没有实盘界面 | [OKX 15 分钟 OI 共振纸面合约](reports/investment/2026/chenke-okx-oi-resonance-paper-desk/README.md) |
