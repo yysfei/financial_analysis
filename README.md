@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-10 | mash3ry 称 newbie147「天气盘尾部彩票」累计赚 19,182 美元：12 月 9 日官方 trade_pnl 约 19,186 可对，勒克瑙、墨西哥城两笔约 10 美元命中可在成交里找到；12 月 10 日 position_pnl 约 13,192，「187 笔连续命中」对不上，利润集中在两笔，不是已验证可复制系统 | [newbie147 天气盘尾部彩票](reports/investment/2026/mash3ry-polymarket-newbie147-weather-tail/README.md) |
+| 2026-12-10 | chenke 13:07 帖「上一条我还说用这个让的不错，今天就亏损了」：同一 OKX 15m OI 纸面面板从约 +12.3%（12 笔、胜率 67%）反转为 −15.4%（权益 59.22、19 笔、胜率 50%、10 倍），仍标注纸面，不是已验证盈利方法 | [OKX 15 分钟 OI 共振纸面合约](reports/investment/2026/chenke-okx-oi-resonance-paper-desk/README.md) |
 | 2026-12-10 | Sober《A股每年白送 10%？算完这笔账再说》：IM 多头「滚贴水」加 MO 领口三层结构，示例到期盈亏算术自洽（5700 以下 −250 点、6300 以上 +350 点）；「贴水是确定性的底座」不成立，贴水随时间变化大（期货日报 11-23 主力 IM 年化 23.8%、远月约 9%），指数下跌超过折价即亏损，没有回测或实盘账单，且是六节课课程引流 | [Sober：IM 滚贴水 + 期权领口](reports/investment/2026/soberoption-im-discount-roll-collar/README.md) |
 | 2026-12-10 | z007「买红利基金别只盯股息率，得先看它到底买了啥」：中证红利、红利低波、中证红利质量的编制与行业差异可对 21 世纪经济报道；2014 年以来红利质量 +284.60% 领先，2021-09 以来红利低波 +25.49% 领先、红利质量 −6.80%；三条最大回撤都超过三成；是风格识别提醒，不是买卖规则 | [z007：三条红利指数的风格轮动](reports/investment/2026/z007-dividend-index-style-rotation/README.md) |
 | 2026-12-10 | @antibearthesis《How to master the game of money》：Bessembinder 集中度、巴菲特对冲基金赌局、Morningstar 行为差距（基金 9.9% 对投资者 8.7%）和摩根大通「错过最佳 10 天」（80,619 对 35,866 美元）等引用大体可对；「财富日」九个模块是年度个人配置与行为纪律流程，没有回测或实盘成绩，不是能产生超额收益的交易系统 | [财富日与一页操作手册](reports/investment/2026/antibearthesis-wealth-day-operating-manual/README.md) |
