@@ -10,6 +10,12 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-11 | AYi 转述 Cover 通用投资组合：10 万美元到 700 万美元对应事后最优的 73.619 倍；Cover 的可不预知通用投资组合约 38.67 倍；样本为事后挑选的高波动股票，且未扣成本 | [Cover 恒定比例再平衡](2026/ayi-cover-universal-portfolio-rebalancing/README.md) |
+| 2026-12-11 | mash3ry 称钱包 0x6e1d…d0fa 仓位几乎集中在 96–99 美分、盈利 91.8 万：trade_pnl 约 92.7 万量级接近；全部买入金额中 0.96–0.99 仅约 23.8%，单笔最高 14.6 万对不上 18.3 万；最后成交在 2026-06-07 | [0x6e1d 钱包的 96–99 美分说法](2026/mash3ry-polymarket-6e1d-high-price-deviation/README.md) |
+| 2026-12-11 | linda 称 Grok Bot 每晚生成并测试 1200 套策略、只留 4 套：淘汰率 99.67% 算术成立；研究、审查、风控分离是合理流程，但没有代码、日志或结果，链接为 FOMO 邀请 | [夜间策略证伪实验室](2026/linda-grokbot-nightly-strategy-falsification-lab/README.md) |
+| 2026-12-11 | 泽言的家庭债务低息置换：先还高息债的现金流逻辑成立；「零风险、稳赚 8%」忽略提前还款费用、置换资格与成本、应急资金风险 | [家庭债务低息置换](2026/zeyanhg-household-debt-low-rate-replacement/README.md) |
+| 2026-12-11 | oragnes 的赌场资金效应锁利三条：行为偏差提醒合理；50% 抽走一半、72 小时空仓没有样本，锁利纪律不产生收益 | [赌场资金效应锁利三条](2026/oragnes-house-money-profit-lock-rules/README.md) |
+| 2026-12-11 | Charles 的公积金顶格 12% 并尽量提取：税前扣除方向成立；能否自选比例、能否提取取决于单位和城市规则，提取后用途未比较 | [公积金顶格缴存与提取](2026/charles77xixi-housing-fund-max-contribution/README.md) |
 | 2026-12-11 | mash3ry 称 loltyler1「只押 NAVI、赚 10.1 万美元」：trade_pnl 约 3.83 万、已实现约 1.92 万；押 NAVI 的 26 条腿合计约 −1.64 万，系列赛腿约 −6.62 万；账户大量交易非 NAVI 比赛 | [loltyler1 的 NAVI 粉丝叙事](2026/mash3ry-polymarket-loltyler1-navi-fan/README.md) |
 | 2026-12-11 | chenke 称停掉电竞盘，并称夜里一场亏光此前盈利；所附电竞实盘面板总权益 70.71、浮亏 −74.40，天气实盘 0/4，与「天气实盘 65 场 64 胜」对不上 | [Polymarket 电竞尾盘](2026/chenke-polymarket-esports-late-game/README.md) |
 | 2026-12-11 | 期权坤哥《如果你想以期权交易为生》：四条纪律可写成检查清单；胜率哥例子每笔期望 −21.4 可复算；VIX1D 14–22 没有回测；纪律不产生正期望 | [期权交易纪律与 VIX1D 区间](2026/amy6tina-sober-options-discipline-rules/README.md) |
@@ -315,6 +321,12 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 恒定比例再平衡与通用投资组合；资产配置与波动率收割；不是套利 | 论文示例为 Iroquois Brands 与 Kin Ark 两只高波动股票 | 73.619 倍为事后最优；可不预知算法约 38.67 倍；未扣成本 | [Cover 恒定比例再平衡](2026/ayi-cover-universal-portfolio-rebalancing/README.md) |
+| 预测市场账户的宣传归因核验；被写成高价微小偏差套利；不是已验证套利 | Polymarket 钱包 0x6e1d…d0fa，比特币价格类市场为主 | 买入金额分布宽，0.96–0.99 约四分之一；6 月后无成交 | [0x6e1d 钱包的 96–99 美分说法](2026/mash3ry-polymarket-6e1d-high-price-deviation/README.md) |
+| AI 辅助量化研究流程；不是套利，也不是已验证系统 | 未指定市场；提到 Freqtrade / VectorBT | 无代码、日志或结果；FOMO 邀请链接 | [夜间策略证伪实验室](2026/linda-grokbot-nightly-strategy-falsification-lab/README.md) |
+| 家庭负债管理与现金管理；不是市场交易 | 信用卡分期、消费贷、房贷 | 先还高息债逻辑成立；非零风险，费用与资格未核 | [家庭债务低息置换](2026/zeyanhg-household-debt-low-rate-replacement/README.md) |
+| 行为金融与风险管理纪律；不是套利，也不产生收益 | 泛指投资与加密资产浮盈 | 阈值无样本 | [赌场资金效应锁利三条](2026/oragnes-house-money-profit-lock-rules/README.md) |
+| 个人现金管理与税务安排；不是市场交易 | 住房公积金缴存与提取 | 税前扣除方向成立；规则因单位和城市而异 | [公积金顶格缴存与提取](2026/charles77xixi-housing-fund-max-contribution/README.md) |
 | 预测市场电竞方向性下注；宣传写成只押 NAVI 的粉丝策略，公开持仓不符；不是套利 | Polymarket 公共账户 loltyler1，CS2 与 Dota 2 为主 | trade_pnl 约 3.83 万，已实现约 1.92 万；NAVI 腿合计约 −1.64 万；「10.1 万」对不上 | [loltyler1 的 NAVI 粉丝叙事](2026/mash3ry-polymarket-loltyler1-navi-fan/README.md) |
 | 期权交易纪律与风险管理；附 VIX1D 14–22 的 0DTE 过滤；不是套利，也不是独立盈利系统 | 期权执行纪律；未指定标的 | 四条规则具体；胜率哥期望值可复算；区间无回测；文末俱乐部引流 | [期权交易纪律与 VIX1D 区间](2026/amy6tina-sober-options-discipline-rules/README.md) |
 | 市场广度投研工具；不是套利，也不是已验证择时系统 | 费城半导体指数 SOX 的 30 只成分股均线广度 | 规则具体；作者自述顶部信号多次未兑现；未复算成分股 | [SOX 广度极值指标](2026/stalpha-sox-breadth-extremes/README.md) |
