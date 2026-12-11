@@ -10,6 +10,11 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-11 | KY88nasdaq 做市系列（二）：库存偏移 + 盘口不平衡的报价公式推导在文内假设下自洽，示例可复算；但这是理论框架，没有回测、代码或实盘成绩，系列标题的「100%+ 收益」没有数据支撑 | [KY88nasdaq 的 Binance 库存做市报价公式](2026/ky88nasdaq-binance-inventory-market-making-quotes/README.md) |
+| 2026-12-11 | mash3ry 与 linda 称 tenniz 网球「后期买领先方、85–99 美分、32.3 万美元」：trade_pnl 323,628.82 可对，扣费后约 30.66 万；均价 0.85 以上已平仓 64 条中 63 条盈利，但买入金额约 30.6% 低于 0.85，这部分贡献已平仓盈亏一半以上，169/350 笔是卖出 | [tenniz 的网球后期领先方下注](2026/mash3ry-polymarket-tenniz-tennis-late-leader/README.md) |
+| 2026-12-11 | mash3ry 称 CoinTrick「低概率猎手」专买不足 1 美分档位、累计 32.8 万：三笔 ETH 低价命中和 32.8 万可对，但买入金额约 97.3% 在 0.95 以上，0.10 以下仅约 0.03%，主体是高价买几乎确定的结果 | [CoinTrick 的低价尾部宣传与高价买入主体](2026/mash3ry-polymarket-cointrick-tail-longshot/README.md) |
+| 2026-12-11 | linda 称 Tokor「提前押崩盘」、BTC 45000 入场 34 美分、ETH 1750 入场 20 美分、半年 177 万：两笔均价约 0.347 与 0.204 可对，trade_pnl 约 168.4 万接近；方向性下跌押注，131/623 个市场两边都买过，高价档已平仓合计为负 | [Tokor 的加密下跌触价押注](2026/linda-polymarket-tokor-crypto-dip/README.md) |
+| 2026-12-11 | linda 称 CS 交易员 lllllllIlll「专门押注可能性很低的结果」、月度 130 万美元：trade_pnl 约 103.3 万、已实现约 87.8 万，月度 130 万高于全部历史；买入金额约 94.9% 在 0.30–0.85，不是低概率押注 | [lllllllIlll 的反恐精英方向性下注](2026/linda-polymarket-lllllllilll-cs-directional/README.md) |
 | 2026-12-11 | Amy6Tina 07:56 补充「核心+卫星+小行星」：小行星仓位压在 10% 以内，课程口径 5–10%，并把上限解释为风险预算而不是信心；这补上了 12-05 报告指出的单笔上限空缺，但标的未点名，没有止损、核心/卫星比例或反弹样本，不能自动下单 | [「核心+卫星+小行星」：补充小行星仓位上限](2026/amy6tina-asteroid-kelly-lottery/README.md) |
 | 2026-12-11 | mm_options 82 秒「鐵鷹日內交易框架」：SPX 当日到期铁鹰六步——正 Gamma、避开 FOMC/CPI、开盘观察 15–30 分钟、卖出行权价放在区间外、止盈为权利金 25%–100%、亏损达权利金 2 倍止损、负 Gamma 仓位减半；规则具体，但没有回测或实盘记录，Gamma 判定方法未给出，不是已验证系统 | [mm_options 的 SPX 日内铁鹰六步框架](2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 2026-12-10 | linda 称 Polymarket「5 万搏出 139 万世界杯收益」：法国夺冠 Yes 腿已实现约 +134.0 万美元、约 2637% 可对，但同一市场 No 腿约 −125.8 万美元，两腿合计约 +8.2 万美元；该市场已按 No 结算。账户 trade_pnl 最大回撤约 432 万美元，不是可复制的方法 | [法国夺冠低价单腿与同一市场的 No 腿](2026/linda-polymarket-worldcup-longshot-leg/README.md) |
@@ -303,6 +308,11 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 加密货币现货做市：库存偏斜 + 盘口队列不平衡预测的报价公式；做市不是无风险套利 | Binance 现货，文中以 BTCUSDT 举例 | 推导在文内假设下自洽，示例可复算；无回测、代码或实盘成绩；系列标题收益承诺无数据支撑 | [KY88nasdaq 的 Binance 库存做市报价公式](2026/ky88nasdaq-binance-inventory-market-making-quotes/README.md) |
+| 体育预测市场方向性下注，偏高价买入领先方并频繁中途卖出；不是套利，也不是已验证系统 | Polymarket 公共账户 tenniz，网球比赛盘 | trade_pnl 323,628.82 可对「32.3 万」，扣费后约 30.66 万；买入金额约 69.4% 在 0.85 以上；169/350 笔为卖出 | [tenniz 的网球后期领先方下注](2026/mash3ry-polymarket-tenniz-tennis-late-leader/README.md) |
+| 预测市场方向性下注；宣传写成低价尾部彩票，公开成交主体是 0.95 以上高价买入；不是套利 | Polymarket 公共账户 CoinTrick，加密价格档、股票涨跌、商品等多类市场 | 三笔 ETH 低价命中可对；trade_pnl 330,211.53 可对「32.8 万」；买入金额约 97.3% 在 0.95 以上 | [CoinTrick 的低价尾部宣传与高价买入主体](2026/mash3ry-polymarket-cointrick-tail-longshot/README.md) |
+| 加密价格阈值合约的方向性下注，包含押注下跌触价；不是套利，也不是已验证系统 | Polymarket 公共账户 Tokor，比特币、以太坊 dip/reach 合约为主 | 两笔举例均价可对；trade_pnl 约 168.4 万接近「177 万」；131/623 个市场两边都买过 | [Tokor 的加密下跌触价押注](2026/linda-polymarket-tokor-crypto-dip/README.md) |
+| 电竞预测市场方向性下注，以 0.30–0.85 中间价位为主；宣传写成低概率押注，与成交不符；不是套利 | Polymarket 公共账户 lllllllIlll，Counter-Strike 比赛盘 | trade_pnl 约 103.3 万、已实现约 87.8 万；「月度 130 万」高于全部历史；0.30 以下买入金额约 2.2% | [lllllllIlll 的反恐精英方向性下注](2026/linda-polymarket-lllllllilll-cs-directional/README.md) |
 | 期权卖方的日内区间交易与风险管理流程；不是套利，也不是已验证收租系统 | 标普 500 指数期权的日内铁鹰，帖文标注 $SPXW | 六步规则来自 82 秒视频画面文字；无回测、胜率或实盘记录；Gamma 判定与区间合成方法未给出；片尾有 myspx.trade | [mm_options 的 SPX 日内铁鹰六步框架](2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 预测市场低价单腿展示的核验；不是套利，也不是可复制方法 | Polymarket 公共账户 0x2c3350…0563（Substantial-Service），法国 2026 世界杯夺冠市场 | Yes 腿约 +134.0 万美元可对，同一市场 No 腿约 −125.8 万美元，两腿合计约 +8.2 万美元；该市场已按 No 结算 | [法国夺冠低价单腿与同一市场的 No 腿](2026/linda-polymarket-worldcup-longshot-leg/README.md) |
 | 开源量化数学公式与 Python 库（投研工具）；不是套利，也不是交易策略 | 不限定品种。概率、统计、时间序列、衍生品、组合风险、微观结构等 10 个层级 | 本机 205 个测试通过；中文整理自 51bodila/quant-trading-math；无信号、无收益记录 | [waveking 量化交易数学库](2026/waveking-quant-trading-math-library/README.md) |

@@ -9,6 +9,12 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-11 | KY88nasdaq 做市系列（二）：库存偏移 + 盘口不平衡的报价公式推导在文内假设下自洽，示例可复算；但这是理论框架，没有回测、代码或实盘成绩，系列标题的「100%+ 收益」没有数据支撑 | [KY88nasdaq 的 Binance 库存做市报价公式](reports/investment/2026/ky88nasdaq-binance-inventory-market-making-quotes/README.md) |
+| 2026-12-11 | mash3ry 与 linda 称 tenniz 网球「后期买领先方、85–99 美分、32.3 万美元」：trade_pnl 323,628.82 可对，扣费后约 30.66 万；均价 0.85 以上已平仓 64 条中 63 条盈利，但买入金额约 30.6% 低于 0.85，这部分贡献已平仓盈亏一半以上，169/350 笔是卖出 | [tenniz 的网球后期领先方下注](reports/investment/2026/mash3ry-polymarket-tenniz-tennis-late-leader/README.md) |
+| 2026-12-11 | mash3ry 称 CoinTrick「低概率猎手」专买不足 1 美分档位、累计 32.8 万：三笔 ETH 低价命中和 32.8 万可对，但买入金额约 97.3% 在 0.95 以上，0.10 以下仅约 0.03%，主体是高价买几乎确定的结果 | [CoinTrick 的低价尾部宣传与高价买入主体](reports/investment/2026/mash3ry-polymarket-cointrick-tail-longshot/README.md) |
+| 2026-12-11 | linda 称 Tokor「提前押崩盘」、BTC 45000 入场 34 美分、ETH 1750 入场 20 美分、半年 177 万：两笔均价约 0.347 与 0.204 可对，trade_pnl 约 168.4 万接近；方向性下跌押注，131/623 个市场两边都买过，高价档已平仓合计为负 | [Tokor 的加密下跌触价押注](reports/investment/2026/linda-polymarket-tokor-crypto-dip/README.md) |
+| 2026-12-11 | linda 称 CS 交易员 lllllllIlll「专门押注可能性很低的结果」、月度 130 万美元：trade_pnl 约 103.3 万、已实现约 87.8 万，月度 130 万高于全部历史；买入金额约 94.9% 在 0.30–0.85，不是低概率押注 | [lllllllIlll 的反恐精英方向性下注](reports/investment/2026/linda-polymarket-lllllllilll-cs-directional/README.md) |
+| 2026-12-11 | linda 把「Grok Bot 第一笔一万美元、23 天 10,774 美元」的旧口径挂到 PredictionsPerps 钱包 0xb55f…：该钱包 realized_market_pnl 约 −4.34 万美元，经济盈亏约 57.0 万主要来自返佣；最近成交是多币种短周期涨跌盘，2,416/3,669 个市场两边都买过。既有结论不变 | [「38MB 挂机套利机器人」沿用完整集合逻辑](reports/arbitrage/2026/linda-polymarket-38mb-complete-set-bot/README.md) |
 | 2026-12-11 | Amy6Tina 07:56 补充「核心+卫星+小行星」：小行星仓位压在 10% 以内，课程口径 5–10%，并把上限解释为风险预算而不是信心；这补上了 12-05 报告指出的单笔上限空缺，但标的未点名，没有止损、核心/卫星比例或反弹样本，不能自动下单 | [「核心+卫星+小行星」：补充小行星仓位上限](reports/investment/2026/amy6tina-asteroid-kelly-lottery/README.md) |
 | 2026-12-11 | mm_options 82 秒「鐵鷹日內交易框架」：SPX 当日到期铁鹰六步——正 Gamma、避开 FOMC/CPI、开盘观察 15–30 分钟、卖出行权价放在区间外、止盈为权利金 25%–100%、亏损达权利金 2 倍止损、负 Gamma 仓位减半；规则具体，但没有回测或实盘记录，Gamma 判定方法未给出，不是已验证系统 | [mm_options 的 SPX 日内铁鹰六步框架](reports/investment/2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 2026-12-10 | linda 称 Polymarket「5 万搏出 139 万世界杯收益」：法国夺冠 Yes 腿已实现约 +134.0 万美元、约 2637% 可对，但同一市场 No 腿约 −125.8 万美元，两腿合计约 +8.2 万美元；该市场已按 No 结算。账户 trade_pnl 最大回撤约 432 万美元，不是可复制的方法 | [法国夺冠低价单腿与同一市场的 No 腿](reports/investment/2026/linda-polymarket-worldcup-longshot-leg/README.md) |
