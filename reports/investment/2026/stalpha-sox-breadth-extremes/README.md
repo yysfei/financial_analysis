@@ -6,7 +6,7 @@
 - 案例时间：[@StAlphaResearch](https://x.com/StAlphaResearch/status/2131280201363710335) 发布于 2026-12-11 14:49:31 Asia/Shanghai（06:49:31 UTC），称 SOX Breadth Extremes 已作为开源指标发布在 TradingView，并附英文说明。引用的是作者较早的中文说明帖 2111292915503026277
 - 研究状态：已读本轮帖和被引用的中文说明。指标定义、三条线、底色、三角和叉的规则写得具体。历史例子全部是作者自述，本轮没有下载成分股行情复算，也没有打开 TradingView 脚本源码逐行核对
 - 证据等级说明：A 两帖文字；C 作者对历史信号和之后涨跌幅的自述；D 成分股日线、脚本源码、独立复算
-- 是否复用既有报告：否。既有 [11 月 30 日窄幅上涨](../../research/2026/stalpha-nov30-narrow-rally/README.md) 只是单日评论，没有归档这套指标
+- 是否复用既有报告：否。既有 [11 月 30 日窄幅上涨](../../../research/2026/stalpha-nov30-narrow-rally/README.md) 只是单日评论，没有归档这套指标
 - 来源：[sources.md](sources.md)
 
 本文件是人工撰写的研究笔记，不是投资建议。
