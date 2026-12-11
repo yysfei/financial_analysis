@@ -10,6 +10,13 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-11 | mash3ry 称 loltyler1「只押 NAVI、赚 10.1 万美元」：trade_pnl 约 3.83 万、已实现约 1.92 万；押 NAVI 的 26 条腿合计约 −1.64 万，系列赛腿约 −6.62 万；账户大量交易非 NAVI 比赛 | [loltyler1 的 NAVI 粉丝叙事](2026/mash3ry-polymarket-loltyler1-navi-fan/README.md) |
+| 2026-12-11 | chenke 称停掉电竞盘，并称夜里一场亏光此前盈利；所附电竞实盘面板总权益 70.71、浮亏 −74.40，天气实盘 0/4，与「天气实盘 65 场 64 胜」对不上 | [Polymarket 电竞尾盘](2026/chenke-polymarket-esports-late-game/README.md) |
+| 2026-12-11 | 期权坤哥《如果你想以期权交易为生》：四条纪律可写成检查清单；胜率哥例子每笔期望 −21.4 可复算；VIX1D 14–22 没有回测；纪律不产生正期望 | [期权交易纪律与 VIX1D 区间](2026/amy6tina-sober-options-discipline-rules/README.md) |
+| 2026-12-11 | StAlpha 将 SOX 广度极值指标开源到 TradingView：读法具体，但作者自己的例子显示顶部信号多次未兑现，不是已验证择时系统 | [SOX 广度极值指标](2026/stalpha-sox-breadth-extremes/README.md) |
+| 2026-12-11 | 泽言的指数纳入效应：避开生效日、提前埋伏是经典事件逻辑；「生效日尾盘往往是未来两个月最高点」没有样本 | [指数纳入生效日](2026/zeyanhg-index-inclusion-effective-day/README.md) |
+| 2026-12-11 | HenryinvestX 的 A 股做T：正T、反T 定义清楚，支撑和压力没有定义；降低持仓成本不等于总资产增加 | [A 股做T](2026/henryinvest-ashare-intraday-t/README.md) |
+| 2026-12-11 | 一次性买入优于分批定投：被引用帖的「70%」没有样本；Jonylin 用长期年化反对回测，不能代替比较 | [一次性买入与分批定投](2026/jonylin-lump-sum-vs-dca/README.md) |
 | 2026-12-11 | KY88nasdaq 做市系列（二）：库存偏移 + 盘口不平衡的报价公式推导在文内假设下自洽，示例可复算；但这是理论框架，没有回测、代码或实盘成绩，系列标题的「100%+ 收益」没有数据支撑 | [KY88nasdaq 的 Binance 库存做市报价公式](2026/ky88nasdaq-binance-inventory-market-making-quotes/README.md) |
 | 2026-12-11 | mash3ry 与 linda 称 tenniz 网球「后期买领先方、85–99 美分、32.3 万美元」：trade_pnl 323,628.82 可对，扣费后约 30.66 万；均价 0.85 以上已平仓 64 条中 63 条盈利，但买入金额约 30.6% 低于 0.85，这部分贡献已平仓盈亏一半以上，169/350 笔是卖出 | [tenniz 的网球后期领先方下注](2026/mash3ry-polymarket-tenniz-tennis-late-leader/README.md) |
 | 2026-12-11 | mash3ry 称 CoinTrick「低概率猎手」专买不足 1 美分档位、累计 32.8 万：三笔 ETH 低价命中和 32.8 万可对，但买入金额约 97.3% 在 0.95 以上，0.10 以下仅约 0.03%，主体是高价买几乎确定的结果 | [CoinTrick 的低价尾部宣传与高价买入主体](2026/mash3ry-polymarket-cointrick-tail-longshot/README.md) |
@@ -308,6 +315,12 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 预测市场电竞方向性下注；宣传写成只押 NAVI 的粉丝策略，公开持仓不符；不是套利 | Polymarket 公共账户 loltyler1，CS2 与 Dota 2 为主 | trade_pnl 约 3.83 万，已实现约 1.92 万；NAVI 腿合计约 −1.64 万；「10.1 万」对不上 | [loltyler1 的 NAVI 粉丝叙事](2026/mash3ry-polymarket-loltyler1-navi-fan/README.md) |
+| 期权交易纪律与风险管理；附 VIX1D 14–22 的 0DTE 过滤；不是套利，也不是独立盈利系统 | 期权执行纪律；未指定标的 | 四条规则具体；胜率哥期望值可复算；区间无回测；文末俱乐部引流 | [期权交易纪律与 VIX1D 区间](2026/amy6tina-sober-options-discipline-rules/README.md) |
+| 市场广度投研工具；不是套利，也不是已验证择时系统 | 费城半导体指数 SOX 的 30 只成分股均线广度 | 规则具体；作者自述顶部信号多次未兑现；未复算成分股 | [SOX 广度极值指标](2026/stalpha-sox-breadth-extremes/README.md) |
+| 指数纳入的事件驱动；不是套利，也不是已验证规则 | 被纳入沪深300或 MSCI 等指数的 A 股个股，原文未点名 | 没有样本、股票或收益；生效日细节未核 | [指数纳入生效日](2026/zeyanhg-index-inclusion-effective-day/README.md) |
+| A 股底仓上的日内差价，用于摊薄持仓成本；不是套利，也不是已验证系统 | A 股个股，原文未点名 | 正T、反T 定义清楚；支撑压力、止损和收益记录都没有 | [A 股做T](2026/henryinvest-ashare-intraday-t/README.md) |
+| 长期配置的入场方式：一次性买入对照分批定投；不是套利 | 纳斯达克 100 或标普 500 | 「70%」无来源；本轮未做历史比较 | [一次性买入与分批定投](2026/jonylin-lump-sum-vs-dca/README.md) |
 | 加密货币现货做市：库存偏斜 + 盘口队列不平衡预测的报价公式；做市不是无风险套利 | Binance 现货，文中以 BTCUSDT 举例 | 推导在文内假设下自洽，示例可复算；无回测、代码或实盘成绩；系列标题收益承诺无数据支撑 | [KY88nasdaq 的 Binance 库存做市报价公式](2026/ky88nasdaq-binance-inventory-market-making-quotes/README.md) |
 | 体育预测市场方向性下注，偏高价买入领先方并频繁中途卖出；不是套利，也不是已验证系统 | Polymarket 公共账户 tenniz，网球比赛盘 | trade_pnl 323,628.82 可对「32.3 万」，扣费后约 30.66 万；买入金额约 69.4% 在 0.85 以上；169/350 笔为卖出 | [tenniz 的网球后期领先方下注](2026/mash3ry-polymarket-tenniz-tennis-late-leader/README.md) |
 | 预测市场方向性下注；宣传写成低价尾部彩票，公开成交主体是 0.95 以上高价买入；不是套利 | Polymarket 公共账户 CoinTrick，加密价格档、股票涨跌、商品等多类市场 | 三笔 ETH 低价命中可对；trade_pnl 330,211.53 可对「32.8 万」；买入金额约 97.3% 在 0.95 以上 | [CoinTrick 的低价尾部宣传与高价买入主体](2026/mash3ry-polymarket-cointrick-tail-longshot/README.md) |
