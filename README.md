@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-12 | linda 称量化基金离职朋友的两页 Polymarket 笔记一年赚 40 万美元、OpenClaw 机器人 4 天每天约 150 美元：附图是 LMSR 定价与贝叶斯更新讲义的第 1、3 页（共 7 页），b ln2 约 69,315 与 EV = p̂ − p 可复算；入场条件被截断，没有账户、代码或成交 | [linda 的 Polymarket LMSR 与贝叶斯笔记](reports/investment/2026/linda-polymarket-lmsr-bayesian-notes/README.md) |
+| 2026-12-12 | Rachid 转述「超级巨头扎堆 IPO 时先看是否该减仓」：中国石油 2007 年上市首日开盘 48.6 元可对新华社报道；发行人择时与流动性分流是常见观察，但没有样本、阈值或减仓规则 | [超级 IPO 扎堆与减仓提示](reports/investment/2026/rachidsettas-mega-ipo-exit-window/README.md) |
+| 2026-12-12 | Jonylin 续篇《再次深入探讨黄金》：用 TIPS 代表实际利率，称到 2027 年初黄金会很辛苦，加息期间自己不投资黄金；与首篇「当前不参与」一致，仍无仓位或买卖规则 | [黄金宏观周期框架（续篇更新）](reports/investment/2026/jonylin-gold-macro-framework/README.md) |
 | 2026-12-11 | AYi 转述 Cover 通用投资组合：10 万美元到 700 万美元对应事后最优的 73.619 倍；Cover 的可不预知通用投资组合约 38.67 倍；样本为事后挑选的高波动股票，且未扣成本 | [Cover 恒定比例再平衡](reports/investment/2026/ayi-cover-universal-portfolio-rebalancing/README.md) |
 | 2026-12-11 | mash3ry 称钱包 0x6e1d…d0fa 仓位几乎集中在 96–99 美分、盈利 91.8 万：trade_pnl 约 92.7 万量级接近；全部买入金额中 0.96–0.99 仅约 23.8%，单笔最高 14.6 万对不上 18.3 万；最后成交在 2026-06-07 | [0x6e1d 钱包的 96–99 美分说法](reports/investment/2026/mash3ry-polymarket-6e1d-high-price-deviation/README.md) |
 | 2026-12-11 | linda 称 Grok Bot 每晚生成并测试 1200 套策略、只留 4 套：淘汰率 99.67% 算术成立；研究、审查、风控分离是合理流程，但没有代码、日志或结果，链接为 FOMO 邀请 | [夜间策略证伪实验室](reports/investment/2026/linda-grokbot-nightly-strategy-falsification-lab/README.md) |
