@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-12 | MrRyanChi 推荐的 Warhol MCP 被说成「数据聚合物」，官网写明它是给 AI 的托管 Solana 钱包：私钥由 Warhol 保管，可准备永续、兑换、质押和预测市场交易，普通交易需用户在卡片上确认，但预先批准的定投与止损可连续自动执行。工具本身不产生收益 | [Warhol MCP 托管 Solana 钱包](reports/investment/2026/mrryanchi-warhol-solana-wallet-mcp/README.md) |
+| 2026-12-12 | mm_options 整理的六个自然语言交易工具：RockFlow、长桥、moomoo 的官方说明要求用户确认订单；Alpaca MCP 默认模拟盘但说明未写逐笔确认；IBKR 自主交易在专用分区内可不逐笔确认；Public Agents 未核。是执行工具，不是盈利方法 | [自然语言交易工具对比](reports/investment/2026/mm-options-natural-language-trading-tools/README.md) |
 | 2026-12-12 | linda 称量化基金离职朋友的两页 Polymarket 笔记一年赚 40 万美元、OpenClaw 机器人 4 天每天约 150 美元：附图是 LMSR 定价与贝叶斯更新讲义的第 1、3 页（共 7 页），b ln2 约 69,315 与 EV = p̂ − p 可复算；入场条件被截断，没有账户、代码或成交 | [linda 的 Polymarket LMSR 与贝叶斯笔记](reports/investment/2026/linda-polymarket-lmsr-bayesian-notes/README.md) |
 | 2026-12-12 | Rachid 转述「超级巨头扎堆 IPO 时先看是否该减仓」：中国石油 2007 年上市首日开盘 48.6 元可对新华社报道；发行人择时与流动性分流是常见观察，但没有样本、阈值或减仓规则 | [超级 IPO 扎堆与减仓提示](reports/investment/2026/rachidsettas-mega-ipo-exit-window/README.md) |
 | 2026-12-12 | Jonylin 续篇《再次深入探讨黄金》：用 TIPS 代表实际利率，称到 2027 年初黄金会很辛苦，加息期间自己不投资黄金；与首篇「当前不参与」一致，仍无仓位或买卖规则 | [黄金宏观周期框架（续篇更新）](reports/investment/2026/jonylin-gold-macro-framework/README.md) |
