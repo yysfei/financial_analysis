@@ -9,6 +9,11 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-13 | MrRyanChi 用 Opus 5.5 经 Warhol MCP 做「资金费率套利」、称年化 200% 多：视频里是买现货 ORE 并在 Phoenix 1 倍做空 ORE 永续收资金费；第三方页显示 ORE 费率年化约 125%，按占用资金折算约为一半；没有资金费收入记录，「200% 多」未核到 | [ORE 资金费率期现对冲](reports/investment/2026/mrryanchi-warhol-ore-funding-carry/README.md) |
+| 2026-12-13 | oragnes 解读 Spark SAEP-27：回购的 SPK 70% 分给 stSPK 质押者、30% 销毁，12 月 10 日已通过；没有固定 APY，奖励以 SPK 计价；203.8M 销毁仍待 12 月 17 日 Sky 投票 | [Spark SPK 质押回购奖励](reports/investment/2026/oragnes-spark-spk-staking-buyback-rewards/README.md) |
+| 2026-12-13 | Huanusa 转发「金融危机分上下半场」：上半场持现金、黄金与股票背离时换黄金；「2008 年 9 月黄金从 1030 跌到 680」与公开历史价格不符，信号无窗口和标准，附带 2027 年危机预测，不是可执行择时系统 | [金融危机上下半场与现金、黄金](reports/investment/2026/huanusa-crisis-two-phase-cash-gold/README.md) |
+| 2026-12-13 | ZeYanHG「公募基金抱团持股超过 25%、赎回潮未停，跌 40% 也不接」：基金赎回被动卖出机制有道理，但阈值、赎回判定和未具名案例都没有样本，是待验证的回避规则 | [基金抱团与赎回回避规则](reports/investment/2026/zeyanhg-fund-crowding-redemption-filter/README.md) |
+| 2026-12-13 | RachidSettas 转述「2027 年 1070 亿美元私募信贷到期墙」：KBRA 口径 2027 年约 1070 亿、2026 年约 269 亿美元及 11 月 CMBS 特别服务率 11.65% 有媒体报道可对；传导顺序与分化判断没有样本，是信用风险观察，不是买卖规则 | [2027 年私募信贷到期墙](reports/investment/2026/rachidsettas-private-credit-2027-maturity-wall/README.md) |
 | 2026-12-12 | 李文勍「提前还房贷还是留钱投资」：提醒不要把假设的 5% 回报与已签的 4% 贷款利率直接比较，要把退休初期取款顺序、剩余欠款和应急资金算进去；每月约 710/770 美元是现金流缺口而非月供（标准月供约 1,479 美元）；是家庭财务比较方法，不是收益策略 | [提前还房贷还是留钱投资](reports/investment/2026/lwqrichard-mortgage-prepay-vs-invest/README.md) |
 | 2026-12-12 | Sober 第 40 期「对手方风险」：把交易所风险分为信用、技术、运营三层，给出单一平台不超过数字资产敞口 30%、冷热分离、保证金与长期仓位隔离等五条规矩；是风险管理清单，不产生收益；文末推荐 Coinbase 并带联盟链接 | [Sober 第 40 期对手方风险](reports/investment/2026/soberoption-counterparty-risk-crypto-options/README.md) |
 | 2026-12-12 | Jonylin 转述野村「做多大型云、做空新兴云」配对：媒体转述可对，但报道写明是「假设性」配对，四季度迄今 92% 是事后表现；空头腿有逼空与借券风险，事后涨幅不是入场依据 | [野村大型云对新兴云配对](reports/investment/2026/jonylin-nomura-hyperscaler-neocloud-pair/README.md) |
