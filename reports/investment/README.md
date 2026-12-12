@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-13 | RachidSettas 借未具名口述推荐习惯型消费股 KO、MNST、SBUX、MO、PM：重复购买的商业逻辑成立，2022 年防御表现有报道参照；没有估值、仓位或买卖规则，烟草有监管风险，是配置叙事，不是可执行策略 | [习惯型消费股配置叙事](2026/rachidsettas-habit-consumer-defensive-stocks/README.md) |
+| 2026-12-13 | waveking 转译 RohOnChain「GPT-6.3 Astra 24 小时自主交易员」：新增试验记录、t > 3 与 DSR > 0.95 多重检验修正、30% 留出集和晋级阶梯，是合理的研究流程；推广帖称「结果令人难以置信」，但论文没有任何收益或实盘成绩，结论不变 | [一人 AI 基金与提示词交易台（Astra 更新）](2026/waveking-ai-prompt-trading-desk/README.md) |
 | 2026-12-13 | MrRyanChi 用 Opus 5.5 经 Warhol MCP 做「资金费率套利」、称年化 200% 多：视频里是买现货 ORE 并在 Phoenix 1 倍做空 ORE 永续收资金费；第三方页显示 ORE 费率年化约 125%，按占用资金折算约为一半；没有资金费收入记录，「200% 多」未核到 | [ORE 资金费率期现对冲](2026/mrryanchi-warhol-ore-funding-carry/README.md) |
 | 2026-12-13 | oragnes 解读 Spark SAEP-27：回购的 SPK 70% 分给 stSPK 质押者、30% 销毁，12 月 10 日已通过；没有固定 APY，奖励以 SPK 计价；203.8M 销毁仍待 12 月 17 日 Sky 投票 | [Spark SPK 质押回购奖励](2026/oragnes-spark-spk-staking-buyback-rewards/README.md) |
 | 2026-12-13 | Huanusa 转发「金融危机分上下半场」：上半场持现金、黄金与股票背离时换黄金；「2008 年 9 月黄金从 1030 跌到 680」与公开历史价格不符，信号无窗口和标准，附带 2027 年危机预测，不是可执行择时系统 | [金融危机上下半场与现金、黄金](2026/huanusa-crisis-two-phase-cash-gold/README.md) |
@@ -341,6 +343,7 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 防御型、质量型选股与板块配置叙事；不是套利，也不是交易系统 | 美股 KO、MNST、SBUX、MO、PM | 商业逻辑成立；无估值与规则；口述来源不可核 | [习惯型消费股配置叙事](2026/rachidsettas-habit-consumer-defensive-stocks/README.md) |
 | 资金费率收取（期现对冲）；方向接近市场中性，但依赖费率为正，不是无风险套利 | Solana ORE 现货与 Phoenix ORE 永续 | 视频显示两腿成交；第三方费率约 125% 年化（按名义金额）；「200% 多」未核到 | [ORE 资金费率期现对冲](2026/mrryanchi-warhol-ore-funding-carry/README.md) |
 | DeFi 质押收益与协议回购分配；不是套利 | Spark SPK 与 stSPK | 机制与官方帖一致；无固定 APY；财务数字未核原文 | [Spark SPK 质押回购奖励](2026/oragnes-spark-spk-staking-buyback-rewards/README.md) |
 | 危机情景下的资产配置与阶段判断框架；不是已验证择时规则 | 现金、黄金、股票、房产 | 部分历史金价数字与公开数据不符；信号未定义 | [金融危机上下半场与现金、黄金](2026/huanusa-crisis-two-phase-cash-gold/README.md) |

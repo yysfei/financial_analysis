@@ -97,3 +97,14 @@
 - 配图已下载并 OCR。15% 急停以正文为准；OCR 中部分参数可能误读，不写入已核规则。
 - 本轮未发现可独立核对的钱包、成交或回测成绩。
 
+
+
+## 2026-12-13 04 时扫描追加
+
+- 本轮扫描使用用户已连接的 X 账号 @FeiShen370926，时间线按 since_id 2131785474406777271（上一轮 newestId）拉取，共 76 条，1 页取完且没有下一页，最早一条 2026-12-13 00:18 Asia/Shanghai，最晚一条 2026-12-13 04:11 Asia/Shanghai，与上一轮覆盖（截至 00:17）相接，没有缺口。书签 97 条：新增 1 条（shenpengwdh 的读书清单，与金融无关），另有 2 条已不在书签中。
+- [waveking 中文长文 2131802302554206231](https://x.com/waveking1314/status/2131802302554206231)，2026-12-13 01:24 Asia/Shanghai；[回复「思路参考 @RohOnChain」](https://x.com/waveking1314/status/2131802375363166659)。
+- [RohOnChain 英文原文 2131731044215013816](https://x.com/RohOnChain/status/2131731044215013816)，2026-12-12 20:41 Asia/Shanghai。已读全文。
+- [RohOnChain 推广帖 2131795207658336647](https://x.com/RohOnChain/status/2131795207658336647)，2026-12-13 00:55 Asia/Shanghai。配图为论文首页。
+- 论文 PDF：https://drive.google.com/file/d/1DSMhQB8yt0qBhd9M5SmwPnHA1PdgSfgF/view ，6 页，图片型 PDF，已渲染逐页查看。论文中没有收益或实盘成绩。
+- waveking 帖下有读者评论讨论风控外置、幸存者偏差与滑点，属于观点，未作为证据。
+- 未编译 Rust 代码，未复测纳秒基准，未打开 KernelCat 与 DeepFinance 原始页面。
