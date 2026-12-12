@@ -10,6 +10,10 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-12 | 李文勍「提前还房贷还是留钱投资」：提醒不要把假设的 5% 回报与已签的 4% 贷款利率直接比较，要把退休初期取款顺序、剩余欠款和应急资金算进去；每月约 710/770 美元是现金流缺口而非月供（标准月供约 1,479 美元）；是家庭财务比较方法，不是收益策略 | [提前还房贷还是留钱投资](2026/lwqrichard-mortgage-prepay-vs-invest/README.md) |
+| 2026-12-12 | Sober 第 40 期「对手方风险」：把交易所风险分为信用、技术、运营三层，给出单一平台不超过数字资产敞口 30%、冷热分离、保证金与长期仓位隔离等五条规矩；是风险管理清单，不产生收益；文末推荐 Coinbase 并带联盟链接 | [Sober 第 40 期对手方风险](2026/soberoption-counterparty-risk-crypto-options/README.md) |
+| 2026-12-12 | Jonylin 转述野村「做多大型云、做空新兴云」配对：媒体转述可对，但报道写明是「假设性」配对，四季度迄今 92% 是事后表现；空头腿有逼空与借券风险，事后涨幅不是入场依据 | [野村大型云对新兴云配对](2026/jonylin-nomura-hyperscaler-neocloud-pair/README.md) |
+| 2026-12-12 | oragnes 推荐的开源情报大屏 World Monitor：项目、网页版、终端、SDK 与 MCP 存在，但 MCP 数据调用需要账号、部分需要 Pro，并非「完全免费」；星数未核；是信息聚合工具，不产生交易信号 | [World Monitor 情报大屏](2026/oragnes-worldmonitor-intel-dashboard/README.md) |
 | 2026-12-12 | mash3ry 称 Polymarket 账户 aswfadq1555「YES+NO 总价不足 1 美元、叠加返佣」累计盈亏摸到 32 万美元：trade_pnl 322,417 可对；但两边数量比 ≥ 0.95 的 2,463 个市场合计约 −1.23 万，利润集中在数量严重不等的市场，11 月和 12 月市场盈亏为负，不是已验证锁定套利 | [aswfadq1555 两边买入的短周期涨跌盘](2026/mash3ry-polymarket-aswfadq-two-sided-crypto-updown/README.md) |
 | 2026-12-12 | mm_options 复盘 12.11 SPX 铁鹰：候选结构 6990/7000/7105/7115，盘中最高 7124.74 越过保护腿，收盘 7065.27 回到区间；没有权利金、成交或止损记录，「勝出」只按收盘位置判断，结论不变 | [SPX 日内铁鹰框架（12.11 复盘更新）](2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 2026-12-12 | mash3ry 称 Polymarket 钱包 0xfcbe「零败绩体育套利机器人」一周赚 20,296 美元：104 个市场、已平仓 103 条全盈利、trade_pnl 23,452.52 可对量级；但 15 笔 NFL 让分「冷门」是赛前 0.02 买入、3–27 分钟后 0.89–0.98 卖出，比赛在之后才开赛；精确比分 NO 也是赛前 0.95 买、约 3 分钟后 0.99 卖。不是套利，机制未明 | [0xfcbe 的赛前分钟级体育来回](2026/mash3ry-polymarket-0xfcbe-sports-barbell/README.md) |
@@ -332,6 +336,10 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 家庭负债管理、现金管理与退休取款顺序风险；不是套利，也不是已验证配置系统 | 美元房贷与退休投资账户；案例 20 万美元、4% 房贷、剩余 15 年 | 核心提醒成立；710/770 不能还原；8800 美元差距只能在一组假设下接近 | [提前还房贷还是留钱投资](2026/lwqrichard-mortgage-prepay-vs-invest/README.md) |
+| 平台与对手方风险管理；不是套利，也不是交易策略 | 加密资产交易所、托管平台与数字资产期权 | 分层与隔离原则合理；30% 阈值无样本；平台推荐有联盟推广 | [Sober 第 40 期对手方风险](2026/soberoption-counterparty-risk-crypto-options/README.md) |
+| 事件驱动与基本面分化上的多空配对；不是套利，也不是已验证系统 | 美股 AI 基础设施：大型云 AMZN、GOOG、META、MSFT、ORCL、SPCX 对新兴云 CRWV、IREN、NBIS | 野村原报告未取得；92% 口径未知 | [野村大型云对新兴云配对](2026/jonylin-nomura-hyperscaler-neocloud-pair/README.md) |
+| 金融投研工具评估；不是套利，也不是交易策略 | 宏观、大宗商品、能源、航运与地缘公开情报聚合 | 入口与 AGPL v3 许可可对；MCP 免费范围与帖子不符 | [World Monitor 情报大屏](2026/oragnes-worldmonitor-intel-dashboard/README.md) |
 | 预测市场账户的宣传归因核验；被写成两边总价低于 1 美元的完整集合套利加返佣；不是已验证套利 | Polymarket 公共账户 aswfadq1555，比特币与以太坊 15 分钟、5 分钟涨跌盘 | trade_pnl 322,417 可对宣传量级；两边数量比 ≥ 0.95 的市场合计为负，利润集中在数量不等的市场；返佣等钱包收入约 13.69 万 | [aswfadq1555 两边买入的短周期涨跌盘](2026/mash3ry-polymarket-aswfadq-two-sided-crypto-updown/README.md) |
 | 金融工具与自动化执行接口评估；托管链上钱包；不是套利，也不是交易策略 | Solana 代币兑换、Phoenix 永续、质押、World 预测市场、pump.fun | 官网确认托管与确认卡片机制；「数据聚合物」描述不准确；MCP 工具清单需授权，未核 | [Warhol MCP 托管 Solana 钱包](2026/mrryanchi-warhol-solana-wallet-mcp/README.md) |
 | 金融投研工具与自动化执行接口对比；不是套利，也不是交易策略 | 券商 AI 接口，涉及美股、港股、期权、ETF、基金和加密资产 | 多数官方说明要求确认；Alpaca 说明未写逐笔确认；IBKR 自主交易可不逐笔确认；Public Agents 未核 | [自然语言交易工具对比](2026/mm-options-natural-language-trading-tools/README.md) |
