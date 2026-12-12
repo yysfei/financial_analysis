@@ -6,7 +6,7 @@
 - 案例时间：[@StAlphaResearch 2131575265390461114](https://x.com/StAlphaResearch/status/2131575265390461114) 发布于 2026-12-12 10:22 Asia/Shanghai
 - 研究状态：已读帖子全文。检索到彭博 2026-12-11 标题「OpenAI Misses Product Revenue Goal by 42%, WSJ Says」，以及 AI Weekly 对 WSJ 报道的摘要：OpenAI 11 月底年化收入接近 500 亿美元、与两个月前大致持平、较内部四季报预期低约 20%，四季报商业产品收入目标落后 42%。作者引用的「GitHub、Jane Street、OpenRouter 两周内支出暴跌 95%」本轮没有找到对应报道。Anthropic 8954 亿美元云与数据中心承诺见于 DCD 对 S-1 更新的报道标题
 - 证据等级说明：A 帖子文字、本轮打开的 AI Weekly 摘要页；C 彭博标题、DCD 标题、AInvest 标题中的 7500 亿美元；D 「支出暴跌 95%」、英伟达约 1050 亿美元租赁担保、甲骨文 3000 亿美元合同对手方风险、Anthropic 解禁规模
-- 是否复用既有报告：否，新开目录。相关背景：[WSJ 称 OpenAI 年化收入较内部目标低近 20%](../../research/2026/kkawsb-openai-q4-revenue-miss/README.md)、[12-04 半导体下跌复盘](../stalpha-dec4-semis-selloff-7300/README.md)。本篇新增的是信用链条与劣后权益的分析框架
+- 是否复用既有报告：否，新开目录。相关背景：[WSJ 称 OpenAI 年化收入较内部目标低近 20%](../../../research/2026/kkawsb-openai-q4-revenue-miss/README.md)、[12-04 半导体下跌复盘](../stalpha-dec4-semis-selloff-7300/README.md)。本篇新增的是信用链条与劣后权益的分析框架
 - 来源：[sources.md](sources.md)
 
 本文件是人工撰写的研究笔记，不是投资建议。评估过程中没有下单。
