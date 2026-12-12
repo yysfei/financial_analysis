@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-12 | mash3ry 称 Polymarket 账户 aswfadq1555「YES+NO 总价不足 1 美元、叠加返佣」累计盈亏摸到 32 万美元：trade_pnl 322,417 可对；但两边数量比 ≥ 0.95 的 2,463 个市场合计约 −1.23 万，利润集中在数量严重不等的市场，11 月和 12 月市场盈亏为负，不是已验证锁定套利 | [aswfadq1555 两边买入的短周期涨跌盘](reports/investment/2026/mash3ry-polymarket-aswfadq-two-sided-crypto-updown/README.md) |
+| 2026-12-12 | mm_options 复盘 12.11 SPX 铁鹰：候选结构 6990/7000/7105/7115，盘中最高 7124.74 越过保护腿，收盘 7065.27 回到区间；没有权利金、成交或止损记录，「勝出」只按收盘位置判断，结论不变 | [SPX 日内铁鹰框架（12.11 复盘更新）](reports/investment/2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 2026-12-12 | mash3ry 称 Polymarket 钱包 0xfcbe「零败绩体育套利机器人」一周赚 20,296 美元：104 个市场、已平仓 103 条全盈利、trade_pnl 23,452.52 可对量级；但 15 笔 NFL 让分「冷门」是赛前 0.02 买入、3–27 分钟后 0.89–0.98 卖出，比赛在之后才开赛；精确比分 NO 也是赛前 0.95 买、约 3 分钟后 0.99 卖。不是套利，机制未明 | [0xfcbe 的赛前分钟级体育来回](reports/investment/2026/mash3ry-polymarket-0xfcbe-sports-barbell/README.md) |
 | 2026-12-12 | Amy6Tina 转发期权坤哥 VIX 现货期限结构文章并称「本周美股下跌概率非常大」：Cboe 收盘显示 12-10 倒挂，12-11 已回到短端接近 VIX、3 个月以上向上；倒挂后的下跌概率没有样本 | [VIX 现货期限结构与「本周下跌」判断](reports/investment/2026/amy6tina-vix-spot-term-structure/README.md) |
 | 2026-12-12 | StAlpha 把 OpenAI 收入不及预期解读为 AI 算力链条转向信贷驱动、相关股票是表外承诺的劣后级权益：收入落后内部目标有媒体转述可对，「大客户支出两周暴跌 95%」未核到；是风险分析，不是买卖规则 | [OpenAI 收入不及预期与 AI 信用链条](reports/investment/2026/stalpha-openai-revenue-credit-chain/README.md) |
