@@ -10,6 +10,11 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-12 | mash3ry 称 Polymarket 钱包 0xfcbe「零败绩体育套利机器人」一周赚 20,296 美元：104 个市场、已平仓 103 条全盈利、trade_pnl 23,452.52 可对量级；但 15 笔 NFL 让分「冷门」是赛前 0.02 买入、3–27 分钟后 0.89–0.98 卖出，比赛在之后才开赛；精确比分 NO 也是赛前 0.95 买、约 3 分钟后 0.99 卖。不是套利，机制未明 | [0xfcbe 的赛前分钟级体育来回](2026/mash3ry-polymarket-0xfcbe-sports-barbell/README.md) |
+| 2026-12-12 | Amy6Tina 转发期权坤哥 VIX 现货期限结构文章并称「本周美股下跌概率非常大」：Cboe 收盘显示 12-10 倒挂，12-11 已回到短端接近 VIX、3 个月以上向上；倒挂后的下跌概率没有样本 | [VIX 现货期限结构与「本周下跌」判断](2026/amy6tina-vix-spot-term-structure/README.md) |
+| 2026-12-12 | StAlpha 把 OpenAI 收入不及预期解读为 AI 算力链条转向信贷驱动、相关股票是表外承诺的劣后级权益：收入落后内部目标有媒体转述可对，「大客户支出两周暴跌 95%」未核到；是风险分析，不是买卖规则 | [OpenAI 收入不及预期与 AI 信用链条](2026/stalpha-openai-revenue-credit-chain/README.md) |
+| 2026-12-12 | linda 称「自研足球预测机器人实测胜率超越博彩公司」：ELO、xG、集成模型、三方 KL 分歧和凯利仓位只是组件清单，没有账户、代码、回测或胜率数字 | [linda 的足球预测分歧机器人](2026/linda-polymarket-football-divergence-bot/README.md) |
+| 2026-12-12 | HenryinvestX 续帖按震荡、下跌、上涨、布林收口区分做T：补上适用环境，但趋势、支撑和压力仍未定义，没有收益记录，结论不变 | [A 股做T（续帖更新）](2026/henryinvest-ashare-intraday-t/README.md) |
 | 2026-12-12 | MrRyanChi 推荐的 Warhol MCP 被说成「数据聚合物」，官网写明它是给 AI 的托管 Solana 钱包：私钥由 Warhol 保管，可准备永续、兑换、质押和预测市场交易，普通交易需用户在卡片上确认，但预先批准的定投与止损可连续自动执行。工具本身不产生收益 | [Warhol MCP 托管 Solana 钱包](2026/mrryanchi-warhol-solana-wallet-mcp/README.md) |
 | 2026-12-12 | mm_options 整理的六个自然语言交易工具：RockFlow、长桥、moomoo 的官方说明要求用户确认订单；Alpaca MCP 默认模拟盘但说明未写逐笔确认；IBKR 自主交易在专用分区内可不逐笔确认；Public Agents 未核。是执行工具，不是盈利方法 | [自然语言交易工具对比](2026/mm-options-natural-language-trading-tools/README.md) |
 | 2026-12-12 | linda 称量化基金离职朋友的两页 Polymarket 笔记一年赚 40 万美元、OpenClaw 机器人 4 天每天约 150 美元：附图是 LMSR 定价与贝叶斯更新讲义的第 1、3 页（共 7 页），b ln2 约 69,315 与 EV = p̂ − p 可复算；入场条件被截断，没有账户、代码或成交 | [linda 的 Polymarket LMSR 与贝叶斯笔记](2026/linda-polymarket-lmsr-bayesian-notes/README.md) |
@@ -26,7 +31,6 @@
 | 2026-12-11 | 期权坤哥《如果你想以期权交易为生》：四条纪律可写成检查清单；胜率哥例子每笔期望 −21.4 可复算；VIX1D 14–22 没有回测；纪律不产生正期望 | [期权交易纪律与 VIX1D 区间](2026/amy6tina-sober-options-discipline-rules/README.md) |
 | 2026-12-11 | StAlpha 将 SOX 广度极值指标开源到 TradingView：读法具体，但作者自己的例子显示顶部信号多次未兑现，不是已验证择时系统 | [SOX 广度极值指标](2026/stalpha-sox-breadth-extremes/README.md) |
 | 2026-12-11 | 泽言的指数纳入效应：避开生效日、提前埋伏是经典事件逻辑；「生效日尾盘往往是未来两个月最高点」没有样本 | [指数纳入生效日](2026/zeyanhg-index-inclusion-effective-day/README.md) |
-| 2026-12-11 | HenryinvestX 的 A 股做T：正T、反T 定义清楚，支撑和压力没有定义；降低持仓成本不等于总资产增加 | [A 股做T](2026/henryinvest-ashare-intraday-t/README.md) |
 | 2026-12-11 | 一次性买入优于分批定投：被引用帖的「70%」没有样本；Jonylin 用长期年化反对回测，不能代替比较 | [一次性买入与分批定投](2026/jonylin-lump-sum-vs-dca/README.md) |
 | 2026-12-11 | KY88nasdaq 做市系列（二）：库存偏移 + 盘口不平衡的报价公式推导在文内假设下自洽，示例可复算；但这是理论框架，没有回测、代码或实盘成绩，系列标题的「100%+ 收益」没有数据支撑 | [KY88nasdaq 的 Binance 库存做市报价公式](2026/ky88nasdaq-binance-inventory-market-making-quotes/README.md) |
 | 2026-12-11 | mash3ry 与 linda 称 tenniz 网球「后期买领先方、85–99 美分、32.3 万美元」：trade_pnl 323,628.82 可对，扣费后约 30.66 万；均价 0.85 以上已平仓 64 条中 63 条盈利，但买入金额约 30.6% 低于 0.85，这部分贡献已平仓盈亏一半以上，169/350 笔是卖出 | [tenniz 的网球后期领先方下注](2026/mash3ry-polymarket-tenniz-tennis-late-leader/README.md) |
