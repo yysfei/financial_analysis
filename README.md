@@ -9,6 +9,7 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-13 | 美国银行资本新规 12 月 10 日已由美联储、FDIC、OCC 敲定，2028 年 1 月 1 日生效；事实清单累计 CET1 合计降幅 4.1%、5.2%、7.9%，「1742 页」可对；「小型银行最高下降 7.9%」的「最高」无依据。已敲定但未生效，仍是宏观叙事，不是可执行的银行股策略 | [美国银行资本新规：12 月 10 日已敲定，2028 年 1 月 1 日生效（更新）](reports/research/2026/oragnes-basel-gsib-genius-liquidity/README.md) |
 | 2026-12-13 | RachidSettas 借未具名口述推荐习惯型消费股 KO、MNST、SBUX、MO、PM：重复购买的商业逻辑成立，2022 年防御表现有报道参照；没有估值、仓位或买卖规则，烟草有监管风险，是配置叙事，不是可执行策略 | [习惯型消费股配置叙事](reports/investment/2026/rachidsettas-habit-consumer-defensive-stocks/README.md) |
 | 2026-12-13 | waveking 转译 RohOnChain「GPT-6.3 Astra 24 小时自主交易员」：新增试验记录、t > 3 与 DSR > 0.95 多重检验修正、30% 留出集和晋级阶梯，是合理的研究流程；推广帖称「结果令人难以置信」，但论文没有任何收益或实盘成绩，结论不变 | [一人 AI 基金与提示词交易台（Astra 更新）](reports/investment/2026/waveking-ai-prompt-trading-desk/README.md) |
 | 2026-12-13 | MrRyanChi 用 Opus 5.5 经 Warhol MCP 做「资金费率套利」、称年化 200% 多：视频里是买现货 ORE 并在 Phoenix 1 倍做空 ORE 永续收资金费；第三方页显示 ORE 费率年化约 125%，按占用资金折算约为一半；没有资金费收入记录，「200% 多」未核到 | [ORE 资金费率期现对冲](reports/investment/2026/mrryanchi-warhol-ore-funding-carry/README.md) |
@@ -356,7 +357,6 @@ Financial Analysis
 | 2026-12-02 | 亚马逊 12 月 1 日发布开放权重模型 Ergo。Bedrock 标价每百万输入 1 美元、输出 3 美元，以及 MXFP4 626 GB、BF16 2.22 TB，可对官方模型卡。AWS「约 26%」只对到 Synergy 的二次转述。这是产品观察，不能自动买卖 AMZN 或 NVDA | [亚马逊发布开放权重模型 Ergo：官方参数、定价和权重体积可对，不是已验证的买卖信号](reports/research/2026/minlibuilds-amazon-ergo/README.md) |
 | 2026-12-02 | 作者新帖写「电竞实盘100正数」，并称利润低到不够电费和 token。这是作者陈述，附件视频本轮未逐帧核对，不能写成已验证的 100 笔实盘账单。既有教程规则和纸面样本限制仍成立，不能自动下单或连接钱包 | [Polymarket 电竞尾盘：逻辑是结算滞后，不是已验证的无风险收益](reports/investment/2026/chenke-polymarket-esports-late-game/README.md) |
 | 2026-12-02 | DeepSeek 官方确认开源昇腾生产级推理代码，并公布 950DT 闲时约 118 元/卡小时、P50 首字时延 277 ms。官方问答另给出 SM100 闲时 47.5 美元/加速器小时。作者把竞品写成 GB200，以及每百万输出 1.32 元对 2.08 元、一张卡一年剩约 89.4 万元，是未核租金报价上的测算，不能自动买卖英伟达或华为 | [DeepSeek 开源昇腾推理路径可对官方说明，但「比 GB200 便宜 36%」是作者用未核租金报价测算，不能自动买卖英伟达或华为](reports/research/2026/minlibuilds-deepseek-ascend-inference-cost/README.md) |
-| 2026-12-02 | 鲍曼 12 月 1 日证词确认将「很快敲定」巴塞尔 III 与 GSIB 框架，CET1 降幅 4.8%、5.2%、7.8% 可对 3 月提案估算，但规则尚未最终生效。eSLR「约 5 万亿美元」是监管头寸空间，不是已经放出的现金。GENIUS Act 实施规则 2027-01-18 生效。不能据此自动买入银行股或加密资产 | [鲍曼称巴塞尔 III 终局方案和 GSIB 框架将很快敲定，CET1 降幅是 3 月提案估算，不是已经生效的放水](reports/research/2026/oragnes-basel-gsib-genius-liquidity/README.md) |
 | 2026-12-02 | 转数快接银联「12 月中上线、首批约 9 家、中资为主」目前是媒体转述的市场消息，项目仍在内部测试，未见金管局或银联国际正式公告。微信香港 / AlipayHK 汇损 1.3%–1.7% 和零手续费未经核对。不能自动开户或转账 | [转数快接银联「12 月中上线、首批 9 家」目前是媒体消息，不是已公布的官方开通；汇损和零手续费未核](reports/research/2026/oxmason-fps-unionpay-mid-dec/README.md) |
 | 2026-12-02 | TipRanks 官方 MCP 可把分析师一致预期、目标价和 Smart Score 接入 Claude 等工具，接口是只读投研数据。评分和一致预期不是交易信号，不能自动下单 | [TipRanks 官方 MCP 可把分析师一致预期和 Smart Score 接入 Claude 等工具，这是投研数据接口，不是交易信号](reports/investment/2026/bober-tipranks-claude-mcp/README.md) |
 | 2026-12-02 | Bitget rToken 官方说明是代币化美股经济敞口而非直接持股，可作保证金和借贷。作者是体验官，存在利益冲突。「7 号 23 小时」对应美国现货夜盘计划启动日美东 12 月 6 日（北京时间 12 月 7 日 10:00），与 rToken 部分代码 24/7 不是同一件事。不能开户、下单或连接钱包 | [Bitget rToken 是代币化美股敞口而非直接持股，可作保证金和借贷；作者是体验官。23 小时交易官方启动日是美东 12 月 6 日](reports/investment/2026/yijiangren-bitget-rtoken-tokenized-stocks/README.md) |
