@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-13 | linda 称「Quant Extreme」用极值理论在 Polymarket BTC 短期涨跌盘 60 天赚 75722U：账户 ply-pm0 的 trade_pnl 77,028 美元接近，但持仓盈亏约 45,371，经济盈亏约 84,645 中约 39,274 是返佣；约 92% 的市场两边都有持仓，看不出专抓极端行情，不是已验证的极值策略 | [ply-pm0 极值理论宣传核验](reports/investment/2026/linda-polymarket-ply-pm0-extreme-value/README.md) |
+| 2026-12-13 | Jonylin 转述段永平 Buy-Write「长线短做」：附图拆解 116.7 美元买英伟达、卖出 24 美元权利金、行权价 120 的一年期看涨，盈亏平衡 92.7、上限 27.3 可复算；是备兑结构说明，没有本人成交或入场规则 | [段永平英伟达备兑看涨拆解](reports/investment/2026/jonylin-duan-nvda-buy-write/README.md) |
+| 2026-12-13 | BTCqzy1 推荐的 jwangkun/claude-for-financial-services-cn：仓库存在，Apache-2.0，六个垂直插件共 63 个 SKILL.md，与宣传相符；是 A 股投研与建模工具，不产生交易信号或收益证据 | [A 股 Claude 金融技能包](reports/investment/2026/btcqzy1-claude-financial-services-cn/README.md) |
 | 2026-12-13 | linda 称有人靠「复古风 Polymarket 机器人」在 BTC 5 分钟盘双向挂单赚超 10 万美金：账户 shy-blue-rock 市场盈亏 86,671、含返佣经济盈亏 120,891 美元；两边都有持仓的 54,913 个市场合计约 −8.26 万，利润来自只持一边的市场；近期几乎只做 BTC 15 分钟盘，最近 30 天约 +1,062 美元；是高频双向短线交易，不是锁定套利 | [shy-blue-rock 复古风双向挂单机器人](reports/investment/2026/linda-polymarket-shy-blue-rock-retro-ladder/README.md) |
 | 2026-12-13 | waveking 开源的 Allencake/awesome-chatgpt-trading：实为 51bodila 同名仓库的中文整理与改编；44 篇策略指南、13 个离线回测脚本可运行，desk 测试 117 通过；默认纸面交易，没有收益证据，是量化学习资料与投研工具 | [Awesome ChatGPT Trading 量化学习与交易台合集](reports/investment/2026/waveking-awesome-chatgpt-trading-quant-toolkit/README.md) |
 | 2026-12-13 | tun2049《黄金十三年最差》：给出黄金占家庭资产 5%–10%、金饰不是投资、不用杠杆分批买等配置规矩；「十三年最差」方向与报道一致，但跌幅口径不同未逐项核；是配置与风险管理思路，不是抄底信号 | [黄金十三年最差与家庭配置规矩](reports/investment/2026/tun2049-gold-worst-year-allocation-rules/README.md) |
