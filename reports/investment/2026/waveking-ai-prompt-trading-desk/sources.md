@@ -108,3 +108,9 @@
 - 论文 PDF：https://drive.google.com/file/d/1DSMhQB8yt0qBhd9M5SmwPnHA1PdgSfgF/view ，6 页，图片型 PDF，已渲染逐页查看。论文中没有收益或实盘成绩。
 - waveking 帖下有读者评论讨论风控外置、幸存者偏差与滑点，属于观点，未作为证据。
 - 未编译 Rust 代码，未复测纳秒基准，未打开 KernelCat 与 DeepFinance 原始页面。
+
+## 2026-12-13 12 时扫描补充来源
+
+- [@oragnes 2131935341930221629](https://x.com/oragnes/status/2131935341930221629)，2026-12-13 10:12 Asia/Shanghai，长文《怎么把 GPT-6.3 Astra 变成你的 24/7 机构级量化研究员？附完整 AGENTS.md 与一键主控 Prompt》。已读文章全文。
+- 回复 [2131964149114761394](https://x.com/oragnes/status/2131964149114761394)，2026-12-13 12:07 Asia/Shanghai，推广 DROP #11 工具包，链接 oragnes-tools.pages.dev。工具包未下载。
+- 未打开 pysystemtrade、nautilus_trader 或 Adv_Fin_ML_Exercises 源码核对文章引用的行号；未复算 IDM、回撤或成本算例。

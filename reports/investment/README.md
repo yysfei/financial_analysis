@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-13 | oragnes 长文把 GPT-6.3 Astra 包装成 24/7 机构级量化研究员：沿用 RohOnChain 的红线、试验日志、30% 留出集和五阶梯子；新增 Carver IDM、多速度连续突破、Post-Only 优先执行和元标注仓位映射；回撤与成本数字是模拟或假设算例，没有收益成绩，结论不变 | [一人 AI 基金与提示词交易台（oragnes 更新）](2026/waveking-ai-prompt-trading-desk/README.md) |
+| 2026-12-13 | oragnes 推荐的开源 AI 技能 Digital Oracle：仓库、MIT 许可、24 个免 API Key 数据源和安装命令可对；把预测市场赔率与宏观数据整理成信号卡供大模型比较分歧，是投研工具，不产生交易信号或收益 | [Digital Oracle 投研技能](2026/oragnes-digital-oracle-skill/README.md) |
+| 2026-12-13 | linda 称 Polymarket 体育账户 COMEONDUDE「胜率仅 50%」赚 91.5 万：总盈亏 914,874、5,667 笔、排名 222 可对，268 个持仓胜率 50.7%；但买入金额仅约 31.5% 在 0.48–0.51，该档合计约 −8.2 万，是重仓五五开方向性下注，不是套利 | [COMEONDUDE 的五五开体育下注](2026/linda-polymarket-comeondude-sports-coinflip/README.md) |
 | 2026-12-13 | RachidSettas 借未具名口述推荐习惯型消费股 KO、MNST、SBUX、MO、PM：重复购买的商业逻辑成立，2022 年防御表现有报道参照；没有估值、仓位或买卖规则，烟草有监管风险，是配置叙事，不是可执行策略 | [习惯型消费股配置叙事](2026/rachidsettas-habit-consumer-defensive-stocks/README.md) |
 | 2026-12-13 | waveking 转译 RohOnChain「GPT-6.3 Astra 24 小时自主交易员」：新增试验记录、t > 3 与 DSR > 0.95 多重检验修正、30% 留出集和晋级阶梯，是合理的研究流程；推广帖称「结果令人难以置信」，但论文没有任何收益或实盘成绩，结论不变 | [一人 AI 基金与提示词交易台（Astra 更新）](2026/waveking-ai-prompt-trading-desk/README.md) |
 | 2026-12-13 | MrRyanChi 用 Opus 5.5 经 Warhol MCP 做「资金费率套利」、称年化 200% 多：视频里是买现货 ORE 并在 Phoenix 1 倍做空 ORE 永续收资金费；第三方页显示 ORE 费率年化约 125%，按占用资金折算约为一半；没有资金费收入记录，「200% 多」未核到 | [ORE 资金费率期现对冲](2026/mrryanchi-warhol-ore-funding-carry/README.md) |

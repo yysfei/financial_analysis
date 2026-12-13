@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-13 | linda 称 Polymarket「高频套利机器人」拆分 5000U 后分批卖出、30 天赚 48,500 美元：钱包 sharpe-shooter 的拆分、卖出、赎回流程可对，7,859 个 BTC 5 分钟盘合计 52,117 美元；但 3,258 个市场亏损，单轮最差约 −752，剩余库存承担结算方向，是库存做市式交易，不是锁定套利 | [sharpe-shooter 的拆分后卖出](2026/linda-polymarket-sharpe-shooter-split-sell/README.md) |
 | 2026-12-11 | linda 把「Grok Bot 第一笔一万美元、23 天 10,774 美元」的旧口径挂到 PredictionsPerps 钱包 0xb55f…：该钱包 realized_market_pnl 约 −4.34 万美元，经济盈亏约 57.0 万主要来自返佣；最近成交是多币种短周期涨跌盘，2,416/3,669 个市场两边都买过。既有结论不变 | [「38MB 挂机套利机器人」沿用完整集合逻辑](2026/linda-polymarket-38mb-complete-set-bot/README.md) |
 | 2026-12-10 | linda 17:51 把 @bosona 改写成「专门埋伏 10–30 美分低价合约、赌行情反转、高价合约反而亏钱」：三个展示的低价盈利腿所在市场都有另一条腿；只持有一边的市场里均价低于 0.30 的合计约 −18.5 万美元。18:42 又重复 YES+NO 小于 1 的旧叙事。既有结论不变 | [Polymarket 完整集合：mo-money 收益故事](2026/polymarket-mo-money-complete-set/README.md) |
 | 2026-12-07 | linda 把新钱包 0x0dbd 写成「YES+NO < $1」月入 76,804 美元；官方字段对不上这组成绩，可见持仓几乎全是短周期涨跌，不是已验证锁定套利，不能自动下单或连接钱包 | [linda 把新钱包 0x0dbd 写成「YES+NO < $1」月入 76,804 美元；可见持仓几乎全是短周期涨跌，官方字段对不上这组成绩](2026/linda-polymarket-0x0dbd-updown-completeset-claim/README.md) |

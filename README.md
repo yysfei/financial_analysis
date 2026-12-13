@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-13 | oragnes 长文把 GPT-6.3 Astra 包装成 24/7 机构级量化研究员：沿用 RohOnChain 的红线、试验日志、30% 留出集和五阶梯子；新增 Carver IDM、多速度连续突破、Post-Only 优先执行和元标注仓位映射；回撤与成本数字是模拟或假设算例，没有收益成绩，结论不变 | [一人 AI 基金与提示词交易台（oragnes 更新）](reports/investment/2026/waveking-ai-prompt-trading-desk/README.md) |
+| 2026-12-13 | oragnes 推荐的开源 AI 技能 Digital Oracle：仓库、MIT 许可、24 个免 API Key 数据源和安装命令可对；把预测市场赔率与宏观数据整理成信号卡供大模型比较分歧，是投研工具，不产生交易信号或收益 | [Digital Oracle 投研技能](reports/investment/2026/oragnes-digital-oracle-skill/README.md) |
+| 2026-12-13 | linda 称 Polymarket 体育账户 COMEONDUDE「胜率仅 50%」赚 91.5 万：总盈亏 914,874、5,667 笔、排名 222 可对，268 个持仓胜率 50.7%；但买入金额仅约 31.5% 在 0.48–0.51，该档合计约 −8.2 万，是重仓五五开方向性下注，不是套利 | [COMEONDUDE 的五五开体育下注](reports/investment/2026/linda-polymarket-comeondude-sports-coinflip/README.md) |
+| 2026-12-13 | linda 称 Polymarket「高频套利机器人」拆分 5000U 后分批卖出、30 天赚 48,500 美元：钱包 sharpe-shooter 的拆分、卖出、赎回流程可对，7,859 个 BTC 5 分钟盘合计 52,117 美元；但 3,258 个市场亏损，单轮最差约 −752，剩余库存承担结算方向，是库存做市式交易，不是锁定套利 | [sharpe-shooter 的拆分后卖出](reports/arbitrage/2026/linda-polymarket-sharpe-shooter-split-sell/README.md) |
 | 2026-12-13 | 美国银行资本新规 12 月 10 日已由美联储、FDIC、OCC 敲定，2028 年 1 月 1 日生效；事实清单累计 CET1 合计降幅 4.1%、5.2%、7.9%，「1742 页」可对；「小型银行最高下降 7.9%」的「最高」无依据。已敲定但未生效，仍是宏观叙事，不是可执行的银行股策略 | [美国银行资本新规：12 月 10 日已敲定，2028 年 1 月 1 日生效（更新）](reports/research/2026/oragnes-basel-gsib-genius-liquidity/README.md) |
 | 2026-12-13 | RachidSettas 借未具名口述推荐习惯型消费股 KO、MNST、SBUX、MO、PM：重复购买的商业逻辑成立，2022 年防御表现有报道参照；没有估值、仓位或买卖规则，烟草有监管风险，是配置叙事，不是可执行策略 | [习惯型消费股配置叙事](reports/investment/2026/rachidsettas-habit-consumer-defensive-stocks/README.md) |
 | 2026-12-13 | waveking 转译 RohOnChain「GPT-6.3 Astra 24 小时自主交易员」：新增试验记录、t > 3 与 DSR > 0.95 多重检验修正、30% 留出集和晋级阶梯，是合理的研究流程；推广帖称「结果令人难以置信」，但论文没有任何收益或实盘成绩，结论不变 | [一人 AI 基金与提示词交易台（Astra 更新）](reports/investment/2026/waveking-ai-prompt-trading-desk/README.md) |
