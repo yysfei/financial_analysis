@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-14 | Bober_smart 的「Grok + 10 个开源工具搭 24/7 AI 交易台」：10 个 GitHub 仓库都存在且近期有更新，是数据、回测、组合和调度的基础设施；没有策略或成绩，CCXT 与 Freqtrade 可下单，不是可直接实盘的系统 | [Bober_smart 十个开源交易台工具](reports/investment/2026/bober-smart-ten-open-source-trading-desk-tools/README.md) |
+| 2026-12-14 | RachidSettas 用比特币 ETF 与期货基差交易解释「ETF 流出不等于机构看空」：示例算术自洽，公开报道显示基差平仓伴随 ETF 减持；是资金流解读框架，不能反推某次流出原因，也不是散户可复制的套利 | [比特币 ETF 资金流与基差交易](reports/investment/2026/rachidsettas-btc-etf-basis-trade-flows/README.md) |
+| 2026-12-14 | RachidSettas 讲美债「接盘的人换了」：开曼对冲基金借回购做基差交易、规模很大，有美联储研究支持；比利时口径与危机中黄金先跌未核。「看持有人性质」是风险观察框架，不是交易规则 | [美债持有人结构与基差交易风险](reports/investment/2026/rachidsettas-treasury-holder-structure-basis/README.md) |
 | 2026-12-13 | linda 称「Quant Extreme」用极值理论在 Polymarket BTC 短期涨跌盘 60 天赚 75722U：账户 ply-pm0 的 trade_pnl 77,028 美元接近，但持仓盈亏约 45,371，经济盈亏约 84,645 中约 39,274 是返佣；约 92% 的市场两边都有持仓，看不出专抓极端行情，不是已验证的极值策略 | [ply-pm0 极值理论宣传核验](reports/investment/2026/linda-polymarket-ply-pm0-extreme-value/README.md) |
 | 2026-12-13 | Jonylin 转述段永平 Buy-Write「长线短做」：附图拆解 116.7 美元买英伟达、卖出 24 美元权利金、行权价 120 的一年期看涨，盈亏平衡 92.7、上限 27.3 可复算；是备兑结构说明，没有本人成交或入场规则 | [段永平英伟达备兑看涨拆解](reports/investment/2026/jonylin-duan-nvda-buy-write/README.md) |
 | 2026-12-13 | BTCqzy1 推荐的 jwangkun/claude-for-financial-services-cn：仓库存在，Apache-2.0，六个垂直插件共 63 个 SKILL.md，与宣传相符；是 A 股投研与建模工具，不产生交易信号或收益证据 | [A 股 Claude 金融技能包](reports/investment/2026/btcqzy1-claude-financial-services-cn/README.md) |

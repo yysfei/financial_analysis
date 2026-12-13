@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-14 | Bober_smart 的「Grok + 10 个开源工具搭 24/7 AI 交易台」：10 个 GitHub 仓库都存在且近期有更新，是数据、回测、组合和调度的基础设施；没有策略或成绩，CCXT 与 Freqtrade 可下单，不是可直接实盘的系统 | [Bober_smart 十个开源交易台工具](2026/bober-smart-ten-open-source-trading-desk-tools/README.md) |
+| 2026-12-14 | RachidSettas 用比特币 ETF 与期货基差交易解释「ETF 流出不等于机构看空」：示例算术自洽，公开报道显示基差平仓伴随 ETF 减持；是资金流解读框架，不能反推某次流出原因，也不是散户可复制的套利 | [比特币 ETF 资金流与基差交易](2026/rachidsettas-btc-etf-basis-trade-flows/README.md) |
+| 2026-12-14 | RachidSettas 讲美债「接盘的人换了」：开曼对冲基金借回购做基差交易、规模很大，有美联储研究支持；比利时口径与危机中黄金先跌未核。「看持有人性质」是风险观察框架，不是交易规则 | [美债持有人结构与基差交易风险](2026/rachidsettas-treasury-holder-structure-basis/README.md) |
 | 2026-12-13 | linda 称「Quant Extreme」用极值理论在 Polymarket BTC 短期涨跌盘 60 天赚 75722U：账户 ply-pm0 的 trade_pnl 77,028 美元接近，但持仓盈亏约 45,371，经济盈亏约 84,645 中约 39,274 是返佣；约 92% 的市场两边都有持仓，看不出专抓极端行情，不是已验证的极值策略 | [ply-pm0 极值理论宣传核验](2026/linda-polymarket-ply-pm0-extreme-value/README.md) |
 | 2026-12-13 | Jonylin 转述段永平 Buy-Write「长线短做」：附图拆解 116.7 美元买英伟达、卖出 24 美元权利金、行权价 120 的一年期看涨，盈亏平衡 92.7、上限 27.3 可复算；是备兑结构说明，没有本人成交或入场规则 | [段永平英伟达备兑看涨拆解](2026/jonylin-duan-nvda-buy-write/README.md) |
 | 2026-12-13 | BTCqzy1 推荐的 jwangkun/claude-for-financial-services-cn：仓库存在，Apache-2.0，六个垂直插件共 63 个 SKILL.md，与宣传相符；是 A 股投研与建模工具，不产生交易信号或收益证据 | [A 股 Claude 金融技能包](2026/btcqzy1-claude-financial-services-cn/README.md) |
@@ -353,6 +356,9 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 金融投研工具与自动化方法评估；不是套利，也不是已验证的交易策略 | 加密货币与预测市场自动交易的开源基础设施 | 10 个仓库存在；无策略或收益证据 | [Bober_smart 十个开源交易台工具](2026/bober-smart-ten-open-source-trading-desk-tools/README.md) |
+| 期现基差交易机制说明与 ETF 资金流解读框架；不是散户可执行的套利 | 美国比特币现货 ETF 与 CME 比特币期货 | 示例算术自洽；机制有媒体报道支持；具体流出原因未核 | [比特币 ETF 资金流与基差交易](2026/rachidsettas-btc-etf-basis-trade-flows/README.md) |
+| 宏观与市场结构风险观察；不是套利，也不是交易规则 | 美国国债现货、期货、回购，开曼与比利时持仓，黄金 | 对冲基金基差交易规模与开曼持仓有美联储研究支持；比利时口径与黄金说法未核 | [美债持有人结构与基差交易风险](2026/rachidsettas-treasury-holder-structure-basis/README.md) |
 | 预测市场账户的宣传归因核验；被写成极值理论策略；不是已验证套利 | Polymarket 公共账户 ply-pm0，加密货币短周期涨跌盘 | 宣传数字接近未扣费 trade_pnl；返佣占比高；双向持仓为主 | [ply-pm0 极值理论宣传核验](2026/linda-polymarket-ply-pm0-extreme-value/README.md) |
 | 期权收益增强结构说明；不是套利，也不是已验证系统 | 美股英伟达正股与一年期看涨期权 | 截图算术可复算；无本人成交与规则 | [段永平英伟达备兑看涨拆解](2026/jonylin-duan-nvda-buy-write/README.md) |
 | 金融投研工具；不是套利，也不是交易策略 | A 股研究、估值建模与报告文档 | 仓库与 63 个技能数量可对；无收益证据 | [A 股 Claude 金融技能包](2026/btcqzy1-claude-financial-services-cn/README.md) |
