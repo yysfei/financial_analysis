@@ -10,6 +10,10 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-13 | linda 称有人靠「复古风 Polymarket 机器人」在 BTC 5 分钟盘双向挂单赚超 10 万美金：账户 shy-blue-rock 市场盈亏 86,671、含返佣经济盈亏 120,891 美元；两边都有持仓的 54,913 个市场合计约 −8.26 万，利润来自只持一边的市场；近期几乎只做 BTC 15 分钟盘，最近 30 天约 +1,062 美元；是高频双向短线交易，不是锁定套利 | [shy-blue-rock 复古风双向挂单机器人](2026/linda-polymarket-shy-blue-rock-retro-ladder/README.md) |
+| 2026-12-13 | waveking 开源的 Allencake/awesome-chatgpt-trading：实为 51bodila 同名仓库的中文整理与改编；44 篇策略指南、13 个离线回测脚本可运行，desk 测试 117 通过；默认纸面交易，没有收益证据，是量化学习资料与投研工具 | [Awesome ChatGPT Trading 量化学习与交易台合集](2026/waveking-awesome-chatgpt-trading-quant-toolkit/README.md) |
+| 2026-12-13 | tun2049《黄金十三年最差》：给出黄金占家庭资产 5%–10%、金饰不是投资、不用杠杆分批买等配置规矩；「十三年最差」方向与报道一致，但跌幅口径不同未逐项核；是配置与风险管理思路，不是抄底信号 | [黄金十三年最差与家庭配置规矩](2026/tun2049-gold-worst-year-allocation-rules/README.md) |
+| 2026-12-13 | RachidSettas 讲博通 +8.72%、戴尔 −8.85% 的半导体分化：博通财务数字与新闻稿一致；报道把戴尔下跌归因于 Nvidia 改变 AI 服务器供应模式，而非转向自研 ASIC；没有估值或买卖规则，是行业叙事 | [博通 ASIC 与 GPU 链条分化叙事](2026/rachidsettas-avgo-asic-vs-gpu-chain-split/README.md) |
 | 2026-12-13 | oragnes 长文把 GPT-6.3 Astra 包装成 24/7 机构级量化研究员：沿用 RohOnChain 的红线、试验日志、30% 留出集和五阶梯子；新增 Carver IDM、多速度连续突破、Post-Only 优先执行和元标注仓位映射；回撤与成本数字是模拟或假设算例，没有收益成绩，结论不变 | [一人 AI 基金与提示词交易台（oragnes 更新）](2026/waveking-ai-prompt-trading-desk/README.md) |
 | 2026-12-13 | oragnes 推荐的开源 AI 技能 Digital Oracle：仓库、MIT 许可、24 个免 API Key 数据源和安装命令可对；把预测市场赔率与宏观数据整理成信号卡供大模型比较分歧，是投研工具，不产生交易信号或收益 | [Digital Oracle 投研技能](2026/oragnes-digital-oracle-skill/README.md) |
 | 2026-12-13 | linda 称 Polymarket 体育账户 COMEONDUDE「胜率仅 50%」赚 91.5 万：总盈亏 914,874、5,667 笔、排名 222 可对，268 个持仓胜率 50.7%；但买入金额仅约 31.5% 在 0.48–0.51，该档合计约 −8.2 万，是重仓五五开方向性下注，不是套利 | [COMEONDUDE 的五五开体育下注](2026/linda-polymarket-comeondude-sports-coinflip/README.md) |
@@ -346,6 +350,10 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 预测市场账户的宣传归因核验；被写成双向挂单配对套利；不是已验证套利 | Polymarket 公共账户 shy-blue-rock，加密货币短周期涨跌盘 | 盈利口径含返佣；两边持仓市场合计为负；近期收益接近零 | [shy-blue-rock 复古风双向挂单机器人](2026/linda-polymarket-shy-blue-rock-retro-ladder/README.md) |
+| 金融投研工具与量化学习资料；不是套利，也不是交易策略 | 股票、ETF、商品、外汇、加密、期权与预测市场的公开策略 | 仓库与测试可对；是改编作品；无收益证据 | [Awesome ChatGPT Trading 量化学习与交易台合集](2026/waveking-awesome-chatgpt-trading-quant-toolkit/README.md) |
+| 家庭资产配置与风险管理；不是套利，也不是择时系统 | 黄金：金条、金饰、积存金、黄金 ETF | 配置规矩可讨论；部分跌幅口径未核 | [黄金十三年最差与家庭配置规矩](2026/tun2049-gold-worst-year-allocation-rules/README.md) |
+| 行业基本面与板块分化叙事；不是套利，也不是交易系统 | 美股 AI 硬件：AVGO、DELL、CRWV | 财务数字与涨跌幅可对；下跌归因与报道不同 | [博通 ASIC 与 GPU 链条分化叙事](2026/rachidsettas-avgo-asic-vs-gpu-chain-split/README.md) |
 | 防御型、质量型选股与板块配置叙事；不是套利，也不是交易系统 | 美股 KO、MNST、SBUX、MO、PM | 商业逻辑成立；无估值与规则；口述来源不可核 | [习惯型消费股配置叙事](2026/rachidsettas-habit-consumer-defensive-stocks/README.md) |
 | 资金费率收取（期现对冲）；方向接近市场中性，但依赖费率为正，不是无风险套利 | Solana ORE 现货与 Phoenix ORE 永续 | 视频显示两腿成交；第三方费率约 125% 年化（按名义金额）；「200% 多」未核到 | [ORE 资金费率期现对冲](2026/mrryanchi-warhol-ore-funding-carry/README.md) |
 | DeFi 质押收益与协议回购分配；不是套利 | Spark SPK 与 stSPK | 机制与官方帖一致；无固定 APY；财务数字未核原文 | [Spark SPK 质押回购奖励](2026/oragnes-spark-spk-staking-buyback-rewards/README.md) |
