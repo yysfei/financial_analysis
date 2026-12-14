@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-14 | 更新：linda 把 @mo-money 写成「高频小单、3–30 美分买被低估合约、赚 68.64 万美金」：trade_pnl 689,958.60 美元量级接近；均价 3–30 美分的腿合计约 +69.5 万，但只持有一边的 3–30 美分市场合计约 −19.5 万，低价腿盈利集中在两边都有持仓的市场；近期样本买入金额仅约 11.4% 低于 0.30 | [Polymarket 完整集合：mo-money 收益故事](reports/arbitrage/2026/polymarket-mo-money-complete-set/README.md) |
+| 2026-12-14 | KKaWSB 称英伟达滚动市盈率约 13.7 倍、较 10 月 6 日跌 47%、下财年指引增长约 75%：收盘价 239.24 与 127.53、跌幅 46.7%、回本需涨 87.6%、市盈率 13.70 可对，75% 指引有媒体报道；「2013 年以来最低」未核，「市场在押指引落空」是推论；是估值观察，没有买卖规则 | [KKaWSB 英伟达低估值与增长指引](reports/investment/2026/kkawsb-nvda-low-pe-guidance/README.md) |
 | 2026-12-14 | kewangx 收藏的 carm1nee 长文：用 GPT-6.3 Astra 夜间复现对冲基金论文策略并交给 Grok Bot 复核；仓库存在、34 个技能属实，本轮跑通 5 个脚本，但规则文件与券商脚本不在仓库，默认样本内结果多数跑输对照且有幸存者偏差；是研究与证伪流程，没有已验证盈利策略 | [carm1nee 的 Astra 夜间量化研究台](reports/investment/2026/carm1nee-astra-overnight-quant-research-desk/README.md) |
 | 2026-12-14 | StAlpha 用信用利差梯度观察债市压力是否向高评级传导：FRED 截至 12-10 的利差与 20 日变化和截图一致，但高收益 OAS 376 bp 仍略低于 11-25 的 377 bp，「突破前高」不准确，单 B 才创年内新高；是信用风险监测框架，没有买卖规则 | [StAlpha 信用利差梯度与传导](reports/investment/2026/stalpha-credit-spread-ladder-transmission/README.md) |
 | 2026-12-14 | RachidSettas 用空头回补解释比特币暴跌后的反弹：机制成立，区分空头平仓与新资金的三个观察点有用；但帖子没有本轮数据，12 月初公开爆仓以多头为主；是行情解读与风险识别框架，不是买卖信号 | [比特币反弹与空头回补解读](reports/investment/2026/rachidsettas-btc-short-covering-rebound/README.md) |

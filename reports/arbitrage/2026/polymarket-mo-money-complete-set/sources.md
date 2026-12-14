@@ -130,3 +130,21 @@ Q=100、价格 0.48 与 0.49、两腿都按 taker 计费，是假设例子，不
 - Bitcoin Up or Down - October 10, 11:45AM-12:00PM ET：Up 0.226，+2,428.02；Down 0.6174，−1,325.40
 - Bitcoin Up or Down - August 13, 8:15PM-8:20PM ET：Down 0.2426，+2,051.05；Up 0.3993，−102.33
 - Bitcoin Up or Down - September 26, 3:20AM-3:25AM ET：Up 0.1994，+2,013.51；Down 0.2307，−208.69
+
+
+## 2026-12-14 16 时扫描补充：@mo-money 的「高频小单、3–30 美分」
+
+本段只记录本轮新帖和重新读取的官方接口，不替换上文快照。
+
+- 本轮扫描使用用户已连接的 X 账号 @FeiShen370926，以 since_id 2132328087371325520（上一轮 newestId）读取主页时间线，共 305 条，5 页（99+99+96+11+0）取完，最早一条 2026-12-14 12:14，最晚一条 2026-12-14 16:15 Asia/Shanghai，没有缺口。书签 95 条，新增 6 条、不再出现 6 条。
+
+| 材料 | 链接 | 本次边界 |
+| --- | --- | --- |
+| 高频小单帖 | https://x.com/linda6248130564/status/2132384427829571683 | 2026-12-14 15:57 Asia/Shanghai。「3‑30美分买入被低估的合约」「赚68.64万美金」 |
+| 主页回复 | https://x.com/linda6248130564/status/2132384431071801711 | 展开为 https://polymarket.com/ja/@mo-money?via=k3H86f8 |
+| 推广回复 | https://x.com/linda6248130564/status/2132384433672184194 | 注册入口、跟单机器人、交流群，带推荐参数 |
+| 账户统计 | https://data-api.polymarket.com/v2/user-stats?user=0x32ed2e546b187ca15e2841edc82b22c713cf8ec3 | trade_pnl 689,958.60；realized_market_pnl 624,769.02；economic_pnl 705,838.46 |
+| 已平仓持仓 | https://data-api.polymarket.com/v2/positions?user=0x32ed2e546b187ca15e2841edc82b22c713cf8ec3&status=closed&limit=500 | 188,187 条腿，126,446 个市场，61,741 个两边都有持仓 |
+| 近期活动 | https://data-api.polymarket.com/v2/activity?user=0x32ed2e546b187ca15e2841edc82b22c713cf8ec3&limit=500 | 最近 500 条，2026-12-14 10:53 至 16:33 Asia/Shanghai |
+
+分档复算：均价 0.03–0.30 的腿 60,819 条，合计约 +694,577 美元；两边都有持仓的市场约 +890,007；只持有一边的市场约 −195,430，盈利腿占 12.1%。
