@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-14 | waveking「让 AI 碰真钱之前，先看这 5 家基金怎么验收模型」：桥水 78.2%→84.7%、错误少 29.8%、成本降 13.8 倍，城堡复现论文 2–3 小时对 6–8 周，Balyasny 上线前 12 项以上评估，均可对公开材料；Man Group 夏普约 0.95 对约 1.05 是截至 2015 年底的示意模拟；衡量的是研究效率和准确率，不是交易收益；是 AI 投研验收流程 | [五家基金的 AI 模型验收方法](reports/investment/2026/waveking-five-funds-ai-model-validation/README.md) |
+| 2026-12-14 | ZeYanHG 人民币汇率波动下 A 股、港股、美股取舍：汇率换算逻辑说得通，7.3 回到 6.9 约 5.5% 可复算，但「港股最先挨打」无数据，50% 海外营收门槛无依据；7.3 只是假设，FRED 2026-12-04 约 6.67；是待验证的配置思路 | [人民币汇率与跨市场配置](reports/investment/2026/zeyanhg-rmb-fx-cross-market-allocation/README.md) |
+| 2026-12-14 | ZeYanHG 港股「合股后再大比例折价供股」回避规则：稀释机制成立，但帖中一供五、折让 75% 的示意理论摊薄约 62.5%，按港交所 2019 年起规则属 25% 以上重大价值摊薄、原则上被禁止；三个阈值没有样本；是待验证的风险过滤规则 | [港股合股供股回避规则](reports/investment/2026/zeyanhg-hk-consolidation-rights-issue-filter/README.md) |
 | 2026-12-14 | 更新：linda 把 @mo-money 写成「高频小单、3–30 美分买被低估合约、赚 68.64 万美金」：trade_pnl 689,958.60 美元量级接近；均价 3–30 美分的腿合计约 +69.5 万，但只持有一边的 3–30 美分市场合计约 −19.5 万，低价腿盈利集中在两边都有持仓的市场；近期样本买入金额仅约 11.4% 低于 0.30 | [Polymarket 完整集合：mo-money 收益故事](reports/arbitrage/2026/polymarket-mo-money-complete-set/README.md) |
 | 2026-12-14 | KKaWSB 称英伟达滚动市盈率约 13.7 倍、较 10 月 6 日跌 47%、下财年指引增长约 75%：收盘价 239.24 与 127.53、跌幅 46.7%、回本需涨 87.6%、市盈率 13.70 可对，75% 指引有媒体报道；「2013 年以来最低」未核，「市场在押指引落空」是推论；是估值观察，没有买卖规则 | [KKaWSB 英伟达低估值与增长指引](reports/investment/2026/kkawsb-nvda-low-pe-guidance/README.md) |
 | 2026-12-14 | kewangx 收藏的 carm1nee 长文：用 GPT-6.3 Astra 夜间复现对冲基金论文策略并交给 Grok Bot 复核；仓库存在、34 个技能属实，本轮跑通 5 个脚本，但规则文件与券商脚本不在仓库，默认样本内结果多数跑输对照且有幸存者偏差；是研究与证伪流程，没有已验证盈利策略 | [carm1nee 的 Astra 夜间量化研究台](reports/investment/2026/carm1nee-astra-overnight-quant-research-desk/README.md) |
