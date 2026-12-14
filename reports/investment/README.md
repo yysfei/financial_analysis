@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-15 | waveking 推荐的「TradingView 指标 + GPT-6.3 Astra 读盘」：仓库存在，是 roan-maverick 原项目的中文整理版，五因子打分、70 分阈值与 ATR 风险图可从源码核对，自带测试 21 项通过；「相当准」没有任何回测或实盘成绩，是读盘工具而非已验证信号 | [Astra TradingView 指标](2026/waveking-allencake-astra-tradingview-indicator/README.md) |
+| 2026-12-15 | Charles77xixi 转述的日本 FIRE 博主：2017-04 总资产 3,569 万、2018-03 总资产 4,189 万与无风险资产 1,090 万、2026-11 总资产 8,567 万日元可对原博客；「10 年半退休路线」是高储蓄率加低成本指数定投与无风险垫，半退休期间仍有兼职收入，不是可直接复制的收益策略 | [日本 FIRE 博主的指数积累路线](2026/charles77xixi-kim-japan-fire-index-route/README.md) |
 | 2026-12-14 | waveking「让 AI 碰真钱之前，先看这 5 家基金怎么验收模型」：桥水 78.2%→84.7%、错误少 29.8%、成本降 13.8 倍，城堡复现论文 2–3 小时对 6–8 周，Balyasny 上线前 12 项以上评估，均可对公开材料；Man Group 夏普约 0.95 对约 1.05 是截至 2015 年底的示意模拟；衡量的是研究效率和准确率，不是交易收益；是 AI 投研验收流程 | [五家基金的 AI 模型验收方法](2026/waveking-five-funds-ai-model-validation/README.md) |
 | 2026-12-14 | ZeYanHG 人民币汇率波动下 A 股、港股、美股取舍：汇率换算逻辑说得通，7.3 回到 6.9 约 5.5% 可复算，但「港股最先挨打」无数据，50% 海外营收门槛无依据；7.3 只是假设，FRED 2026-12-04 约 6.67；是待验证的配置思路 | [人民币汇率与跨市场配置](2026/zeyanhg-rmb-fx-cross-market-allocation/README.md) |
 | 2026-12-14 | ZeYanHG 港股「合股后再大比例折价供股」回避规则：稀释机制成立，但帖中一供五、折让 75% 的示意理论摊薄约 62.5%，按港交所 2019 年起规则属 25% 以上重大价值摊薄、原则上被禁止；三个阈值没有样本；是待验证的风险过滤规则 | [港股合股供股回避规则](2026/zeyanhg-hk-consolidation-rights-issue-filter/README.md) |
@@ -364,6 +366,8 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 金融投研工具与 AI 辅助信号流程；不是套利，也不是已验证的方向性系统 | TradingView 上的加密、股票、外汇、期货 | 仓库与规则可核对；无回测或实盘成绩 | [Astra TradingView 指标](2026/waveking-allencake-astra-tradingview-indicator/README.md) |
+| 长期储蓄、指数化投资与财务自由规划；不是套利，也不是择时方法 | 日本个人的长期资产积累、NISA 指数基金与无风险资产 | 关键资产数字可对原博客；储蓄与利润拆分未核 | [日本 FIRE 博主的指数积累路线](2026/charles77xixi-kim-japan-fire-index-route/README.md) |
 | 金融投研工具与模型验收流程；不是套利，也不是交易策略 | 用大模型做金融研究与量化信号研究 | 机构公开数字多可对；衡量研究效率与准确率；无收益证据 | [五家基金的 AI 模型验收方法](2026/waveking-five-funds-ai-model-validation/README.md) |
 | 跨市场资产配置与行业轮动思路；不是套利，也不是择时规则 | A 股、港股、美股与出海制造业、美元负债行业 | 汇兑算术可复算；相对表现关系未检验 | [人民币汇率与跨市场配置](2026/zeyanhg-rmb-fx-cross-market-allocation/README.md) |
 | 买入前风险过滤（回避规则）；不是套利，也不是买入信号 | 港股低价小盘股 | 稀释机制成立；极端示意与 2019 年后规则冲突；阈值无样本 | [港股合股供股回避规则](2026/zeyanhg-hk-consolidation-rights-issue-filter/README.md) |
