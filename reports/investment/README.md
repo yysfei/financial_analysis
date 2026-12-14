@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-14 | kewangx 收藏的 carm1nee 长文：用 GPT-6.3 Astra 夜间复现对冲基金论文策略并交给 Grok Bot 复核；仓库存在、34 个技能属实，本轮跑通 5 个脚本，但规则文件与券商脚本不在仓库，默认样本内结果多数跑输对照且有幸存者偏差；是研究与证伪流程，没有已验证盈利策略 | [carm1nee 的 Astra 夜间量化研究台](2026/carm1nee-astra-overnight-quant-research-desk/README.md) |
+| 2026-12-14 | StAlpha 用信用利差梯度观察债市压力是否向高评级传导：FRED 截至 12-10 的利差与 20 日变化和截图一致，但高收益 OAS 376 bp 仍略低于 11-25 的 377 bp，「突破前高」不准确，单 B 才创年内新高；是信用风险监测框架，没有买卖规则 | [StAlpha 信用利差梯度与传导](2026/stalpha-credit-spread-ladder-transmission/README.md) |
+| 2026-12-14 | RachidSettas 用空头回补解释比特币暴跌后的反弹：机制成立，区分空头平仓与新资金的三个观察点有用；但帖子没有本轮数据，12 月初公开爆仓以多头为主；是行情解读与风险识别框架，不是买卖信号 | [比特币反弹与空头回补解读](2026/rachidsettas-btc-short-covering-rebound/README.md) |
 | 2026-12-14 | 更新：Amy6Tina 每周复盘称 VIX「双重倒挂」出现在美股下跌之前；Cboe 现货曲线 12-07 至 12-09 只有 VIX9D 高于 VIX，完整倒挂在 12-10，与当天下跌同一天；「避开下跌」没有操作记录，视频未观看，结论不变 | [VIX 现货期限结构风险判断](2026/amy6tina-vix-spot-term-structure/README.md) |
 | 2026-12-14 | Bober_smart 的「Grok + 10 个开源工具搭 24/7 AI 交易台」：10 个 GitHub 仓库都存在且近期有更新，是数据、回测、组合和调度的基础设施；没有策略或成绩，CCXT 与 Freqtrade 可下单，不是可直接实盘的系统 | [Bober_smart 十个开源交易台工具](2026/bober-smart-ten-open-source-trading-desk-tools/README.md) |
 | 2026-12-14 | RachidSettas 用比特币 ETF 与期货基差交易解释「ETF 流出不等于机构看空」：示例算术自洽，公开报道显示基差平仓伴随 ETF 减持；是资金流解读框架，不能反推某次流出原因，也不是散户可复制的套利 | [比特币 ETF 资金流与基差交易](2026/rachidsettas-btc-etf-basis-trade-flows/README.md) |
