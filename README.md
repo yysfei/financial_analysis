@@ -9,6 +9,7 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-14 | 更新：Amy6Tina 每周复盘称 VIX「双重倒挂」出现在美股下跌之前；Cboe 现货曲线 12-07 至 12-09 只有 VIX9D 高于 VIX，完整倒挂在 12-10，与当天下跌同一天；「避开下跌」没有操作记录，视频未观看，结论不变 | [VIX 现货期限结构风险判断](reports/investment/2026/amy6tina-vix-spot-term-structure/README.md) |
 | 2026-12-14 | Bober_smart 的「Grok + 10 个开源工具搭 24/7 AI 交易台」：10 个 GitHub 仓库都存在且近期有更新，是数据、回测、组合和调度的基础设施；没有策略或成绩，CCXT 与 Freqtrade 可下单，不是可直接实盘的系统 | [Bober_smart 十个开源交易台工具](reports/investment/2026/bober-smart-ten-open-source-trading-desk-tools/README.md) |
 | 2026-12-14 | RachidSettas 用比特币 ETF 与期货基差交易解释「ETF 流出不等于机构看空」：示例算术自洽，公开报道显示基差平仓伴随 ETF 减持；是资金流解读框架，不能反推某次流出原因，也不是散户可复制的套利 | [比特币 ETF 资金流与基差交易](reports/investment/2026/rachidsettas-btc-etf-basis-trade-flows/README.md) |
 | 2026-12-14 | RachidSettas 讲美债「接盘的人换了」：开曼对冲基金借回购做基差交易、规模很大，有美联储研究支持；比利时口径与危机中黄金先跌未核。「看持有人性质」是风险观察框架，不是交易规则 | [美债持有人结构与基差交易风险](reports/investment/2026/rachidsettas-treasury-holder-structure-basis/README.md) |
