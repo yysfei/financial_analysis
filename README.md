@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-16 | z007「散户靠期货吃贴水赚 400 万、差点杠杆爆仓」：截图是 200 万本金重仓做多贴水股指期货、2024 年换 IM 后取钱遇跌、卖车卖房补保证金的个人故事；400 万未在截图可见部分出现，无账户可核；风险案例，不是稳定收益 | [期货吃贴水与杠杆追加保证金](reports/investment/2026/z007-retail-index-futures-discount-leverage-margin-call/README.md) |
+| 2026-12-16 | irongiant「Grok Bot 1 万美元模拟账户变成 10,387」：四个仓库星标大致相符；示例代码 KELP、ACME、NOVA 行情接口查不到；所链「指南」是通用效率 Bot 文章；模拟盘成绩无记录 | [五仓库十代理模拟账户宣传](reports/investment/2026/irongiant-grok-bot-five-repo-ten-agent-paper-account/README.md) |
 | 2026-12-15 | mash3ry「不用猜涨跌也能赚钱」BTC 短盘机器人 81,437 美元：所链钱包 0x18c18e 市场盈亏约 84,306、单笔最大 724.92 可对；近期有先拆分再双边卖出，但卖出数量不等、剩余持有到结算，另有约 4.53 万挂单返佣；库存式双边卖出，非锁定套利 | [mash3ry 拆分后双边卖出](reports/arbitrage/2026/mash3ry-polymarket-0x18c18e-split-sell-both-sides/README.md) |
 | 2026-12-15 | linda「决策树量化 144 天 19.2 万美金」：FairValueMachine trade_pnl 194,849 接近，扣费后市场盈亏约 84,183、费用约 110,724；最近成交多为两边买入且数量不等；决策树规则未公开 | [FairValueMachine 决策树宣传](reports/investment/2026/linda-polymarket-fairvaluemachine-decision-tree/README.md) |
 | 2026-12-15 | lwqRichard 新房与二手房利率比较：按 30 年期复算月供与首年少还约 9,397 美元可对；是购房融资成本的两张账，不是投资策略，利率为案例报价 | [建商利率优惠与两张账](reports/investment/2026/lwqrichard-builder-buydown-vs-resale-two-ledgers/README.md) |
