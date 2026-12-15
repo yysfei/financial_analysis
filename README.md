@@ -9,6 +9,13 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-15 | 更新：linda 重发足球预测机器人，跟帖给出主页 @stepahead；该账户近期成交几乎全是比特币 5 分钟盘，没有足球市场，不能支持足球模型成绩，原结论不变 | [足球预测机器人（更新）](reports/investment/2026/linda-polymarket-football-divergence-bot/README.md) |
+| 2026-12-15 | Amy6Tina 引用的巴菲特卖 Put 讲解：机制讲得清楚，可口可乐行权价与每股权利金可对二手资料；合约规模与总权利金和二手资料相差 10 倍，待核原文；作者有期权课程推广 | [巴菲特卖 Put 讲解](reports/investment/2026/buffett-sell-put-cash-secured-explainer/README.md) |
+| 2026-12-15 | StAlpha 用 10Y-2Y、区域银行 KRE 与高收益 OAS 判断银行股下跌性质：关键利率与利差数字与 FRED 一致；是宏观信用风险监测框架，没有买卖规则 | [收益率曲线、区域银行与信用利差](reports/investment/2026/stalpha-yield-curve-regional-banks-credit/README.md) |
+| 2026-12-15 | RachidSettas 讲负资金费率不是反转按钮：机制解释正确，四个观察点可用于风险识别；没有当期数据或入场规则 | [负资金费率解读](reports/investment/2026/rachidsettas-negative-funding-rate-signal/README.md) |
+| 2026-12-15 | HenryinvestX 酒店股对比：毛利率与 ROE 大体可对前三季度数据，锦江动态市盈率与行情页口径不同；「稳健 + 弹性」搭配没有比例或止损位 | [酒店股锦江与君亭搭配](reports/investment/2026/henryinvest-hotel-jinjiang-junting-allocation/README.md) |
+| 2026-12-15 | linda 所称 arbd 无人值守套利机器人「超 25 万美金」：账户经济盈亏约 32.96 万美元，其中约 9.1 万是返佣等；最近样本多数市场只买一边；不是已验证锁定套利 | [arbd 双边价差机器人](reports/arbitrage/2026/linda-polymarket-arbd-updown-completeset/README.md) |
+| 2026-12-15 | 「13 美元树莓派 + Gemma 2B 做 Polymarket 5 分钟盘」：所链账户经济盈亏约 51.2 万美元，高于帖称约 14.9 万；近期成交每个市场只买一边，硬件与模型故事无法核实 | [树莓派 Gemma 5 分钟盘故事](reports/investment/2026/linda-polymarket-raspberry-pi-gemma-5m/README.md) |
 | 2026-12-15 | waveking 推荐的「TradingView 指标 + GPT-6.3 Astra 读盘」：仓库存在，是 roan-maverick 原项目的中文整理版，五因子打分、70 分阈值与 ATR 风险图可从源码核对，自带测试 21 项通过；「相当准」没有任何回测或实盘成绩，是读盘工具而非已验证信号 | [Astra TradingView 指标](reports/investment/2026/waveking-allencake-astra-tradingview-indicator/README.md) |
 | 2026-12-15 | Charles77xixi 转述的日本 FIRE 博主：2017-04 总资产 3,569 万、2018-03 总资产 4,189 万与无风险资产 1,090 万、2026-11 总资产 8,567 万日元可对原博客；「10 年半退休路线」是高储蓄率加低成本指数定投与无风险垫，半退休期间仍有兼职收入，不是可直接复制的收益策略 | [日本 FIRE 博主的指数积累路线](reports/investment/2026/charles77xixi-kim-japan-fire-index-route/README.md) |
 | 2026-12-14 | waveking「让 AI 碰真钱之前，先看这 5 家基金怎么验收模型」：桥水 78.2%→84.7%、错误少 29.8%、成本降 13.8 倍，城堡复现论文 2–3 小时对 6–8 周，Balyasny 上线前 12 项以上评估，均可对公开材料；Man Group 夏普约 0.95 对约 1.05 是截至 2015 年底的示意模拟；衡量的是研究效率和准确率，不是交易收益；是 AI 投研验收流程 | [五家基金的 AI 模型验收方法](reports/investment/2026/waveking-five-funds-ai-model-validation/README.md) |

@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-15 | linda 所称 arbd 无人值守套利机器人「超 25 万美金」：账户经济盈亏约 32.96 万美元，其中约 9.1 万是返佣等；最近样本 426 个市场仅 166 个两边都买，两边市场合计约 −241 美元；不是已验证锁定套利 | [arbd 双边价差机器人](2026/linda-polymarket-arbd-updown-completeset/README.md) |
 | 2026-12-14 | 更新：linda 把 @mo-money 写成「高频小单、3–30 美分买被低估合约、赚 68.64 万美金」：trade_pnl 689,958.60 美元量级接近；均价 3–30 美分的腿合计约 +69.5 万，但只持有一边的 3–30 美分市场合计约 −19.5 万，低价腿盈利集中在两边都有持仓的市场；近期样本买入金额仅约 11.4% 低于 0.30 | [Polymarket 完整集合：mo-money 收益故事](2026/polymarket-mo-money-complete-set/README.md) |
 | 2026-12-13 | linda 称 Polymarket「高频套利机器人」拆分 5000U 后分批卖出、30 天赚 48,500 美元：钱包 sharpe-shooter 的拆分、卖出、赎回流程可对，7,859 个 BTC 5 分钟盘合计 52,117 美元；但 3,258 个市场亏损，单轮最差约 −752，剩余库存承担结算方向，是库存做市式交易，不是锁定套利 | [sharpe-shooter 的拆分后卖出](2026/linda-polymarket-sharpe-shooter-split-sell/README.md) |
 | 2026-12-11 | linda 把「Grok Bot 第一笔一万美元、23 天 10,774 美元」的旧口径挂到 PredictionsPerps 钱包 0xb55f…：该钱包 realized_market_pnl 约 −4.34 万美元，经济盈亏约 57.0 万主要来自返佣；最近成交是多币种短周期涨跌盘，2,416/3,669 个市场两边都买过。既有结论不变 | [「38MB 挂机套利机器人」沿用完整集合逻辑](2026/linda-polymarket-38mb-complete-set-bot/README.md) |
