@@ -9,6 +9,15 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-15 | mash3ry「不用猜涨跌也能赚钱」BTC 短盘机器人 81,437 美元：所链钱包 0x18c18e 市场盈亏约 84,306、单笔最大 724.92 可对；近期有先拆分再双边卖出，但卖出数量不等、剩余持有到结算，另有约 4.53 万挂单返佣；库存式双边卖出，非锁定套利 | [mash3ry 拆分后双边卖出](reports/arbitrage/2026/mash3ry-polymarket-0x18c18e-split-sell-both-sides/README.md) |
+| 2026-12-15 | linda「决策树量化 144 天 19.2 万美金」：FairValueMachine trade_pnl 194,849 接近，扣费后市场盈亏约 84,183、费用约 110,724；最近成交多为两边买入且数量不等；决策树规则未公开 | [FairValueMachine 决策树宣传](reports/investment/2026/linda-polymarket-fairvaluemachine-decision-tree/README.md) |
+| 2026-12-15 | lwqRichard 新房与二手房利率比较：按 30 年期复算月供与首年少还约 9,397 美元可对；是购房融资成本的两张账，不是投资策略，利率为案例报价 | [建商利率优惠与两张账](reports/investment/2026/lwqrichard-builder-buydown-vs-resale-two-ledgers/README.md) |
+| 2026-12-15 | yijiangren「港股德不配位」：低流通新股与流动性溢价的结构框架说得通，无数据、样本或交易规则 | [港股低流通新股与流动性溢价](reports/investment/2026/yijiangren-hk-low-float-ipo-liquidity-premium/README.md) |
+| 2026-12-15 | ZeYanHG 付费群「黑嘴抢帽子」：手法类型有证监会公开案例可对照，帖中金额与情节是故事化细节；是风险识别，不是盈利方法 | [付费群喊单与抢帽子风险](reports/investment/2026/zeyanhg-paid-group-pump-front-running-risk/README.md) |
+| 2026-12-15 | StAlpha：Anthropic 补贴 TeraWulf 52.5 亿美元债务中高于 8.6% 的利息，有 Bloomberg 报道转述可对；11%、每年约 1.26 亿与 2029 年现金流未核；信用风险观察，无交易规则 | [TeraWulf 利息补贴](reports/investment/2026/stalpha-terawulf-anthropic-interest-subsidy/README.md) |
+| 2026-12-15 | mm_options 关于 AI Trading 的观察：区分工具提供者与风险承担者、AI 分析与自主交易；是评估框架，无数据或规则 | [AI 交易工具与风险承担](reports/investment/2026/mm-options-ai-trading-tool-vs-risk-bearer/README.md) |
+| 2026-12-15 | chenke 所称纽约议会预测市场报告：5,250 万、3.4 亿、890 万可对报道，但对象是 Kalshi 而非 Polymarket | [纽约议会预测市场盈亏与平台归属](reports/research/2026/chenke-nyc-council-kalshi-losses-labeled-polymarket/README.md) |
+| 2026-12-15 | 更新：linda 把 @crouchpredictions 写成 6 个代理 AI 量化、累计 32.7 万美元；市场盈亏约 5.81 万、返佣约 20.47 万，规则未公开，结论不变 | [完整集合价差研究（更新）](reports/arbitrage/2026/polymarket-mo-money-complete-set/README.md) |
 | 2026-12-15 | ZeYanHG「融券锁利」与解禁前三指标：机制是锁定期对冲叙事；A 股 2024-01 已全面暂停限售股出借；三指标是未验证风险筛 | [融券锁利与解禁筛查](reports/investment/2026/zeyanhg-locked-share-short-hedge-filter/README.md) |
 | 2026-12-15 | RachidSettas「增速不再加速估值先砍」+ ORCL RPO：云基础设施 +146%、RPO 约 6380 亿、CapEx 约 308 亿与公开报道一致；环比 RPO 约少 260 亿可对；无交易规则 | [成长股减速与 ORCL](reports/investment/2026/rachidsettas-growth-deceleration-orcl-rpo/README.md) |
 | 2026-12-15 | KKaWSB：Strategy 当周 ATM 募约 3.65 亿，约 84% 回购 STRC、约 6.5% 买 500 BTC；二手转述 8-K 可对；资本配置观察，非交易信号 | [Strategy STRC 回购 vs 比特币](reports/investment/2026/kkawsb-strategy-strc-buyback-vs-bitcoin/README.md) |

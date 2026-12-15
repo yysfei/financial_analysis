@@ -148,3 +148,13 @@ Q=100、价格 0.48 与 0.49、两腿都按 taker 计费，是假设例子，不
 | 近期活动 | https://data-api.polymarket.com/v2/activity?user=0x32ed2e546b187ca15e2841edc82b22c713cf8ec3&limit=500 | 最近 500 条，2026-12-14 10:53 至 16:33 Asia/Shanghai |
 
 分档复算：均价 0.03–0.30 的腿 60,819 条，合计约 +694,577 美元；两边都有持仓的市场约 +890,007；只持有一边的市场约 −195,430，盈利腿占 12.1%。
+
+
+## 2026-12-15 20 时补充来源
+
+| 来源 | 访问方式 | 时间 | 用到的内容 |
+| --- | --- | --- | --- |
+| [@linda6248130564 2132779819318509664](https://x.com/linda6248130564/status/2132779819318509664) | 用户已连接 X 主页时间线，只读 | 2026-12-15 18:08:28 Asia/Shanghai | 6 个代理、朴素贝叶斯、累计 32.7 万美元、一小时循环 324 次、单笔平均 10.51 美元 |
+| 回复 [2132779822061633733](https://x.com/linda6248130564/status/2132779822061633733) | 同上 | 2026-12-15 18:08:29 Asia/Shanghai | 账户链接 @CrouchPredictions，带 via=k3H86f8 |
+| https://data-api.polymarket.com/v2/user-stats?user=0x21f4c1a1be34a39a7bc20985df4b7e5a39fb691d | HTTP GET | 2026-12-15 约 20:20 Asia/Shanghai | trade_pnl 235,728.60；realized_market_pnl 58,103.11；maker_rebate 131,216.60；taker_rebate 73,462.31；fees_paid −177,656.19；economic_pnl 271,384.66 |
+| https://data-api.polymarket.com/v2/activity?user=0x21f4c1a1be34a39a7bc20985df4b7e5a39fb691d&limit=500&type=TRADE | HTTP GET | 覆盖 2026-12-07 09:01 至 12-11 09:36 Asia/Shanghai | 500 笔全部 BUY、全部 Bitcoin；9 个市场，7 个两边都买 |

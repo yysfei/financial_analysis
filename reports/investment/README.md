@@ -10,6 +10,12 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-15 | linda「决策树量化 144 天 19.2 万美金」：FairValueMachine trade_pnl 194,849 接近，扣费后市场盈亏约 84,183、费用约 110,724；最近成交多为两边买入且数量不等；决策树规则未公开 | [FairValueMachine 决策树宣传](2026/linda-polymarket-fairvaluemachine-decision-tree/README.md) |
+| 2026-12-15 | lwqRichard 新房与二手房利率比较：按 30 年期复算月供与首年少还约 9,397 美元可对；购房融资成本的两张账，不是投资策略 | [建商利率优惠与两张账](2026/lwqrichard-builder-buydown-vs-resale-two-ledgers/README.md) |
+| 2026-12-15 | yijiangren「港股德不配位」：低流通新股与流动性溢价框架说得通，无数据或交易规则 | [港股低流通新股与流动性溢价](2026/yijiangren-hk-low-float-ipo-liquidity-premium/README.md) |
+| 2026-12-15 | ZeYanHG 付费群「黑嘴抢帽子」：手法类型有证监会案例可对照，细节是故事化叙述；风险识别，不是盈利方法 | [付费群喊单与抢帽子风险](2026/zeyanhg-paid-group-pump-front-running-risk/README.md) |
+| 2026-12-15 | StAlpha：Anthropic 补贴 TeraWulf 债务高于 8.6% 的利息可对报道转述；11% 与现金流数字未核；无交易规则 | [TeraWulf 利息补贴](2026/stalpha-terawulf-anthropic-interest-subsidy/README.md) |
+| 2026-12-15 | mm_options 关于 AI Trading 的观察：评估框架，无数据或规则 | [AI 交易工具与风险承担](2026/mm-options-ai-trading-tool-vs-risk-bearer/README.md) |
 | 2026-12-15 | ZeYanHG「融券锁利收割术」与解禁前三指标：锁定期多头用融券做空锁利的对冲叙事；新华社称 A 股 2024-01-29 起全面暂停限售股出借；三观察点可作为未验证风险筛 | [融券锁利与解禁筛查](2026/zeyanhg-locked-share-short-hedge-filter/README.md) |
 | 2026-12-15 | RachidSettas 成长股「增速不再加速」框架与 ORCL RPO/CapEx：公开转述支持 +146%、RPO ~$638B、CapEx ~$30.8B、相对 Q1 ~$664B 环比约 −$26B；无入场规则 | [成长股减速与 ORCL](2026/rachidsettas-growth-deceleration-orcl-rpo/README.md) |
 | 2026-12-15 | KKaWSB：Strategy ATM 所得约 84% 回购 STRC、约 6.5% 买币；数字与 AltcoinBuzz 转述一致；主题一致性观察 | [Strategy STRC 回购 vs 比特币](2026/kkawsb-strategy-strc-buyback-vs-bitcoin/README.md) |
