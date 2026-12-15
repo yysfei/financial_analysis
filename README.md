@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-15 | ZeYanHG「融券锁利」与解禁前三指标：机制是锁定期对冲叙事；A 股 2024-01 已全面暂停限售股出借；三指标是未验证风险筛 | [融券锁利与解禁筛查](reports/investment/2026/zeyanhg-locked-share-short-hedge-filter/README.md) |
+| 2026-12-15 | RachidSettas「增速不再加速估值先砍」+ ORCL RPO：云基础设施 +146%、RPO 约 6380 亿、CapEx 约 308 亿与公开报道一致；环比 RPO 约少 260 亿可对；无交易规则 | [成长股减速与 ORCL](reports/investment/2026/rachidsettas-growth-deceleration-orcl-rpo/README.md) |
+| 2026-12-15 | KKaWSB：Strategy 当周 ATM 募约 3.65 亿，约 84% 回购 STRC、约 6.5% 买 500 BTC；二手转述 8-K 可对；资本配置观察，非交易信号 | [Strategy STRC 回购 vs 比特币](reports/investment/2026/kkawsb-strategy-strc-buyback-vs-bitcoin/README.md) |
+| 2026-12-15 | 更新：linda 再发 Grok Bot 7 小时与 8 智能体超高收益故事，仍无钱包或成交哈希，附 GMGN 推广；结论不变 | [linda Grok Bot 盈利故事（更新）](reports/research/2026/linda-grokbot-two-unverified-pnl-stories/README.md) |
 | 2026-12-15 | 更新：linda 重发足球预测机器人，跟帖给出主页 @stepahead；该账户近期成交几乎全是比特币 5 分钟盘，没有足球市场，不能支持足球模型成绩，原结论不变 | [足球预测机器人（更新）](reports/investment/2026/linda-polymarket-football-divergence-bot/README.md) |
 | 2026-12-15 | Amy6Tina 引用的巴菲特卖 Put 讲解：机制讲得清楚，可口可乐行权价与每股权利金可对二手资料；合约规模与总权利金和二手资料相差 10 倍，待核原文；作者有期权课程推广 | [巴菲特卖 Put 讲解](reports/investment/2026/buffett-sell-put-cash-secured-explainer/README.md) |
 | 2026-12-15 | StAlpha 用 10Y-2Y、区域银行 KRE 与高收益 OAS 判断银行股下跌性质：关键利率与利差数字与 FRED 一致；是宏观信用风险监测框架，没有买卖规则 | [收益率曲线、区域银行与信用利差](reports/investment/2026/stalpha-yield-curve-regional-banks-credit/README.md) |

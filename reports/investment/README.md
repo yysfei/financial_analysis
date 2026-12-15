@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-15 | ZeYanHG「融券锁利收割术」与解禁前三指标：锁定期多头用融券做空锁利的对冲叙事；新华社称 A 股 2024-01-29 起全面暂停限售股出借；三观察点可作为未验证风险筛 | [融券锁利与解禁筛查](2026/zeyanhg-locked-share-short-hedge-filter/README.md) |
+| 2026-12-15 | RachidSettas 成长股「增速不再加速」框架与 ORCL RPO/CapEx：公开转述支持 +146%、RPO ~$638B、CapEx ~$30.8B、相对 Q1 ~$664B 环比约 −$26B；无入场规则 | [成长股减速与 ORCL](2026/rachidsettas-growth-deceleration-orcl-rpo/README.md) |
+| 2026-12-15 | KKaWSB：Strategy ATM 所得约 84% 回购 STRC、约 6.5% 买币；数字与 AltcoinBuzz 转述一致；主题一致性观察 | [Strategy STRC 回购 vs 比特币](2026/kkawsb-strategy-strc-buyback-vs-bitcoin/README.md) |
 | 2026-12-15 | 更新：linda 重发足球预测机器人，跟帖给出主页 @stepahead；该账户近期成交几乎全是比特币 5 分钟盘，没有足球市场，不能支持足球模型成绩，原结论不变 | [足球预测机器人（更新）](2026/linda-polymarket-football-divergence-bot/README.md) |
 | 2026-12-15 | Amy6Tina 引用的巴菲特卖 Put 讲解：现金担保卖 Put 机制与现金准备讲得清楚，可口可乐行权价 35 美元、每股约 1.5 美元可对二手资料；「51 万张、7,650 万美元」与二手资料「约 500 万股、约 750 万美元」相差 10 倍，待核原文；作者有期权课程推广 | [巴菲特卖 Put 讲解](2026/buffett-sell-put-cash-secured-explainer/README.md) |
 | 2026-12-15 | StAlpha 用 10Y-2Y、区域银行 KRE 与高收益 OAS 判断银行股下跌性质：12-14 利差 0.14、高收益 OAS 12-11 为 3.80%，与 FRED 一致；是宏观信用风险监测框架，没有买卖规则 | [收益率曲线、区域银行与信用利差](2026/stalpha-yield-curve-regional-banks-credit/README.md) |
