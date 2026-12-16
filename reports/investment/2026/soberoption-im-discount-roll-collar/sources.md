@@ -38,3 +38,12 @@
 
 - [Sober 第 39 期「斜向价差」](../soberoption-diagonal-btc-call-spread/README.md)
 - [破翅蝶式比特币期权](../soberoption-broken-wing-btc-butterfly/README.md)
+
+## 2026-12-16 16 时扫描补充来源
+
+| 来源 | 时间（Asia/Shanghai） | 用到的内容 | 等级 |
+| --- | --- | --- | --- |
+| [@Amy6Tina 2133057000250679725](https://x.com/Amy6Tina/status/2133057000250679725) X 长文《贴水越深，越不能碰》 | 2026-12-16 12:29 | 标题、开头预览；正文在 X 接口中为空 | A |
+| https://api.fxtwitter.com/Amy6Tina/status/2133057000250679725 | 2026-12-16 16 时扫描 | 长文全文：五个坑、三个前提、2024 年 1 月 21.4% 与 15.8%、分红贴水 35 到 55 点、雪球存量、六节课与助教微信 | A（全文），数字为作者陈述 D |
+| 该帖下 @r_ranggra 的回复 | 2026-12-16 14:26 | 读者评论，无新证据 | C |
+| [盘鉴：中证1000指数期货 IM 行情](https://yyyyyyyy.cloud/p/IM/) | 快照 2026-12-15 | IM2703 结算价 6037.8、IM2706 结算价 5858.6、跨 3 个月展期年化约 12.05% | C |

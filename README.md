@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-16 | ZeYanHG「大宗过桥套利」：大股东大宗减持的受让方六个月内不得减持，帖中「三到五个交易日砸盘、无风险差价」与减持办法第十四条冲突；三条信号未经检验 | [大宗过桥与受让方限制](reports/investment/2026/zeyanhg-block-trade-bridge-dump-filter/README.md) |
+| 2026-12-16 | ZeYanHG 雪球结构化产品风险拆解：收益封顶、敲入后承担指数下跌的不对称成立；「半年亏四成」「3%–4% 费用」无产品可核；敲入本身不等于立刻亏损 | [雪球结构化产品风险](reports/investment/2026/zeyanhg-snowball-structured-product-short-volatility/README.md) |
+| 2026-12-16 | 更新：同一作者长文《贴水越深，越不能碰》把 IM 吃贴水定义为收取风险保费，列出贴水走阔、牛市滚仓成本、安全垫错觉、杠杆强平、分红贴水五个坑与三个前提；数字为作者陈述，原结论不变 | [Sober：IM 滚贴水（更新）](reports/investment/2026/soberoption-im-discount-roll-collar/README.md) |
+| 2026-12-16 | 更新：mash3ry 把 stepahead 改写成「AI 把下单延迟压到 2 毫秒」的速度套利；近 14 个日变化在 −485 到 +1,872 美元之间、4 天为负，近 7 天约 2,143 美元；近期约一半市场只买一边，结论不变 | [stepahead 速度套利说法（更新）](reports/arbitrage/2026/mash3ry-polymarket-stepahead-complete-set/README.md) |
 | 2026-12-16 | 更新：linda 把 shy-blue-rock 改写成「深圳外卖骑手靠配送热力图做预测市场，月入一万多美元」；近期成交几乎全是 BTC 涨跌盘，30 天已实现约 +180 美元，故事与数据不符，原结论不变 | [shy-blue-rock 外卖骑手故事（更新）](reports/investment/2026/linda-polymarket-shy-blue-rock-retro-ladder/README.md) |
 | 2026-12-16 | 更新：linda 称 Grok Bot 在 FOMO 上用 42 美元一夜赚到 1,667 美元房租；无账户或成交记录，帖子自称特例不可复刻，结论不变 | [Grok Bot 盈利故事（更新）](reports/research/2026/linda-grokbot-two-unverified-pnl-stories/README.md) |
 | 2026-12-16 | linda 称匿名机器人拆分后双边卖出、一轮赚 466 美元、30 天 24,505 美元：钱包 0x5916ce25…2a0b 最大单笔盈利 466.93 可对，30 天已实现约 +24,235；近期为 SPLIT 后分批卖出两边，覆盖多种币和周期，约三成市场为负，是库存管理式交易，不是锁定套利 | [0x5916 拆分后双边卖出](reports/investment/2026/linda-polymarket-0x5916-split-sell-both-sides/README.md) |

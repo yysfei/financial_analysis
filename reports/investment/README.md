@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-16 | ZeYanHG「大宗过桥套利」：大股东大宗减持的受让方六个月内不得减持，帖中「三到五个交易日砸盘、无风险差价」与减持办法第十四条冲突；三条信号未经检验 | [大宗过桥与受让方限制](2026/zeyanhg-block-trade-bridge-dump-filter/README.md) |
+| 2026-12-16 | ZeYanHG 雪球结构化产品风险拆解：收益封顶、敲入后承担指数下跌的不对称成立；「半年亏四成」「3%–4% 费用」无产品可核；敲入本身不等于立刻亏损 | [雪球结构化产品风险](2026/zeyanhg-snowball-structured-product-short-volatility/README.md) |
+| 2026-12-16 | 更新：同一作者长文《贴水越深，越不能碰》把 IM 吃贴水定义为收取风险保费，列出贴水走阔、牛市滚仓成本、安全垫错觉、杠杆强平、分红贴水五个坑与三个前提；数字为作者陈述，原结论不变 | [Sober：IM 滚贴水（更新）](2026/soberoption-im-discount-roll-collar/README.md) |
 | 2026-12-16 | 更新：linda 把 shy-blue-rock 改写成「深圳外卖骑手靠配送热力图做预测市场，月入一万多美元」；近期成交几乎全是 BTC 涨跌盘，30 天已实现约 +180 美元，故事与数据不符，原结论不变 | [shy-blue-rock 外卖骑手故事（更新）](2026/linda-polymarket-shy-blue-rock-retro-ladder/README.md) |
 | 2026-12-16 | linda 称匿名机器人拆分后双边卖出、一轮赚 466 美元、30 天 24,505 美元：钱包 0x5916ce25…2a0b 最大单笔盈利 466.93 可对，30 天已实现约 +24,235；近期为 SPLIT 后分批卖出两边，覆盖多种币和周期，约三成市场为负，是库存管理式交易，不是锁定套利 | [0x5916 拆分后双边卖出](2026/linda-polymarket-0x5916-split-sell-both-sides/README.md) |
 | 2026-12-16 | mash3ry 与 linda 称 Polymarket 账户零交易被动赚 5 万美元：rjfgugh 确实 0 成交、yield_income 约 50,623；但 2026-07-18 拆分 3,689,354 美元并同时持有 JD Vance 2028 的 Yes 与 No，近期日收益 505.39 美元约合 5.0% 年化，是大额资金的平台持仓奖励 | [rjfgugh 零交易持仓奖励](2026/polymarket-rjfgugh-zero-trade-yield/README.md) |
@@ -476,6 +479,8 @@
 | 投研工具与多智能体纸面工作流评估；不是已验证实盘系统 | 公开仓库 Allencake/grok-bot-trading-desk。开箱只有本地模拟账本和合成演示数据，三条规则不绑定单一合约 | README 可对七个角色、paper 模式和 live_orders: false。原帖盈利措辞与仓库免责声明不符。本轮未运行代码。不能自动下单或连接钱包 | [Allencake 的 Grok Bot 七智能体仓库是纸面交易台，不是能赚钱的 24 小时实盘机器人](2026/waveking-grok-bot-paper-desk/README.md) |
 | 投研工具与自动化方法评估；不是已验证实盘系统 | 一份 20 个公开 GitHub 仓库的清单，含编程智能体、机构基础设施和 Python 量化库 | 清单可作学习线索。机构开源的是库或模拟器，不是可跟单策略。合计星标未逐项核对。不能自动下单 | [「先看完这 20 个 GitHub 再让 AI 动实盘」是一份工具清单，不是已验证的交易系统；机构开源库也不等于可跟单策略](2026/waveking-20-github-ai-trading-tools/README.md) |
 | 现金管理与支付返现核验；不是已验证无风险收益 | Pulsar Money 2026 年 12 月 Pro 卡消费返现宣传 | 官方账号宣布 12 月 Pro 返现上调。产品页未见完整阶梯条款，不能把 5% 写成无上限规则。原帖带邀请码。不能自动开卡或申请 KYC | [Pulsar 官方账号宣布 2026 年 12 月 Pro 返现上调，但不能把「5%」写成无上限规则；原帖带邀请码，也不是已验证的稳妥现金流](2026/oxrisker-pulsar-dec-5pct-cashback/README.md) |
+| 风险识别：大宗交易减持与受让方六个月不得减持；不是盈利方法 | A 股大宗交易公告，帖中举例为科创板公司 | 帖中短期砸盘说法与减持办法第十四条冲突；三条信号未经检验 | [大宗过桥与受让方限制](2026/zeyanhg-block-trade-bridge-dump-filter/README.md) |
+| 结构化产品风险识别：雪球，投资者隐性承担敲入后的指数下跌，收益为封顶票息；不是套利 | 挂钩中证 1000、纳指等指数的雪球类产品 | 不对称结构与公开报道一致；帖中亏损与费用数字无产品可核 | [雪球结构化产品风险](2026/zeyanhg-snowball-structured-product-short-volatility/README.md) |
 
 | 预测市场方向性宣传核验；不是已验证价值投注 | Polymarket「2027 年底前 P vs NP 被证明相等或不相等」 | Aaronson 确认的是 VP≠VNP，不是 P vs NP。页面当时「P≠NP」约 26%，「届时未解决」约 65%。结算规则含合格期刊和机构承认，不是两家外媒一宣布就兑现。带邀请链接。不能自动下单 | [Polymarket「2027 年底前 P vs NP 被解决」不是已验证的价值投注：VP≠VNP 不是 P≠NP，26% 是「P≠NP」合约而不是「已被攻破」的总概率，结算也不是「两家外媒一宣布就兑现」](2026/linda-polymarket-p-vs-np-2027/README.md) |
 | 电竞方向性重注宣传核验；不是已验证策略 | 作者所称注册 5 天的新号，在 Astralis 击败 Spirit 上重注 2.4 万美元 | 19.6 美分与约 12.3 万美元兑付内部算术大致自洽，官方账单未打开。这是方向性冷门押注。不能自动下单或连接钱包 | [5 天新号在 Astralis 击败 Spirit 上重注 2.4 万美元：这是方向性冷门押注，本轮未核到官方账单，不能当成已验证策略](2026/mash3ry-polymarket-astralis-spirit/README.md) |
