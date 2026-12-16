@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-17 | 更新：yijiangren 称等 ANT 在 18 号附近回抽，若回抽后仍能到 130 以上准备加仓；由前一日「下旬可能回调」转为等回调试多，无仓位、止损或现价 | [ANT 与 QQQ 相对表现题目（更新）](reports/investment/2026/yijiangren-ant-qqq-relative-rebalance/README.md) |
+| 2026-12-17 | irongiant「Grok Bot 在 Hyperliquid 永续做市 14.5 小时，1,000 → 1,041.37 美元」：Avellaneda–Stoikov 库存偏移与风控规则的示例数字大都能复算；成绩无账户可核，使用杠杆，「每单先经 Ask」与低延迟做市冲突 | [Hyperliquid 永续做市台](reports/investment/2026/irongiant-hyperliquid-perp-market-making-desk/README.md) |
+| 2026-12-17 | RachidSettas「黄金等的是美债债主到期后不再续买」：纽约联储约 100 亿美元短债购买、390 亿美元十年期拍卖与 2.64 倍认购可对；「加息后黄金冲高」与报道方向不一致；宏观框架，不是交易规则 | [黄金与美债债权人续买](reports/investment/2026/rachidsettas-gold-creditor-rollover-purchasing-power/README.md) |
 | 2026-12-17 | 更新：chenke 新天气教程把规则改成只买 NO，给出 Platt 校准、p_final ≤ 0.15、edge ≤ −0.20、YES 价 0.25–0.38、排除 6 城与 20U 停机线；所称纸面 205 笔、胜率 83.9%、+53.43U 未复算，15 天实盘无账单，作者只说「微利」 | [天气多模型价值投注（更新）](reports/investment/2026/chenke-polymarket-weather-multimodel-valuebet/README.md) |
 | 2026-12-17 | chenke 整理的「AI 影子交易台」：原帖称 Grok Bot 读新闻交易、100 美元 9 小时到 4,127.58 美元；所引钱包英伟达与 SOXL 691 笔平仓无亏损、+1,700,475 美元可对，但同期其他品种 70 笔亏损约 −46.4 万美元，41 倍故事无账户 | [AI 影子交易台与新闻做空](reports/investment/2026/chenke-albus-grok-shadow-desk-news-short/README.md) |
 | 2026-12-17 | 0xduyan 的 USD8 内容挖矿：锁仓换投稿额度与积分分奖池；自述三期 251.54、18.27、41.34u 合计 311.15u 可加总，但后期大降；「年化 480%」是外推，奖池固定会稀释 | [USD8 内容挖矿](reports/investment/2026/duyan-usd8-content-mining-lock-rewards/README.md) |

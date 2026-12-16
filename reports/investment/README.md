@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-17 | 更新：yijiangren 称等 ANT 在 18 号附近回抽，若回抽后仍能到 130 以上准备加仓；由前一日「下旬可能回调」转为等回调试多，无仓位、止损或现价 | [ANT 与 QQQ 相对表现题目（更新）](2026/yijiangren-ant-qqq-relative-rebalance/README.md) |
+| 2026-12-17 | irongiant「Grok Bot 在 Hyperliquid 永续做市 14.5 小时，1,000 → 1,041.37 美元」：Avellaneda–Stoikov 库存偏移与风控规则的示例数字大都能复算；成绩无账户可核，使用杠杆，「每单先经 Ask」与低延迟做市冲突 | [Hyperliquid 永续做市台](2026/irongiant-hyperliquid-perp-market-making-desk/README.md) |
+| 2026-12-17 | RachidSettas「黄金等的是美债债主到期后不再续买」：纽约联储约 100 亿美元短债购买、390 亿美元十年期拍卖与 2.64 倍认购可对；「加息后黄金冲高」与报道方向不一致；宏观框架，不是交易规则 | [黄金与美债债权人续买](2026/rachidsettas-gold-creditor-rollover-purchasing-power/README.md) |
 | 2026-12-17 | 更新：chenke 新天气教程把规则改成只买 NO，给出 Platt 校准、p_final ≤ 0.15、edge ≤ −0.20、YES 价 0.25–0.38、排除 6 城与 20U 停机线；所称纸面 205 笔、胜率 83.9%、+53.43U 未复算，15 天实盘无账单，作者只说「微利」 | [天气多模型价值投注（更新）](2026/chenke-polymarket-weather-multimodel-valuebet/README.md) |
 | 2026-12-17 | chenke 整理的「AI 影子交易台」：原帖称 Grok Bot 读新闻交易、100 美元 9 小时到 4,127.58 美元；所引钱包英伟达与 SOXL 691 笔平仓无亏损、+1,700,475 美元可对，但同期其他品种 70 笔亏损约 −46.4 万美元，41 倍故事无账户 | [AI 影子交易台与新闻做空](2026/chenke-albus-grok-shadow-desk-news-short/README.md) |
 | 2026-12-17 | 0xduyan 的 USD8 内容挖矿：锁仓换投稿额度与积分分奖池；自述三期 251.54、18.27、41.34u 合计 311.15u 可加总，但后期大降；「年化 480%」是外推，奖池固定会稀释 | [USD8 内容挖矿](2026/duyan-usd8-content-mining-lock-rewards/README.md) |
@@ -403,6 +406,8 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 加密永续做市：Avellaneda–Stoikov 库存偏移、microprice、markout 保护与库存上限；做市不是无风险套利 | Hyperliquid 永续，SOL 与 HYPE | 示例可复算；成绩无账户可核；杠杆 | [Hyperliquid 永续做市台](2026/irongiant-hyperliquid-perp-market-making-desk/README.md) |
+| 宏观配置叙事：债券实际购买力与央行到期后再配置；不是套利，也不是交易规则 | 黄金与美国国债 | 部分事实可对；金价方向说法与报道不一致 | [黄金与美债债权人续买](2026/rachidsettas-gold-creditor-rollover-purchasing-power/README.md) |
 | 事件驱动方向性做空与 AI 新闻交易宣传；不是套利 | Hyperliquid 上的美股与 3 倍芯片 ETF 永续 | 钱包两品种 691 笔平仓无亏损可对；其他品种有亏损；41 倍故事无账户 | [AI 影子交易台与新闻做空](2026/chenke-albus-grok-shadow-desk-news-short/README.md) |
 | 收益与内容激励活动；不是套利，也不是固定收益 | HyperEVM 上的 USD8 / sUSD8 锁仓与发帖积分 | 自述收益可加总；后期下降；年化外推 | [USD8 内容挖矿](2026/duyan-usd8-content-mining-lock-rewards/README.md) |
 | 周期股估值与风险识别；不是套利，也不是交易规则 | 美光（MU）等存储芯片周期股 | 逻辑成立；部分数字与公开页不一致 | [美光周期股低市盈率陷阱](2026/rachidsettas-micron-cyclical-low-pe-trap/README.md) |
@@ -414,7 +419,7 @@
 | 宏观周期配置与逆向买入框架；不是套利 | 危机前后核心资产、标普 500 指数基金 | 经验框架；无测算 | [周期危机与杠杆配置](2026/zeyanhg-kondratiev-crisis-leverage-cycle/README.md) |
 | 风险管理与交易心理方法；不是交易信号 | 期权交易复盘，以卖虚值期权为例 | 方法论讨论；书中观点未对照原文 | [决策质量与结果分离](2026/mmoptions-thinking-in-bets-decision-quality/README.md) |
 | 长期配置中的现金缓冲与分批买入纪律；不是套利 | 比特币、英伟达、谷歌、微软 | 观点讨论；规则不完整 | [现金缓冲与分批买入](2026/rachidsettas-dip-reluctance-cash-buffer-staged-buy/README.md) |
-| 事件驱动相对表现判断；不是套利 | ANT 与 QQQ | 只有作者判断；事后可检验 | [ANT 与 QQQ 相对表现题目](2026/yijiangren-ant-qqq-relative-rebalance/README.md) |
+| 事件驱动相对表现判断与回调后加仓计划；不是套利 | ANT 与 QQQ | 只有作者判断；12-17 改为等回抽后加仓，仍无规则 | [ANT 与 QQQ 相对表现题目](2026/yijiangren-ant-qqq-relative-rebalance/README.md) |
 | 金融投研工具与 AI 辅助信号流程；不是套利，也不是已验证的方向性系统 | TradingView 上的加密、股票、外汇、期货 | 仓库与规则可核对；无回测或实盘成绩 | [Astra TradingView 指标](2026/waveking-allencake-astra-tradingview-indicator/README.md) |
 | 长期储蓄、指数化投资与财务自由规划；不是套利，也不是择时方法 | 日本个人的长期资产积累、NISA 指数基金与无风险资产 | 关键资产数字可对原博客；储蓄与利润拆分未核 | [日本 FIRE 博主的指数积累路线](2026/charles77xixi-kim-japan-fire-index-route/README.md) |
 | 金融投研工具与模型验收流程；不是套利，也不是交易策略 | 用大模型做金融研究与量化信号研究 | 机构公开数字多可对；衡量研究效率与准确率；无收益证据 | [五家基金的 AI 模型验收方法](2026/waveking-five-funds-ai-model-validation/README.md) |
