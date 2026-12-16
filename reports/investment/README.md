@@ -10,6 +10,10 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-17 | 更新：chenke 新天气教程把规则改成只买 NO，给出 Platt 校准、p_final ≤ 0.15、edge ≤ −0.20、YES 价 0.25–0.38、排除 6 城与 20U 停机线；所称纸面 205 笔、胜率 83.9%、+53.43U 未复算，15 天实盘无账单，作者只说「微利」 | [天气多模型价值投注（更新）](2026/chenke-polymarket-weather-multimodel-valuebet/README.md) |
+| 2026-12-17 | chenke 整理的「AI 影子交易台」：原帖称 Grok Bot 读新闻交易、100 美元 9 小时到 4,127.58 美元；所引钱包英伟达与 SOXL 691 笔平仓无亏损、+1,700,475 美元可对，但同期其他品种 70 笔亏损约 −46.4 万美元，41 倍故事无账户 | [AI 影子交易台与新闻做空](2026/chenke-albus-grok-shadow-desk-news-short/README.md) |
+| 2026-12-17 | 0xduyan 的 USD8 内容挖矿：锁仓换投稿额度与积分分奖池；自述三期 251.54、18.27、41.34u 合计 311.15u 可加总，但后期大降；「年化 480%」是外推，奖池固定会稀释 | [USD8 内容挖矿](2026/duyan-usd8-content-mining-lock-rewards/README.md) |
+| 2026-12-17 | RachidSettas 借美光讲周期股低市盈率陷阱：逻辑成立；前收盘 743.26 接近 740，但公开页前瞻市盈率 4.47、毛利率 80.72%，与帖中「不到 4.3」「86.25%」不一致；无交易规则 | [美光周期股低市盈率陷阱](2026/rachidsettas-micron-cyclical-low-pe-trap/README.md) |
 | 2026-12-16 | linda 称 EZTRADNL1 连续 10 天盈利、30 天赚 26,320 美元：钱包近 30 天已实现约 +25,995，量级接近；132 个 BTC 5 分钟市场中 131 个两边都买，但两边份额中位比约 0.78，按日有 4 天为负；高频双边短线，不是锁定套利 | [EZTRADNL1 双边买入](2026/linda-polymarket-eztradnl1-btc5m-both-sides/README.md) |
 | 2026-12-16 | linda「21 岁交大学生靠 AI 自动交易」所链 planktonXD：累计约 168 万笔、已实现约 15.22 万美元，与「99,718 笔、12.4 万」不符；近期几乎全是事件市场、约 97% 市场只交易一边、买入价中位约 0.055，是低价方向性交易；学生故事无账户 | [planktonXD 学生价差故事](2026/linda-polymarket-planktonxd-student-ai-spread-story/README.md) |
 | 2026-12-16 | linda 转发 Principia_X 四页 Meme 币设置指南：筛选参数、10 项买入前检查和分批卖出按钮具体可复核；没有收益统计，滑点设 100%；是排雷与纪律清单，不是已验证方法 | [Meme 币设置指南](2026/linda-principia-meme-settings-guide/README.md) |
@@ -399,6 +403,9 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 事件驱动方向性做空与 AI 新闻交易宣传；不是套利 | Hyperliquid 上的美股与 3 倍芯片 ETF 永续 | 钱包两品种 691 笔平仓无亏损可对；其他品种有亏损；41 倍故事无账户 | [AI 影子交易台与新闻做空](2026/chenke-albus-grok-shadow-desk-news-short/README.md) |
+| 收益与内容激励活动；不是套利，也不是固定收益 | HyperEVM 上的 USD8 / sUSD8 锁仓与发帖积分 | 自述收益可加总；后期下降；年化外推 | [USD8 内容挖矿](2026/duyan-usd8-content-mining-lock-rewards/README.md) |
+| 周期股估值与风险识别；不是套利，也不是交易规则 | 美光（MU）等存储芯片周期股 | 逻辑成立；部分数字与公开页不一致 | [美光周期股低市盈率陷阱](2026/rachidsettas-micron-cyclical-low-pe-trap/README.md) |
 | 短周期预测市场双边买入与仓位管理；不是锁定套利 | Polymarket BTC 5 分钟涨跌盘 | 收益量级接近；两边数量多不相等；有下降日 | [EZTRADNL1 双边买入](2026/linda-polymarket-eztradnl1-btc5m-both-sides/README.md) |
 | 事件市场低价方向性交易；被宣传为跨市场价差 | Polymarket 政治、体育、娱乐等事件市场 | 笔数与盈利口径不符；近期单边低价买卖 | [planktonXD 学生价差故事](2026/linda-polymarket-planktonxd-student-ai-spread-story/README.md) |
 | Meme 币风险过滤与分批卖出清单；不是套利 | 链上 Meme 币，GMGN、Axiom、DexScreener | 参数可复核；无收益统计 | [Meme 币设置指南](2026/linda-principia-meme-settings-guide/README.md) |

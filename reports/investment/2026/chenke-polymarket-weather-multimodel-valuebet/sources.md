@@ -86,3 +86,9 @@ def bucket_prob(values, lo, hi): k = sum(1 for v in values if lo <= v < hi); ret
 - [作者 23:29 引用帖](https://x.com/chenke20266/status/2130686379034296678)，2026-12-09 23:29:53 Asia/Shanghai（15:29:53 UTC）。
 - 本轮未打开作者钱包或 Polymarket 成交记录。
 
+## 2026-12-17 00 时扫描追加
+
+- [@chenke20266 文章帖 2133206112958869508](https://x.com/chenke20266/status/2133206112958869508)，2026-12-16 22:22:25 Asia/Shanghai（14:22:25 UTC）。文章《天气盘教程：把天气预报变成一门概率生意》https://x.com/i/article/2133195748338790401 ，经 X 接口读取正文与代码块：8 个模型、站点偏差、Platt 校准、只买 NO 的三个入场条件、排除城市、20U 风控、纸面样本 205 笔 / 172 胜 / +53.43U。
+- [@chenke20266 2133181505799442434](https://x.com/chenke20266/status/2133181505799442434)，2026-12-16 20:44:38 Asia/Shanghai（12:44:38 UTC）。「充值20U……目前是微利」。两张附图未查看。
+- 未取得：weather_bias.json、weather_calibration.json、完整代码包、15 天实盘记录、作者钱包。
+
