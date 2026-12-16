@@ -10,6 +10,15 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-16 | linda 称 EZTRADNL1 连续 10 天盈利、30 天赚 26,320 美元：钱包近 30 天已实现约 +25,995，量级接近；132 个 BTC 5 分钟市场中 131 个两边都买，但两边份额中位比约 0.78，按日有 4 天为负；高频双边短线，不是锁定套利 | [EZTRADNL1 双边买入](2026/linda-polymarket-eztradnl1-btc5m-both-sides/README.md) |
+| 2026-12-16 | linda「21 岁交大学生靠 AI 自动交易」所链 planktonXD：累计约 168 万笔、已实现约 15.22 万美元，与「99,718 笔、12.4 万」不符；近期几乎全是事件市场、约 97% 市场只交易一边、买入价中位约 0.055，是低价方向性交易；学生故事无账户 | [planktonXD 学生价差故事](2026/linda-polymarket-planktonxd-student-ai-spread-story/README.md) |
+| 2026-12-16 | linda 转发 Principia_X 四页 Meme 币设置指南：筛选参数、10 项买入前检查和分批卖出按钮具体可复核；没有收益统计，滑点设 100%；是排雷与纪律清单，不是已验证方法 | [Meme 币设置指南](2026/linda-principia-meme-settings-guide/README.md) |
+| 2026-12-16 | linda「追踪聪明钱，行情启动前埋伏」：跟单步骤可操作化，「胜率接近 90%」未核验，无地址样本；有延迟、操纵和幸存者偏差风险 | [聪明钱跟单思路](2026/linda-meme-smart-money-wallet-tracking/README.md) |
+| 2026-12-16 | ZeYanHG 护城河体检：毛利率连续两季趋势下滑、核心客群份额被抢，破一条即止损；区分周期回调与永久衰退有风险管理价值，阈值无回测、数据滞后 | [价值投资护城河体检](2026/zeyanhg-value-investing-moat-checkup/README.md) |
+| 2026-12-16 | ZeYanHG 周期积累资产：危机后适度杠杆抄底、繁荣期降负债；作者列出杠杆三前提，并给出定投标普 500 替代方案；底部无法事先确定，「千万资产」无测算 | [周期危机与杠杆配置](2026/zeyanhg-kondratiev-crisis-leverage-cycle/README.md) |
+| 2026-12-16 | mm_options 用 Thinking in Bets 讲复盘：决策质量与单次结果分开，卖虚值期权连收权利金不等于方法好；交易纪律方法，不是收益策略 | [决策质量与结果分离](2026/mmoptions-thinking-in-bets-decision-quality/README.md) |
+| 2026-12-16 | RachidSettas 抄底心理：先留两年生活费、用闲钱分批买比特币、英伟达、谷歌、微软；现金缓冲与分批是常见纪律，无分批比例或退出规则，价格未核对 | [现金缓冲与分批买入](2026/rachidsettas-dip-reluctance-cash-buffer-staged-buy/README.md) |
+| 2026-12-16 | yijiangren 设计 ANT 与 QQQ 涨跌幅对比竞猜题：认为 18 日纳指 100 调仓后 ANT 利好落地、下旬可能回调；事件驱动相对表现假设，无数据或规则，属积分竞猜 | [ANT 与 QQQ 相对表现题目](2026/yijiangren-ant-qqq-relative-rebalance/README.md) |
 | 2026-12-16 | ZeYanHG「大宗过桥套利」：大股东大宗减持的受让方六个月内不得减持，帖中「三到五个交易日砸盘、无风险差价」与减持办法第十四条冲突；三条信号未经检验 | [大宗过桥与受让方限制](2026/zeyanhg-block-trade-bridge-dump-filter/README.md) |
 | 2026-12-16 | ZeYanHG 雪球结构化产品风险拆解：收益封顶、敲入后承担指数下跌的不对称成立；「半年亏四成」「3%–4% 费用」无产品可核；敲入本身不等于立刻亏损 | [雪球结构化产品风险](2026/zeyanhg-snowball-structured-product-short-volatility/README.md) |
 | 2026-12-16 | 更新：同一作者长文《贴水越深，越不能碰》把 IM 吃贴水定义为收取风险保费，列出贴水走阔、牛市滚仓成本、安全垫错觉、杠杆强平、分红贴水五个坑与三个前提；数字为作者陈述，原结论不变 | [Sober：IM 滚贴水（更新）](2026/soberoption-im-discount-roll-collar/README.md) |
@@ -390,6 +399,15 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 短周期预测市场双边买入与仓位管理；不是锁定套利 | Polymarket BTC 5 分钟涨跌盘 | 收益量级接近；两边数量多不相等；有下降日 | [EZTRADNL1 双边买入](2026/linda-polymarket-eztradnl1-btc5m-both-sides/README.md) |
+| 事件市场低价方向性交易；被宣传为跨市场价差 | Polymarket 政治、体育、娱乐等事件市场 | 笔数与盈利口径不符；近期单边低价买卖 | [planktonXD 学生价差故事](2026/linda-polymarket-planktonxd-student-ai-spread-story/README.md) |
+| Meme 币风险过滤与分批卖出清单；不是套利 | 链上 Meme 币，GMGN、Axiom、DexScreener | 参数可复核；无收益统计 | [Meme 币设置指南](2026/linda-principia-meme-settings-guide/README.md) |
+| 链上聪明钱跟单与筛选；方向性短线，不是套利 | 链上 Meme 币 | 无地址样本或回测；胜率未核验 | [聪明钱跟单思路](2026/linda-meme-smart-money-wallet-tracking/README.md) |
+| 个股持仓复核与止损纪律；不是套利 | 长期下跌的昔日龙头个股 | 逻辑可讨论；阈值无检验 | [价值投资护城河体检](2026/zeyanhg-value-investing-moat-checkup/README.md) |
+| 宏观周期配置与逆向买入框架；不是套利 | 危机前后核心资产、标普 500 指数基金 | 经验框架；无测算 | [周期危机与杠杆配置](2026/zeyanhg-kondratiev-crisis-leverage-cycle/README.md) |
+| 风险管理与交易心理方法；不是交易信号 | 期权交易复盘，以卖虚值期权为例 | 方法论讨论；书中观点未对照原文 | [决策质量与结果分离](2026/mmoptions-thinking-in-bets-decision-quality/README.md) |
+| 长期配置中的现金缓冲与分批买入纪律；不是套利 | 比特币、英伟达、谷歌、微软 | 观点讨论；规则不完整 | [现金缓冲与分批买入](2026/rachidsettas-dip-reluctance-cash-buffer-staged-buy/README.md) |
+| 事件驱动相对表现判断；不是套利 | ANT 与 QQQ | 只有作者判断；事后可检验 | [ANT 与 QQQ 相对表现题目](2026/yijiangren-ant-qqq-relative-rebalance/README.md) |
 | 金融投研工具与 AI 辅助信号流程；不是套利，也不是已验证的方向性系统 | TradingView 上的加密、股票、外汇、期货 | 仓库与规则可核对；无回测或实盘成绩 | [Astra TradingView 指标](2026/waveking-allencake-astra-tradingview-indicator/README.md) |
 | 长期储蓄、指数化投资与财务自由规划；不是套利，也不是择时方法 | 日本个人的长期资产积累、NISA 指数基金与无风险资产 | 关键资产数字可对原博客；储蓄与利润拆分未核 | [日本 FIRE 博主的指数积累路线](2026/charles77xixi-kim-japan-fire-index-route/README.md) |
 | 金融投研工具与模型验收流程；不是套利，也不是交易策略 | 用大模型做金融研究与量化信号研究 | 机构公开数字多可对；衡量研究效率与准确率；无收益证据 | [五家基金的 AI 模型验收方法](2026/waveking-five-funds-ai-model-validation/README.md) |
