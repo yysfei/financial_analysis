@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-16 | 更新：linda 称 Grok Bot 在 FOMO 上用 42 美元一夜赚到 1,667 美元房租；无账户或成交记录，帖子自称特例不可复刻，结论不变 | [Grok Bot 盈利故事（更新）](2026/linda-grokbot-two-unverified-pnl-stories/README.md) |
 | 2026-12-15 | chenke 所称纽约议会预测市场报告：5,250 万、3.4 亿、890 万可对报道，但对象是 Kalshi 而非 Polymarket | [纽约议会预测市场盈亏与平台归属](2026/chenke-nyc-council-kalshi-losses-labeled-polymarket/README.md) |
 | 2026-12-15 | 更新：linda 再发「7 小时 126.9U→9358.1U」与「8 智能体 141→13962」，附短视频与 GMGN 链接，无钱包；结论不变：不是已验证系统 | [linda Grok Bot 盈利故事（更新）](2026/linda-grokbot-two-unverified-pnl-stories/README.md) |
 | 2026-12-13 | 美国银行资本新规 12 月 10 日已由美联储、FDIC、OCC 敲定，2028 年 1 月 1 日生效；事实清单累计 CET1 合计降幅 4.1%、5.2%、7.9%，「1742 页」可对；「小型银行最高下降 7.9%」的「最高」无依据。已敲定但未生效，仍是宏观叙事，不是可执行的银行股策略 | [美国银行资本新规：12 月 10 日已敲定，2028 年 1 月 1 日生效（更新）](2026/oragnes-basel-gsib-genius-liquidity/README.md) |

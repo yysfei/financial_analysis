@@ -10,6 +10,10 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-16 | 更新：linda 把 shy-blue-rock 改写成「深圳外卖骑手靠配送热力图做预测市场，月入一万多美元」；近期成交几乎全是 BTC 涨跌盘，30 天已实现约 +180 美元，故事与数据不符，原结论不变 | [shy-blue-rock 外卖骑手故事（更新）](2026/linda-polymarket-shy-blue-rock-retro-ladder/README.md) |
+| 2026-12-16 | linda 称匿名机器人拆分后双边卖出、一轮赚 466 美元、30 天 24,505 美元：钱包 0x5916ce25…2a0b 最大单笔盈利 466.93 可对，30 天已实现约 +24,235；近期为 SPLIT 后分批卖出两边，覆盖多种币和周期，约三成市场为负，是库存管理式交易，不是锁定套利 | [0x5916 拆分后双边卖出](2026/linda-polymarket-0x5916-split-sell-both-sides/README.md) |
+| 2026-12-16 | mash3ry 与 linda 称 Polymarket 账户零交易被动赚 5 万美元：rjfgugh 确实 0 成交、yield_income 约 50,623；但 2026-07-18 拆分 3,689,354 美元并同时持有 JD Vance 2028 的 Yes 与 No，近期日收益 505.39 美元约合 5.0% 年化，是大额资金的平台持仓奖励 | [rjfgugh 零交易持仓奖励](2026/polymarket-rjfgugh-zero-trade-yield/README.md) |
+| 2026-12-16 | mash3ry 称 technician2 做串关对手盘每月稳赚 62,000 美元：近期成交全部是买入串关 No，组合已实现约 48.2 万美元；但近一月排行榜约 122,258，近 7 天约 +11,348，11 月回撤约 61.4 万美元，不是稳赚，也不是套利 | [technician2 串关对手盘](2026/mash3ry-polymarket-technician2-parlay-counterparty/README.md) |
 | 2026-12-16 | z007「散户靠期货吃贴水赚 400 万、差点杠杆爆仓」：截图是 200 万本金重仓做多贴水股指期货、2024 年换 IM 后取钱遇跌、卖车卖房补保证金的个人故事；400 万未在截图可见部分出现，无账户可核；风险案例，不是稳定收益 | [期货吃贴水与杠杆追加保证金](2026/z007-retail-index-futures-discount-leverage-margin-call/README.md) |
 | 2026-12-16 | irongiant「Grok Bot 1 万美元模拟账户变成 10,387」：四个仓库星标大致相符；示例代码 KELP、ACME、NOVA 行情接口查不到；所链「指南」是通用效率 Bot 文章；模拟盘成绩无记录 | [五仓库十代理模拟账户宣传](2026/irongiant-grok-bot-five-repo-ten-agent-paper-account/README.md) |
 | 2026-12-15 | linda「决策树量化 144 天 19.2 万美金」：FairValueMachine trade_pnl 194,849 接近，扣费后市场盈亏约 84,183、费用约 110,724；最近成交多为两边买入且数量不等；决策树规则未公开 | [FairValueMachine 决策树宣传](2026/linda-polymarket-fairvaluemachine-decision-tree/README.md) |
