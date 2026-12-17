@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-17 | StAlpha 新的半导体广度指标第四版：弱势环境下 22 次反弹信号后 5–30 日平均收益仅 −0.3% 至 3.3%（作者自述），反弹信号出现但趋势反转未确认；更新原 SOX 广度报告 | [SOX 广度指标更新](reports/investment/2026/stalpha-sox-breadth-extremes/README.md) |
+| 2026-12-17 | linda「9000 到 29000，14 天没停」：公平价对比订单簿、蒙特卡洛退出、四分之一凯利与 4–6 秒延迟窗口；框架可讨论，但无账户、市场不明，成绩自述，跟帖为工具推荐 | [公平价与延迟窗口框架](reports/investment/2026/linda-fair-value-latency-window-kelly/README.md) |
+| 2026-12-17 | linda「乐高升旗信号盒」：rename 交易次数与帖子基本一致，trade_pnl 约 39.1 万接近 39.6 万；扣费后约 26.0 万，样本多为加密涨跌盘单边买入，4 月中旬后无变化，不是已证实的套利 | [rename 乐高升旗核验](reports/investment/2026/linda-polymarket-rename-lego-flag-btc5m/README.md) |
+| 2026-12-17 | mash3ry「16 岁堂弟大户跟单机器人」：链接钱包 432614799197 全期约 452.6 万、trades 4,549 数字接近；该钱包曾被另一则故事引用，4 月后无变化，体育盘单边买入，跟单逻辑无法证明 | [少年大户跟单故事核验](reports/investment/2026/mash3ry-polymarket-teen-wallet-consensus-copy/README.md) |
 | 2026-12-17 | ZeYanHG「VIP 通道排板诱多」与三条规避规则：封单可撤的风险提醒成立，故事细节未核实，规则无数据支持；风险过滤，不是盈利方法 | [涨停排板诱多风险清单](reports/investment/2026/zeyanhg-limit-up-queue-spoofing-risk-filter/README.md) |
 | 2026-12-17 | mash3ry 称 BreakTheBank 专押冷门、UFC 335 赚 25.6 万美元：三笔可逐笔对上，全期约 712 万；近一周为单边体育方向性买入，近 30 天约 −163 万，最大回撤约 800 万，做市说法无法确认 | [BreakTheBank 体育方向性核验](reports/investment/2026/mash3ry-polymarket-breakthebank-sports-directional/README.md) |
 | 2026-12-17 | linda「认准一个方向，一个月赚 51,318 美元」：yonips 的 128 个市场、最大单笔 21,618 美元和 50K 档可对上；押注比特币下跌的方向性交易，35K、40K 档未结算 | [yonips 比特币下跌档方向押注](reports/investment/2026/linda-polymarket-yonips-btc-dip-ladder/README.md) |
