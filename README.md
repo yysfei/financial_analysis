@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-17 | ZeYanHG「VIP 通道排板诱多」与三条规避规则：封单可撤的风险提醒成立，故事细节未核实，规则无数据支持；风险过滤，不是盈利方法 | [涨停排板诱多风险清单](reports/investment/2026/zeyanhg-limit-up-queue-spoofing-risk-filter/README.md) |
+| 2026-12-17 | mash3ry 称 BreakTheBank 专押冷门、UFC 335 赚 25.6 万美元：三笔可逐笔对上，全期约 712 万；近一周为单边体育方向性买入，近 30 天约 −163 万，最大回撤约 800 万，做市说法无法确认 | [BreakTheBank 体育方向性核验](reports/investment/2026/mash3ry-polymarket-breakthebank-sports-directional/README.md) |
+| 2026-12-17 | linda「认准一个方向，一个月赚 51,318 美元」：yonips 的 128 个市场、最大单笔 21,618 美元和 50K 档可对上；押注比特币下跌的方向性交易，35K、40K 档未结算 | [yonips 比特币下跌档方向押注](reports/investment/2026/linda-polymarket-yonips-btc-dip-ladder/README.md) |
+| 2026-12-17 | linda「大学生钱包藏着 229 万美元」：链接账户 gatorr 全期约 113 万，交易集中在 5–6 月体育单边买入且多在 0.5 以上，8 月后无交易，「专挑冷门」不符 | [gatorr 大学生体育故事核验](reports/investment/2026/linda-polymarket-gatorr-sports-student-story/README.md) |
 | 2026-12-17 | 新书签：laochenusa 译 @MikeTheTrader 卖权利金 21 条规则：波动率风险溢价、期望值胜于胜率、按最大亏损定仓位、胜率置信区间；框架与算术自洽，是期权卖方风险管理教育，不是已验证的稳定收入 | [卖权利金 21 条规则](reports/investment/2026/laochenusa-mikethetrader-short-premium-income-rules/README.md) |
 | 2026-12-17 | Amy6Tina 转述 90 后老板先用约 25% 买 20 年期实体美债并持有到期：不必在波动中做决定的结构逻辑成立，「不受久期影响」不成立；5.33% 与案例未独立核验 | [20 年期美债持有到期配置](reports/investment/2026/amy6tina-20y-treasury-hold-to-maturity-allocation/README.md) |
 | 2026-12-17 | 新书签：WeBTC_ETH 开源多交易所永续基础设施 Aleph-TX，行情有效性、订单恢复与回放取舍具体；是执行与研究工具，不提供盈利策略 | [Aleph-TX 交易基础设施](reports/investment/2026/webtc-aleph-tx-perp-trading-infrastructure/README.md) |
