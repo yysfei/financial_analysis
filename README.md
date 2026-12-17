@@ -9,6 +9,17 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-17 | 新书签：laochenusa 译 @MikeTheTrader 卖权利金 21 条规则：波动率风险溢价、期望值胜于胜率、按最大亏损定仓位、胜率置信区间；框架与算术自洽，是期权卖方风险管理教育，不是已验证的稳定收入 | [卖权利金 21 条规则](reports/investment/2026/laochenusa-mikethetrader-short-premium-income-rules/README.md) |
+| 2026-12-17 | Amy6Tina 转述 90 后老板先用约 25% 买 20 年期实体美债并持有到期：不必在波动中做决定的结构逻辑成立，「不受久期影响」不成立；5.33% 与案例未独立核验 | [20 年期美债持有到期配置](reports/investment/2026/amy6tina-20y-treasury-hold-to-maturity-allocation/README.md) |
+| 2026-12-17 | 新书签：WeBTC_ETH 开源多交易所永续基础设施 Aleph-TX，行情有效性、订单恢复与回放取舍具体；是执行与研究工具，不提供盈利策略 | [Aleph-TX 交易基础设施](reports/investment/2026/webtc-aleph-tx-perp-trading-infrastructure/README.md) |
+| 2026-12-17 | 新书签引用 ruleaker「正确的交易之路」：以连续信息与长期正期望解释盈利，主张规则化与回测；方法论观点，无具体策略或数据 | [正期望与规则化交易观点](reports/investment/2026/ruleaker-positive-expectation-trading-discipline/README.md) |
+| 2026-12-17 | 新书签：alin_alphapilot 免费金融数据的问题清单，财报日期未对齐公告日、未复权等会影响回测；投研数据质量提醒，不是盈利策略 | [免费金融数据质量](reports/investment/2026/alin-alphapilot-free-market-data-quality/README.md) |
+| 2026-12-17 | linda 称 VirIntrepidus 157 次预测赚 81.6 万美元、押热门球队：全期约 75.8 万美元量级接近，但近 30 天约 −10.2 万、近 1 天约 −66.1 万美元，不是稳定优势 | [VirIntrepidus 押热门核验](reports/investment/2026/linda-polymarket-virintrepidus-favorite-sports/README.md) |
+| 2026-12-17 | mash3ry「前 Citadel 交易员 MiroFish 在 Polymarket 赚 43 万美元」：无可解析钱包；同名公开账户全期约 −19 美元，故事无法核验 | [MiroFish 43 万美元故事](reports/investment/2026/mash3ry-mirofish-citadel-polymarket-story/README.md) |
+| 2026-12-17 | ZeYanHG「强势股末期补跌」作为阶段性底部信号：机制有一定逻辑，但定义与「三到五个交易日见底」无数据回测，待验证 | [强势股末期补跌信号](reports/investment/2026/zeyanhg-strong-stock-late-selloff-bottom-signal/README.md) |
+| 2026-12-17 | RachidSettas 澳元高息存款与汇率下跌：外币利息可能被汇率跌幅吞掉的逻辑成立；宏观数字未核，无可执行规则 | [澳元存款与汇率风险](reports/investment/2026/rachidsettas-aud-deposit-rate-fx-risk/README.md) |
+| 2026-12-17 | linda 转述八个 Agent 的 Meme 币风控流程：规则可讨论，「84 笔 59 盈」为自述，链接含推荐，无钱包记录 | [八 Agent Meme 风控](reports/investment/2026/linda-grokbot-eight-agent-meme-risk-filter/README.md) |
+| 2026-12-17 | 更新：linda 把 gabagool22 写成「2 美元小芯片拿下 452 万美金」；排行榜全期约 81.3 万美元，与 452.6 万不符，持仓为加密短时涨跌盘，新故事不成立 | [gabagool22 小芯片故事（更新）](reports/research/2026/linda-gabagool22-12yo-arb-story/README.md) |
 | 2026-12-17 | Jonylin007 讲波动集聚后做多波动率：隐含波动率与价格震荡的区别、VIX 期货升水展期损耗、theta 与事件后波动率塌陷等提醒属于期权常识；无合约、数据或回测，作者自己写「短期预测性的投资不推荐」 | [做多波动率的成本与风险](reports/investment/2026/jonylin-long-volatility-clustering-costs/README.md) |
 | 2026-12-17 | 更新：yijiangren 称等 ANT 在 18 号附近回抽，若回抽后仍能到 130 以上准备加仓；由前一日「下旬可能回调」转为等回调试多，无仓位、止损或现价 | [ANT 与 QQQ 相对表现题目（更新）](reports/investment/2026/yijiangren-ant-qqq-relative-rebalance/README.md) |
 | 2026-12-17 | irongiant「Grok Bot 在 Hyperliquid 永续做市 14.5 小时，1,000 → 1,041.37 美元」：Avellaneda–Stoikov 库存偏移与风控规则的示例数字大都能复算；成绩无账户可核，使用杠杆，「每单先经 Ask」与低延迟做市冲突 | [Hyperliquid 永续做市台](reports/investment/2026/irongiant-hyperliquid-perp-market-making-desk/README.md) |
