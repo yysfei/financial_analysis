@@ -9,6 +9,11 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-18 | Amy6Tina（期权坤哥）YouTube「Put Credit Spread 全拆解」：卖出看跌价差是风险有上限的卖方结构；视频因 YouTube 登录验证未能观看，作者规则与「12 年」成绩无法核验，待验证，不能视为稳定收入 | [Put Credit Spread 视频](reports/investment/2026/amy6tina-put-credit-spread-video/README.md) |
+| 2026-12-18 | willyang 美光财报后首日追入、随后 20 个交易日未回本：两次数字用日线复算完全吻合（−24.11%、−14.86%），但只有两次样本，不能推广为规律 | [美光财报后回落核验](reports/investment/2026/willyang-micron-post-earnings-fade/README.md) |
+| 2026-12-18 | ZeYanHG「融资盘强平踩踏」：融资余额占流通市值超 8% 且大股东质押率超 50% 就排除；强平机制成立，阈值无依据，待验证的风险清单 | [融资强平与质押过滤](reports/investment/2026/zeyanhg-margin-liquidation-pledge-filter/README.md) |
+| 2026-12-18 | ZeYanHG「买强不买弱」：板块退潮时跟风补涨股流动性更差的逻辑说得通，但无数据，「买龙头」「十日线回踩」也是未验证的方向性交易 | [龙头与补涨股取舍](reports/investment/2026/zeyanhg-leader-not-laggard-sector-rotation/README.md) |
+| 2026-12-18 | yijiangren 定投苹果与比特币对比：84 期模拟苹果 +108.1%、比特币 +49.6%，粗略复算量级接近、比特币口径有差异；长期定投思路合理，文末为 rToken 推广 | [定投苹果与比特币对比](reports/investment/2026/yijiangren-dca-apple-vs-btc-rtoken/README.md) |
 | 2026-12-17 | StAlpha 新的半导体广度指标第四版：弱势环境下 22 次反弹信号后 5–30 日平均收益仅 −0.3% 至 3.3%（作者自述），反弹信号出现但趋势反转未确认；更新原 SOX 广度报告 | [SOX 广度指标更新](reports/investment/2026/stalpha-sox-breadth-extremes/README.md) |
 | 2026-12-17 | linda「9000 到 29000，14 天没停」：公平价对比订单簿、蒙特卡洛退出、四分之一凯利与 4–6 秒延迟窗口；框架可讨论，但无账户、市场不明，成绩自述，跟帖为工具推荐 | [公平价与延迟窗口框架](reports/investment/2026/linda-fair-value-latency-window-kelly/README.md) |
 | 2026-12-17 | linda「乐高升旗信号盒」：rename 交易次数与帖子基本一致，trade_pnl 约 39.1 万接近 39.6 万；扣费后约 26.0 万，样本多为加密涨跌盘单边买入，4 月中旬后无变化，不是已证实的套利 | [rename 乐高升旗核验](reports/investment/2026/linda-polymarket-rename-lego-flag-btc5m/README.md) |
