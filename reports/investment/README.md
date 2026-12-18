@@ -10,6 +10,11 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-19 | 0xmason 介绍 USDT → Backpack → SGOV → 免费整股转仓至 IBKR 免港卡路径：官方文档仍注明暂不支持转出，社区实操需改走 DTC Basic FOP（RQD Clearing #4305）且尚无到账实证，存在券商 AML/资金来源合规风险 | [Backpack 买 SGOV 免费整股转仓 IBKR 资金路径核验](2026/oxmason-backpack-sgov-ibkr-transfer/README.md) |
+| 2026-12-19 | linda6248130564 拆解 Polymarket 账号 notprofitabl（“不赚钱”）一周亏掉 144 万美元：Bitcoin.com News 核验属实（$45k No 归零 -$118.3 万 + $40k No 16¢ 恐慌割肉 -$25.7 万），暴露触碰式障碍合约极端负偏态与同向重仓风险 | [Polymarket 账号 notprofitabl 押注 BTC 不破 4.5 万一周亏 144 万核验](2026/linda-polymarket-notprofitabl-btc-45k-loss/README.md) |
+| 2026-12-19 | StAlphaResearch 迭代 SOXX Indicator V4.9（CT2 信号与日内版）：26 年仅 N=7 样本（5/7 胜率，95% 置信区间 29%–96%）不具统计显著性，且历史 2 次失败全在美联储加息周期，与当前 2026-12 加息环境直接冲突 | [StAlphaResearch SOXX Indicator V4.9（CT2 信号与日内预警）核验](2026/stalpha-soxx-v49-ct2-indicator/README.md) |
+| 2026-12-19 | Jonylin007 / ZeYanHG / Vincent42 讨论创纪录 7.6 万亿美元三巫日与做市商 Gamma 挤压/机械资金流：花旗与彭博 7.6 万亿口径属实，属短期微结构波动与执行风控框架，非单边方向信号 | [2026-12-18 创纪录 7.6 万亿美元三巫日与做市商 Gamma 挤压机制](2026/jonylin-zeyanhg-triple-witching-7t6-gamma-flow/README.md) |
+| 2026-12-19 | RachidSettas 复盘 2026-12 全球央行同步加息与美股反涨（“买预期、卖事实”）：美欧日加息事实属实，但 CNBC/Reuters/FXEmpire 显示科技股反弹隔夜已回吐，切忌将空头回补误读为无视高利率 | [2026-12 全球央行同步加息与“买预期、卖事实”事件驱动复盘](2026/rachidsettas-global-rate-hike-sell-the-fact/README.md) |
 | 2026-12-18 | 新书签：onway37 拆解清华开源 K 线大模型 Kronos（AAAI 2026）：93% 实为 RankIC 相对提升（非收益率），官方 README 实证最强 499.2M 模型未开源且明言非生产级量化系统，仅宜作研究/概率辅助工具 | [清华开源 K 线大模型 Kronos 93% 预测提升核验](2026/onway37-kronos-kline-foundation-model/README.md) |
 | 2026-12-18 | 新书签：alin_alphapilot 海龟策略单 BTC（179.2%）扩至 Top 20 币（430.6%）：扩大独立广度与同向 6 份仓位上限逻辑扎实，但单 BTC 资金费拖累达 56.2% 且等回撤加仓后单 BTC（465%）反胜；含 AlphaPilot 平台引流与付费墙利益冲突 | [海龟策略单 BTC 扩至 Top 20 币（IC 与广度 Breadth）](2026/alin-alphapilot-turtle-breadth-btc-vs-top20/README.md) |
 | 2026-12-18 | linda6248130564 介绍 Polymarket 钱包 0xb901（Weatherstappen）抢机场 METAR 更新空档买气温 No：API v2 实测全期 +$5.38 万与整点 :20/:51 成交模式属实，但净盈亏/成交量仅 1.87%、容量小且具极端负偏态；含返佣利益冲突 | [Polymarket 钱包 0xb901（Weatherstappen）METAR 气象延迟抢单核验](2026/linda-polymarket-0xb901-metar-no-latency/README.md) |
