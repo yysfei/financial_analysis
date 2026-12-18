@@ -9,6 +9,15 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-18 | Polymarket 未上市公司估值永续合约（OpenAI/Databricks 等）：已核验官方文档，不给真实股权与配售权；OpenAI 锚定 Binance 预言机（最高 10x），Databricks 等为内部订单簿 EMA 定价（3x 隔离、小时费率上限 ±4%/hr），属高杠杆叙事博弈，附返佣引流 | [Polymarket 未上市公司估值永续合约](reports/investment/2026/linda-polymarket-pre-ipo-perps/README.md) |
+| 2026-12-18 | 盈透 IBKR 正式上线美股 7×24 交易（含周末 Bruce Markets ATS）：已核验 2026-12-17 官方新闻稿，覆盖近 1.3 万只美股/ETF，非美股常规盘仅限限价单；可做周末宏观事件即时对冲，但流动性极薄、点差宽且与周一开盘价可能显著背离 | [盈透 IBKR 美股 7×24 周末交易制度](reports/investment/2026/innomad-ibkr-24-7-bruce-ats/README.md) |
+| 2026-12-18 | HenryinvestX 交易所股票（NDAQ/HKEX/JPX）vs 宽基指数：Yahoo 10 年复权实测显示 NDAQ 确与 QQQ 收益相近且 2022 更抗跌（−11.2% vs −32.6%）；但港交所 0388.HK 最大回撤 −56.5%、JPX 回撤 −31.8% 均不弱于或大于大盘，不能泛化为熊市避风港 | [交易所上市公司股票 vs 宽基指数配置](reports/investment/2026/henryinvest-exchange-stocks-vs-indices/README.md) |
+| 2026-12-18 | mash3ry 介绍 Polymarket 大户 Robloxlegend2008：API v2 实盘核验近 7 日总榜 #1（+$216 万）、近 30 日 +$295 万（体育 +$383 万、非体育亏约 $88 万）；近期 50 笔全为单边体育 BUY，单场浮亏可达 3 万美元，属大资金高波动方向性交易，不可作为低风险跟单 | [Polymarket 体育大户 Robloxlegend2008 核验](reports/investment/2026/mash3ry-polymarket-robloxlegend2008-sports/README.md) |
+| 2026-12-18 | mash3ry 介绍 Polymarket CS2 玩家 @jup11（称 5 周 122 场赚 14.96 万美元）：账面成绩未在 API v2 排行榜独立核验，附返佣链接；主打单图/让分/总回合细分盘口虽具信息效率差异逻辑，但 5 周小样本与薄流动性风险极高，待验证 | [Polymarket CS2 细分盘口 @jup11 核验](reports/investment/2026/mash3ry-polymarket-jup11-cs2-submarkets/README.md) |
+| 2026-12-18 | ZeYanHG「假北向通道套利」防诱多过滤：警惕小盘概念股「外资席位大买 + 游资/拉萨席位出货 + 次日高开砸盘」有一定经验参考，但证监会 2022–2023 年已清理内地投资者假外资通道、2024 年已停发北向实时买卖额，原帖机制描述已部分过时且无实证 | [A 股假北向通道与龙虎榜防诱多过滤](reports/investment/2026/zeyanhg-fake-northbound-lhb-filter/README.md) |
+| 2026-12-18 | ZeYanHG 拆解香港分红储蓄保单：早期退保高佣金沉没致现金价值远低于本金、6%+ 预期复利高度依赖非保证分红与实现率波动、锁定周期 15 年以上；定位为高净值长期传承/隔离工具，不适合中短期现金理财 | [香港分红储蓄保单现金价值与风险拆解](reports/investment/2026/zeyanhg-hk-savings-insurance-risks/README.md) |
+| 2026-12-18 | Jonylin007「美股大涨买亚太开盘竞价」分析：正确界定该做法不是无风险套利（隔夜期货/ADR 已提前定价，易高开兑现）；将其降级为「顺势多头加分项 / 空头预警否决因子」逻辑合理，但缺乏具体标的、阈值与回测验证 | [美股大涨后亚太开盘情绪因子框架](reports/investment/2026/jonylin-us-rally-apac-open-sentiment-factor/README.md) |
+| 2026-12-18 | Amy6Tina（Sober 老师）回调超 10% 防御轮动纪律：反对在策略切入黄金/现金/XLU 后凭感觉换仓 QLD/SVXY/SVIX 抄底，避开杠杆与做空波动率尾部风险的纪律成立；但原帖未公开防御切换规则与历史净值，策略本身超额收益待验证 | [回调 10% 防御轮动与禁止主观抄底杠杆 ETF](reports/investment/2026/amy6tina-drawdown-defensive-rotation-vs-leveraged-dip/README.md) |
 | 2026-12-18 | Amy6Tina（期权坤哥）YouTube「Put Credit Spread 全拆解」：卖出看跌价差是风险有上限的卖方结构；视频因 YouTube 登录验证未能观看，作者规则与「12 年」成绩无法核验，待验证，不能视为稳定收入 | [Put Credit Spread 视频](reports/investment/2026/amy6tina-put-credit-spread-video/README.md) |
 | 2026-12-18 | willyang 美光财报后首日追入、随后 20 个交易日未回本：两次数字用日线复算完全吻合（−24.11%、−14.86%），但只有两次样本，不能推广为规律 | [美光财报后回落核验](reports/investment/2026/willyang-micron-post-earnings-fade/README.md) |
 | 2026-12-18 | ZeYanHG「融资盘强平踩踏」：融资余额占流通市值超 8% 且大股东质押率超 50% 就排除；强平机制成立，阈值无依据，待验证的风险清单 | [融资强平与质押过滤](reports/investment/2026/zeyanhg-margin-liquidation-pledge-filter/README.md) |
