@@ -10,6 +10,14 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-18 | Amy6Tina（期权坤哥 SOBER）《卖权的五个谎言》：对高胜率卖方尾部/Gamma/Vega/T 型报价表流动性挤兑的拆解扎实；「三条件证伪」入场框架缺乏量化定义与回测，且含付费带盘/学员引流利益冲突，仅适合作为风控排查清单 | [期权卖方五个谎言与三条件证伪框架](2026/amy6tina-option-selling-five-lies-falsification/README.md) |
+| 2026-12-18 | 新书签：kewangx 推荐 spicyofc《Profitable Trading: reverse engineered》五阶段瓶颈路线图：将交易研发拆解为期望值→简单规则→一致执行→数据迭代飞轮，有助于消除主观噪音，但不含具体 Alpha 且原长文正文与实盘未核验 | [交易盈利五阶段逆向瓶颈路线图](2026/kewangx-spicyofc-five-stage-trading-bottleneck/README.md) |
+| 2026-12-18 | mash3ry 称 Polymarket 钱包 0xae3638「67 天赚 98.4 万、专啃 70–99 美分热门」：API v2 核验全期 +$98.19 万、成交 $4,958 万（净利率仅 1.98%）且停更约 17.5 个月；但前 200 笔盈利单中 81% 利润来自均价 <0.70 仓位，「专啃热门」叙述明显失真（含返佣） | [Polymarket 0xae3638 NBA 体育钱包核验](2026/mash3ry-polymarket-ae3638-nba-favorites/README.md) |
+| 2026-12-18 | mash3ry 提示 Polymarket Luigi Mangione 联邦量刑盘「边界归高档」规则：Gamma API 100% 核实精确判 40 年整将结算至 40–55 年档（57.5¢ 25–40 年档将归零）；属高价值合约规则审计案例，但盘口仅 $15.2 万且属高波动司法博弈，非无风险套利 | [Polymarket 量刑盘边界结算规则核验](2026/mash3ry-polymarket-mangione-boundary-rule/README.md) |
+| 2026-12-18 | （更新）linda 补充 VirIntrepidus NFL 钢人 vs 美洲虎四档小分阶梯：API v2 逐笔核实 30.5/36.5/38.5/40.5 Under 均价与 +$44.92 万盈利，且账户 30 天 PnL 由 −$10.2 万剧烈反转为 +$100.3 万（周榜 #6）；38.5→40.5 多付 7.75¢ 仅保 39/40 两分，高方差方向博弈本质未变（含返佣） | [VirIntrepidus 押热门与四档小分阶梯核验](2026/linda-polymarket-virintrepidus-favorite-sports/README.md) |
+| 2026-12-18 | z0072024 借中信证券「国家队 7,490 亿元救市转向中小盘与成长 ETF」推演炒微盘股：彭博 12-18 确有相关研报报道，但 ETF 资金按权重流入指数成分股而非微盘「小垃圾」，且维稳属逆周期托底，不宜据此重仓追高微盘题材股 | [国家队救市转向中小盘成长 ETF 分析](2026/z0072024-national-team-smallcap-etf-shift/README.md) |
+| 2026-12-18 | BiteyeCN 梳理链上 TCG 卡牌抽卡「卖铲子」基础设施（Collector Crypt / Renaiss 等）：Coinbase 12-16 上线 Collect 及前 10 月 23.2 亿美元交易额已获媒体核实，但四大供应商缺公开高流动性标的，且面临循环回购虚高流水与博彩监管红线 | [链上 TCG 卡牌 RWA 基础设施赛道评估](2026/biteyecn-onchain-tcg-rwa-infrastructure/README.md) |
+| 2026-12-18 | RachidSettas 解读日本央行 12-18 加息至 1.5%（31 年新高）与美欧日同步紧缩：三大央行加息事实获权威媒体核实，高利率下「重自由现金流质量资产、避无现金流叙事股/山寨币」的配置逻辑成立，但帖文无定量建仓与再平衡规则 | [日本央行加息至 1.5% 与全球紧缩配置框架](2026/rachidsettas-boj-150bps-global-tightening-cashflow/README.md) |
 | 2026-12-18 | Polymarket 未上市公司估值永续合约（OpenAI/Databricks 等）：已核验官方文档，不给真实股权与配售权；OpenAI 锚定 Binance 预言机（最高 10x），Databricks 等为内部订单簿 EMA 定价（3x 隔离、小时费率上限 ±4%/hr），属高杠杆叙事博弈，附返佣引流 | [Polymarket 未上市公司估值永续合约](2026/linda-polymarket-pre-ipo-perps/README.md) |
 | 2026-12-18 | 盈透 IBKR 正式上线美股 7×24 交易（含周末 Bruce Markets ATS）：已核验 2026-12-17 官方新闻稿，覆盖近 1.3 万只美股/ETF，非美股常规盘仅限限价单；可做周末宏观事件即时对冲，但流动性极薄、点差宽且与周一开盘价可能显著背离 | [盈透 IBKR 美股 7×24 周末交易制度](2026/innomad-ibkr-24-7-bruce-ats/README.md) |
 | 2026-12-18 | HenryinvestX 交易所股票（NDAQ/HKEX/JPX）vs 宽基指数：Yahoo 10 年复权实测显示 NDAQ 确与 QQQ 收益相近且 2022 更抗跌（−11.2% vs −32.6%）；但港交所 0388.HK 最大回撤 −56.5%、JPX 回撤 −31.8% 均不弱于或大于大盘，不能泛化为熊市避风港 | [交易所上市公司股票 vs 宽基指数配置](2026/henryinvest-exchange-stocks-vs-indices/README.md) |
