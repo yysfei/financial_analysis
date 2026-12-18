@@ -10,6 +10,13 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-18 | 新书签：onway37 拆解清华开源 K 线大模型 Kronos（AAAI 2026）：93% 实为 RankIC 相对提升（非收益率），官方 README 实证最强 499.2M 模型未开源且明言非生产级量化系统，仅宜作研究/概率辅助工具 | [清华开源 K 线大模型 Kronos 93% 预测提升核验](2026/onway37-kronos-kline-foundation-model/README.md) |
+| 2026-12-18 | 新书签：alin_alphapilot 海龟策略单 BTC（179.2%）扩至 Top 20 币（430.6%）：扩大独立广度与同向 6 份仓位上限逻辑扎实，但单 BTC 资金费拖累达 56.2% 且等回撤加仓后单 BTC（465%）反胜；含 AlphaPilot 平台引流与付费墙利益冲突 | [海龟策略单 BTC 扩至 Top 20 币（IC 与广度 Breadth）](2026/alin-alphapilot-turtle-breadth-btc-vs-top20/README.md) |
+| 2026-12-18 | linda6248130564 介绍 Polymarket 钱包 0xb901（Weatherstappen）抢机场 METAR 更新空档买气温 No：API v2 实测全期 +$5.38 万与整点 :20/:51 成交模式属实，但净盈亏/成交量仅 1.87%、容量小且具极端负偏态；含返佣利益冲突 | [Polymarket 钱包 0xb901（Weatherstappen）METAR 气象延迟抢单核验](2026/linda-polymarket-0xb901-metar-no-latency/README.md) |
+| 2026-12-18 | linda6248130564 介绍 @henrytheatmophd 用 5 年 ML 气象模型买 1–10¢ 极端天气从 $400 做到 $4.6 万：正偏态尾部错价逻辑可讨论，但未解析到钱包地址、成绩与论文均未独立核验，且多号同模板返佣引流 | [Polymarket 大气科学教授 @henrytheatmophd 1–10 美分极端天气模型核验](2026/linda-polymarket-henrytheatmophd-extreme-weather/README.md) |
+| 2026-12-18 | linda6248130564 介绍 -jb- 尾盘 96–98¢ 扫尾单（称 3 年 7,468 笔 98% 胜率赚 $15.8 万）：未取得钱包地址暂未核验；98.4¢ 进场盈亏比达 1:61.5，属典型极端负偏态与高资金占用，含返佣利益冲突 | [Polymarket 交易者 -jb- 尾盘 96–98¢ 高胜率扫尾单核验](2026/linda-polymarket-jb-near-settlement-tail/README.md) |
+| 2026-12-18 | Vincent42_biu 提示券商停用 miniQMT 与证监会未公开信息征求意见稿：证监会 2026-12-04 公告及 2026 年券商收紧个人 QMT 均属实，A 股个人自动下单面临实质通道与合规约束，建议转向低频/人工确认或合规 API 市场 | [A 股个人量化 miniQMT 停服收紧与证监会未公开信息新规评估](2026/vincent42-miniqmt-shutdown-retail-quant-compliance/README.md) |
+| 2026-12-18 | chenke20266 提示 Aave V3 动用至多 39,639 ETH 清偿 52,964 WETH 坏账（Direct-to-AIP，不卖 AAVE）与 Scroll 投票转型许可制隐私 AI 网：两事均核验属实，Scroll 链上 DeFi 资产须在 2027-01-01 前平仓迁回以太坊主网 | [DeFi 治理双事件：Aave 52,964 WETH 坏账清偿与 Scroll 停止 DeFi 转型](2026/chenke-defi-governance-aave-weth-deficit-scroll-pivot/README.md) |
 | 2026-12-18 | Amy6Tina（期权坤哥 SOBER）《卖权的五个谎言》：对高胜率卖方尾部/Gamma/Vega/T 型报价表流动性挤兑的拆解扎实；「三条件证伪」入场框架缺乏量化定义与回测，且含付费带盘/学员引流利益冲突，仅适合作为风控排查清单 | [期权卖方五个谎言与三条件证伪框架](2026/amy6tina-option-selling-five-lies-falsification/README.md) |
 | 2026-12-18 | 新书签：kewangx 推荐 spicyofc《Profitable Trading: reverse engineered》五阶段瓶颈路线图：将交易研发拆解为期望值→简单规则→一致执行→数据迭代飞轮，有助于消除主观噪音，但不含具体 Alpha 且原长文正文与实盘未核验 | [交易盈利五阶段逆向瓶颈路线图](2026/kewangx-spicyofc-five-stage-trading-bottleneck/README.md) |
 | 2026-12-18 | mash3ry 称 Polymarket 钱包 0xae3638「67 天赚 98.4 万、专啃 70–99 美分热门」：API v2 核验全期 +$98.19 万、成交 $4,958 万（净利率仅 1.98%）且停更约 17.5 个月；但前 200 笔盈利单中 81% 利润来自均价 <0.70 仓位，「专啃热门」叙述明显失真（含返佣） | [Polymarket 0xae3638 NBA 体育钱包核验](2026/mash3ry-polymarket-ae3638-nba-favorites/README.md) |
