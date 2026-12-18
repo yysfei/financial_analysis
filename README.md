@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-19 | Bober_smart 宣称 Grok 多代理“OCTO CORE”一夜 $94 滚到 $5,180 并引用 Hyperliquid 鲸鱼 0xd9012a0c：官方 API 实测 24h 净亏 -$4.58 万、永续累计亏 -$160 万且无 $712 万 ETH 空单与 SUI 成交，核心数据与叙事严重失实 | [Bober_smart OCTO CORE 与 Hyperliquid 鲸鱼 0xd9012a0c 链上实测核验](reports/investment/2026/bober-smart-octo-core-hyperliquid-0xd901/README.md) |
+| 2026-12-19 | Vincent42 转述 Citadel GQS 研究《What Do LLMs Remember About the Markets?》：官方原文核验 8.6 万篇去日期美股新闻测试属实（58% 精确命中日期、91% ≤1 月）且提示词回滚截止日失效，知识截止日前 LLM 量化回测不得作有效证据 | [Citadel GQS 大模型量化回测未来泄漏（8.6 万篇美股新闻实证）核验](reports/investment/2026/vincent42-citadel-llm-lookahead-bias/README.md) |
+| 2026-12-19 | RachidSettas 分析黄金“华尔街高利率抛售 vs 央行与 SGE 实物承接”与 $3,600–$3,750 区间：美联储 4.00%–4.25%、WGC 11 月 SGE 五年同期新高与 PBoC 增持 20 吨（连买 25 个月）均属实，但年内仍跌 16%–19%，宜作长期配置框架非短线抄底信号 | [黄金“高利率抛售 vs 央行与 SGE 实物承接”及 $3,600–$3,750 区间框架核验](reports/investment/2026/rachidsettas-gold-fed-hike-vs-pboc-sge-floor/README.md) |
+| 2026-12-19 | chenke20266 关注 15 年沉睡 BTC 30 天异动 23,100 枚疑似防量子迁移：Galaxy Research 23,100 枚口径与 NSA 12-02 呼吁属实，可作链上“假利空抛压”确定性过滤器，但非独立看涨信号 | [15 年沉睡 BTC 创纪录异动 23,100 枚防量子迁移链上过滤框架核验](reports/investment/2026/chenke-btc-15y-dormant-miners-quantum-migration/README.md) |
 | 2026-12-19 | 0xmason 介绍 USDT → Backpack → SGOV → 免费整股转仓至 IBKR 免港卡路径：官方文档仍注明暂不支持转出，社区实操需改走 DTC Basic FOP（RQD Clearing #4305）且尚无到账实证，存在券商 AML/资金来源合规风险 | [Backpack 买 SGOV 免费整股转仓 IBKR 资金路径核验](reports/investment/2026/oxmason-backpack-sgov-ibkr-transfer/README.md) |
 | 2026-12-19 | linda6248130564 拆解 Polymarket 账号 notprofitabl（“不赚钱”）一周亏掉 144 万美元：Bitcoin.com News 核验属实（$45k No 归零 -$118.3 万 + $40k No 16¢ 恐慌割肉 -$25.7 万），暴露触碰式障碍合约极端负偏态与同向重仓风险 | [Polymarket 账号 notprofitabl 押注 BTC 不破 4.5 万一周亏 144 万核验](reports/investment/2026/linda-polymarket-notprofitabl-btc-45k-loss/README.md) |
 | 2026-12-19 | StAlphaResearch 迭代 SOXX Indicator V4.9（CT2 信号与日内版）：26 年仅 N=7 样本（5/7 胜率，95% 置信区间 29%–96%）不具统计显著性，且历史 2 次失败全在美联储加息周期，与当前 2026-12 加息环境直接冲突 | [StAlphaResearch SOXX Indicator V4.9（CT2 信号与日内预警）核验](reports/investment/2026/stalpha-soxx-v49-ct2-indicator/README.md) |
