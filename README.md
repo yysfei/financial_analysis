@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-19 | （更新）xzjianyu 与多名独立用户报告 iFAST Global Bank 官网挂出 +86 手机号短信 OTP 暂不可用公告、商业账户线上开户暂停：纯 +86 且未开数字令牌的存量账户陷入换号/开令牌死循环需找客服，暴露跨境券商与加密出金单点通道风险 | [iFAST 虚拟借记卡扩容与 +86 短信 OTP 中断风险更新](reports/investment/2026/oxmason-ifast-debit-card-access/README.md) |
+| 2026-12-19 | Amy6Tina「第一性原理看策略约束」（铁鹰拥挤、IM 滚贴水与私募 2+20、价值投资现金流）：负债端与现金流约束视角有参考价值，但将铁鹰归因纯认知差及称 IM 滚贴水「稳赚 8–12%、私募基本不做、不做期权 MDD 20%」均明显失实（含课程引流背景） | [Amy6Tina 策略约束框架（铁鹰 / IM 滚贴水 / 价值投资）评估](reports/investment/2026/amy6tina-strategy-constraints-ic-im-value/README.md) |
 | 2026-12-19 | Bober_smart 宣称 Grok 多代理“OCTO CORE”一夜 $94 滚到 $5,180 并引用 Hyperliquid 鲸鱼 0xd9012a0c：官方 API 实测 24h 净亏 -$4.58 万、永续累计亏 -$160 万且无 $712 万 ETH 空单与 SUI 成交，核心数据与叙事严重失实 | [Bober_smart OCTO CORE 与 Hyperliquid 鲸鱼 0xd9012a0c 链上实测核验](reports/investment/2026/bober-smart-octo-core-hyperliquid-0xd901/README.md) |
 | 2026-12-19 | Vincent42 转述 Citadel GQS 研究《What Do LLMs Remember About the Markets?》：官方原文核验 8.6 万篇去日期美股新闻测试属实（58% 精确命中日期、91% ≤1 月）且提示词回滚截止日失效，知识截止日前 LLM 量化回测不得作有效证据 | [Citadel GQS 大模型量化回测未来泄漏（8.6 万篇美股新闻实证）核验](reports/investment/2026/vincent42-citadel-llm-lookahead-bias/README.md) |
 | 2026-12-19 | RachidSettas 分析黄金“华尔街高利率抛售 vs 央行与 SGE 实物承接”与 $3,600–$3,750 区间：美联储 4.00%–4.25%、WGC 11 月 SGE 五年同期新高与 PBoC 增持 20 吨（连买 25 个月）均属实，但年内仍跌 16%–19%，宜作长期配置框架非短线抄底信号 | [黄金“高利率抛售 vs 央行与 SGE 实物承接”及 $3,600–$3,750 区间框架核验](reports/investment/2026/rachidsettas-gold-fed-hike-vs-pboc-sge-floor/README.md) |
