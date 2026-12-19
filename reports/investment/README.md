@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-20 | 0xKiyoro（chenke20266 拆解转发）宣称「粘贴 1 个 Prompt 给 Grok，五道过滤扫 2,104 个 Memecoin、$35 7 小时翻至 $1,187」：零链上钱包/合约/成交证据，单笔 DRUPE 占净利 38%，工程架构与滑点严重失真且含 Grok Bot+Jev 引流；仅「先过滤垃圾」框架合理 | [Memecoin 五道过滤 AI 扫链机器人核验](2026/0xkiyoro-chenke-memecoin-5check-filter-bot/README.md) |
+| 2026-12-20 | HiTw93 2026 美股与期权实战十条原则：以 SPY/QQQ 为基准、拒绝在强势股卖 Covered Call（SMH 滚仓亏损教训）、仅在急跌后对愿意持有的标的卖 Put 并于盈利 80% 平仓、远离多倍杠杆 ETF 与融资、低换手；稳健风控框架但缺量化择时阈值且卖 Put 仍有左尾风险 | [个人美股与期权实战十条原则评估](2026/hitw93-us-equity-options-10-rules/README.md) |
+| 2026-12-20 | RachidSettas 美股圣诞周微观结构两篇（12-23 PCE 半日市跳空 + 薄流动性杂毛股与 Window Dressing）：12-23 21:30 PCE、12-24 半日市至次日 02:00、纳指周涨 5.51% 至 24,888.18、美联储指向 2027 再加息两次均属实；适合节前风控清单，非量化择时信号 | [美股圣诞周 PCE 半日市与 Window Dressing 核验](2026/rachidsettas-us-christmas-week-pce-window-dressing/README.md) |
 | 2026-12-19 | mash3ry 宣称 Polymarket CS2 二三线电竞钱包（`0xc9bfc7…81c0`）「月赚 25.7 万 / 三个月净增 77 万」：官方 Data API v2 证伪，该钱包建号近 7 个月全期净盈仅 +$256,429（成交额 $1,895 万、回报率 1.35%），近 30 天大亏 -$226,145（近 7 天 -$191,579），当前 12 笔持仓单边吃单费率平均 2.46%，含返佣引流 `?via=wan` | [Polymarket CS2 二三线电竞钱包链上实测核验](2026/mash3ry-polymarket-cs2-tier2-wallet-verification/README.md) |
 | 2026-12-19 | RachidSettas 论「AI 算力开支举债化拐点（Anthropic 170 亿美元融资、NVDA 暴涨 12% 与美光财报跌 6%）」：Bloomberg 确认高盛/Apollo 洽谈 170 亿美元融资、Yahoo 日线确认 NVDA 12/17 +11.75% 与 MU 12/18 -6.22%（原帖错拼为同一天，且 MU 近 1 月仍涨 +16.79%）；举债周期警示具研究价值但无量化择时与风控规则 | [AI 算力开支举债化拐点与硬件见顶论核验](2026/rachidsettas-ai-compute-debt-inflection-nvda-mu/README.md) |
 | 2026-12-19 | RachidSettas 论美股传统 SaaS「按人头收费」遭 AI 侵蚀与行业轮动（CRM/ADBE/NOW → 结果计费 AI / 网安）：Yahoo 日线确认近 1 月 CRM -13.99%、NOW -10.55%、ADBE -7.48%；属 2026 年主流结构性辩论主题，但未核验各公司 AI 消费计费对冲进度与估值安全边际，非可执行策略 | [美股传统 SaaS 按人头收费 AI 侵蚀论评估](2026/rachidsettas-saas-seat-pricing-ai-cannibalization/README.md) |
@@ -472,6 +475,9 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 链上新币高频筛选与动量投机 Bot 宣传；不是套利 | Solana / EVM Memecoin 新池 | 无钱包/合约/交割证据；工程架构失真；含引流 | [Memecoin 五道过滤 AI 扫链机器人核验](2026/0xkiyoro-chenke-memecoin-5check-filter-bot/README.md) |
+| 美股资产配置、卖 Put 辅助收益与行为风控框架；不是套利 | 美股宽基 ETF（VOO/QQQ）、科技股与期权 | 无引流、逻辑稳健；缺量化买点定义；卖 Put 有左尾风险 | [个人美股与期权实战十条原则评估](2026/hitw93-us-equity-options-10-rules/README.md) |
+| 美股事件驱动与节前薄流动性风控观察；不是套利，也不是交易规则 | 美股指数、科技龙头与小盘股（圣诞周/PCE 窗口） | 日历与宏观数据核验属实；定性风控清单，无回测 | [美股圣诞周 PCE 半日市与 Window Dressing 核验](2026/rachidsettas-us-christmas-week-pce-window-dressing/README.md) |
 | 波动率多头的风险与成本讨论；不是套利，也不是已验证系统 | VIX 期货、VIX 期权、VXX 等短期 VIX 期货产品、跨式与宽跨式 | 机制提醒属于常识；无规则、数据或回测；作者不推荐短期预测 | [做多波动率的成本与风险](2026/jonylin-long-volatility-clustering-costs/README.md) |
 | 加密永续做市：Avellaneda–Stoikov 库存偏移、microprice、markout 保护与库存上限；做市不是无风险套利 | Hyperliquid 永续，SOL 与 HYPE | 示例可复算；成绩无账户可核；杠杆 | [Hyperliquid 永续做市台](2026/irongiant-hyperliquid-perp-market-making-desk/README.md) |
 | 宏观配置叙事：债券实际购买力与央行到期后再配置；不是套利，也不是交易规则 | 黄金与美国国债 | 部分事实可对；金价方向说法与报道不一致 | [黄金与美债债权人续买](2026/rachidsettas-gold-creditor-rollover-purchasing-power/README.md) |
