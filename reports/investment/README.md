@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-19 | mash3ry 宣称 Polymarket CS2 二三线电竞钱包（`0xc9bfc7…81c0`）「月赚 25.7 万 / 三个月净增 77 万」：官方 Data API v2 证伪，该钱包建号近 7 个月全期净盈仅 +$256,429（成交额 $1,895 万、回报率 1.35%），近 30 天大亏 -$226,145（近 7 天 -$191,579），当前 12 笔持仓单边吃单费率平均 2.46%，含返佣引流 `?via=wan` | [Polymarket CS2 二三线电竞钱包链上实测核验](2026/mash3ry-polymarket-cs2-tier2-wallet-verification/README.md) |
+| 2026-12-19 | RachidSettas 论「AI 算力开支举债化拐点（Anthropic 170 亿美元融资、NVDA 暴涨 12% 与美光财报跌 6%）」：Bloomberg 确认高盛/Apollo 洽谈 170 亿美元融资、Yahoo 日线确认 NVDA 12/17 +11.75% 与 MU 12/18 -6.22%（原帖错拼为同一天，且 MU 近 1 月仍涨 +16.79%）；举债周期警示具研究价值但无量化择时与风控规则 | [AI 算力开支举债化拐点与硬件见顶论核验](2026/rachidsettas-ai-compute-debt-inflection-nvda-mu/README.md) |
+| 2026-12-19 | RachidSettas 论美股传统 SaaS「按人头收费」遭 AI 侵蚀与行业轮动（CRM/ADBE/NOW → 结果计费 AI / 网安）：Yahoo 日线确认近 1 月 CRM -13.99%、NOW -10.55%、ADBE -7.48%；属 2026 年主流结构性辩论主题，但未核验各公司 AI 消费计费对冲进度与估值安全边际，非可执行策略 | [美股传统 SaaS 按人头收费 AI 侵蚀论评估](2026/rachidsettas-saas-seat-pricing-ai-cannibalization/README.md) |
 | 2026-12-19 | mash3ry 宣称 Polymarket 贝叶斯双引擎量化 Bot「一个月 $1,200→$275,038」：官方 Data API v2 证伪，该钱包自 2026-04-30 运行近 8 个月全期净亏 -$7,224（成交额 $1.80 亿）、近 30 天仅 +$51.5K（24.5 bps），最新 200 笔活动 0 笔 5m 盘且双边错配非无风险套利，含返佣引流 `?via=wan` | [Polymarket 贝叶斯双引擎量化 Bot 链上实测核验](2026/mash3ry-polymarket-bayesian-dual-engine-bot/README.md) |
 | 2026-12-19 | RachidSettas「日本加息 1.5% 后华尔街赴港发点心债做人民币套息」：Bloomberg 确认 G-SIBs 今年发点心债 1,340 亿元（近 3 倍）、富国 >10 倍、高盛 ~3 倍；但机构发债多配合 CCS 对冲而非裸多套息，个人不可复制且须防汇率升值反噬与合规通道限制 | [华尔街点心债融资与人民币套息交易核验](2026/rachidsettas-dim-sum-bond-rmb-carry-trade/README.md) |
 | 2026-12-19 | mash3ry 拆解 Polymarket 天气盘账号 @HighTempTation（+$108.3K、5,232 市场）：官方主页业绩属实，但 Data API v2 实测最新 100 笔成交并非“买 No 等结算”，而是 3–9 秒（中位 6 秒）内 100% 以 $0.99–$0.999 翻单；含返佣引流且近 10 天 45 组配对仅赚 ~$513（显著衰减），具极端负偏态尾部风险 | [Polymarket 天气盘 @HighTempTation 链上实测核验](2026/mash3ry-polymarket-hightemptation-weather-no/README.md) |
