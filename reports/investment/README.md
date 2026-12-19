@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-19 | mash3ry 宣称 Polymarket 贝叶斯双引擎量化 Bot「一个月 $1,200→$275,038」：官方 Data API v2 证伪，该钱包自 2026-04-30 运行近 8 个月全期净亏 -$7,224（成交额 $1.80 亿）、近 30 天仅 +$51.5K（24.5 bps），最新 200 笔活动 0 笔 5m 盘且双边错配非无风险套利，含返佣引流 `?via=wan` | [Polymarket 贝叶斯双引擎量化 Bot 链上实测核验](2026/mash3ry-polymarket-bayesian-dual-engine-bot/README.md) |
+| 2026-12-19 | RachidSettas「日本加息 1.5% 后华尔街赴港发点心债做人民币套息」：Bloomberg 确认 G-SIBs 今年发点心债 1,340 亿元（近 3 倍）、富国 >10 倍、高盛 ~3 倍；但机构发债多配合 CCS 对冲而非裸多套息，个人不可复制且须防汇率升值反噬与合规通道限制 | [华尔街点心债融资与人民币套息交易核验](2026/rachidsettas-dim-sum-bond-rmb-carry-trade/README.md) |
 | 2026-12-19 | mash3ry 拆解 Polymarket 天气盘账号 @HighTempTation（+$108.3K、5,232 市场）：官方主页业绩属实，但 Data API v2 实测最新 100 笔成交并非“买 No 等结算”，而是 3–9 秒（中位 6 秒）内 100% 以 $0.99–$0.999 翻单；含返佣引流且近 10 天 45 组配对仅赚 ~$513（显著衰减），具极端负偏态尾部风险 | [Polymarket 天气盘 @HighTempTation 链上实测核验](2026/mash3ry-polymarket-hightemptation-weather-no/README.md) |
 | 2026-12-19 | StAlphaResearch「美股三日涨近 6% 提前消耗年底买盘」：拆解薄盘口（深度 -80%）+ 做市商 Put 回补/CTA 平仓/$7.6 万亿期权到期与宏观流动性（10Y ~5%、全球流动性 1.5%）背离，提供可证伪 5 项中期确认清单（适合 Bot 监控预警，不宜盲目追高或自动做空；含 Substack 促销） | [StAlphaResearch 美股三日暴涨资金结构与年底流动性风控评估](2026/stalpha-us-equities-3day-rally-mechanical-flows/README.md) |
 | 2026-12-19 | （更新）xzjianyu 与多名独立用户报告 iFAST Global Bank 官网挂出 +86 手机号短信 OTP 暂不可用公告、商业账户线上开户暂停：纯 +86 且未开数字令牌的存量账户陷入换号/开令牌死循环需找客服，暴露跨境券商与加密出金单点通道风险 | [iFAST 虚拟借记卡扩容与 +86 短信 OTP 中断风险更新](2026/oxmason-ifast-debit-card-access/README.md) |

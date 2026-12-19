@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-19 | KKaWSB 报道 SEC 废除 Reg NMS Rule 611 与 610(e)：SEC 2026-12-18 新闻稿 2026-136 确认废除并在《联邦公报》刊登 180 天后生效、保留最佳执行义务；但「扫清链上代币化美股障碍」属作者推论，SEC 未放开代币化证券发行/清算/托管门槛 | [SEC 废除 Reg NMS Rule 611 与 610(e) 核验](2026/kkawsb-sec-rescinds-reg-nms-rule-611/README.md) |
 | 2026-12-17 | 更新：linda 把 gabagool22 写成「2 美元小芯片拿下 452 万美金」；排行榜全期约 81.3 万美元，与 452.6 万不符，持仓为加密短时涨跌盘，新故事不成立 | [gabagool22 小芯片故事（更新）](2026/linda-gabagool22-12yo-arb-story/README.md) |
 | 2026-12-16 | linda 称 10 个 GPT-6 Astra 智能体各 52 美元、13 小时交易 Meme 币赚 11,345.95 美元：无账户、钱包或日志，520 美元本金对应约 21.8 倍；帖子自称样本只有一次、无法复现；未核验宣传 | [十智能体 Meme 盈利故事](2026/linda-ten-astra-agents-meme-pnl/README.md) |
 | 2026-12-16 | 更新：linda 称 Grok Bot 在 FOMO 上用 42 美元一夜赚到 1,667 美元房租；无账户或成交记录，帖子自称特例不可复刻，结论不变 | [Grok Bot 盈利故事（更新）](2026/linda-grokbot-two-unverified-pnl-stories/README.md) |
