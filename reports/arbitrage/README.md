@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-19 | mash3ry / xmayeth 宣称 Polymarket ATP 挑战赛网球退赛套利「日均 $2,300、4 个月 38 笔 100% 胜率」：独赢盘赛中退赛判晋级方胜出属实，但未披露钱包地址且 38 笔×$5,800 与日均 $2,300 存在显著口径矛盾，3 秒窗口依赖违规 Courtsiding 或机构级 B2B 源，普通人/常规 Bot 不可执行 | [Polymarket ATP 挑战赛网球退赛延迟套利核验](2026/mash3ry-polymarket-atp-challenger-tennis-retirement/README.md) |
 | 2026-12-16 | 更新：mash3ry 把 stepahead 改写成「AI 把下单延迟压到 2 毫秒」的速度套利；近 14 个日变化在 −485 到 +1,872 美元之间、4 天为负，近 7 天约 2,143 美元；近期约一半市场只买一边，结论不变 | [stepahead 速度套利说法（更新）](2026/mash3ry-polymarket-stepahead-complete-set/README.md) |
 | 2026-12-15 | mash3ry「不用猜涨跌也能赚钱」BTC 短盘机器人 81,437 美元：钱包 0x18c18e 市场盈亏约 84,306 可对；近期先拆分再双边卖出，卖出数量不等、剩余持有到结算，另有约 4.53 万挂单返佣；不是锁定套利 | [mash3ry 拆分后双边卖出](2026/mash3ry-polymarket-0x18c18e-split-sell-both-sides/README.md) |
 | 2026-12-15 | 更新：linda 把 @crouchpredictions 写成 6 个代理 AI 量化、累计 32.7 万美元；市场盈亏约 5.81 万、返佣约 20.47 万，规则未公开，结论不变 | [完整集合价差研究（更新）](2026/polymarket-mo-money-complete-set/README.md) |

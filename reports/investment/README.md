@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-19 | mash3ry 拆解 Polymarket 天气盘账号 @HighTempTation（+$108.3K、5,232 市场）：官方主页业绩属实，但 Data API v2 实测最新 100 笔成交并非“买 No 等结算”，而是 3–9 秒（中位 6 秒）内 100% 以 $0.99–$0.999 翻单；含返佣引流且近 10 天 45 组配对仅赚 ~$513（显著衰减），具极端负偏态尾部风险 | [Polymarket 天气盘 @HighTempTation 链上实测核验](2026/mash3ry-polymarket-hightemptation-weather-no/README.md) |
+| 2026-12-19 | StAlphaResearch「美股三日涨近 6% 提前消耗年底买盘」：拆解薄盘口（深度 -80%）+ 做市商 Put 回补/CTA 平仓/$7.6 万亿期权到期与宏观流动性（10Y ~5%、全球流动性 1.5%）背离，提供可证伪 5 项中期确认清单（适合 Bot 监控预警，不宜盲目追高或自动做空；含 Substack 促销） | [StAlphaResearch 美股三日暴涨资金结构与年底流动性风控评估](2026/stalpha-us-equities-3day-rally-mechanical-flows/README.md) |
 | 2026-12-19 | （更新）xzjianyu 与多名独立用户报告 iFAST Global Bank 官网挂出 +86 手机号短信 OTP 暂不可用公告、商业账户线上开户暂停：纯 +86 且未开数字令牌的存量账户陷入换号/开令牌死循环需找客服，暴露跨境券商与加密出金单点通道风险 | [iFAST 虚拟借记卡扩容与 +86 短信 OTP 中断风险更新](2026/oxmason-ifast-debit-card-access/README.md) |
 | 2026-12-19 | Amy6Tina「第一性原理看策略约束」（铁鹰拥挤、IM 滚贴水与私募 2+20、价值投资现金流）：负债端与现金流约束视角有参考价值，但将铁鹰归因纯认知差及称 IM 滚贴水「稳赚 8–12%、私募基本不做、不做期权 MDD 20%」均明显失实（含课程引流背景） | [Amy6Tina 策略约束框架（铁鹰 / IM 滚贴水 / 价值投资）评估](2026/amy6tina-strategy-constraints-ic-im-value/README.md) |
 | 2026-12-19 | Bober_smart 宣称 Grok 多代理“OCTO CORE”一夜 $94 滚到 $5,180 并引用 Hyperliquid 鲸鱼 0xd9012a0c：官方 API 实测 24h 净亏 -$4.58 万、永续累计亏 -$160 万且无 $712 万 ETH 空单与 SUI 成交，核心数据与叙事严重失实 | [Bober_smart OCTO CORE 与 Hyperliquid 鲸鱼 0xd9012a0c 链上实测核验](2026/bober-smart-octo-core-hyperliquid-0xd901/README.md) |
