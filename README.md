@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-20 | TheFinanceGuyyy（WiseInvest513 汉化）《2027 闲钱放哪儿》16 条美元现金管理指南：经核验美联储 12-09 加息至 4.00%–4.25% 及 I Bond 5.51%（1.40% 固定利率）完全属实，消除 0.01% 券商扫款与利用国债免州税具高实操价值；但面向美国税务居民，非美居民无法买 I Bond 且高通胀下税后实际收益仍略负 | [2027 美元闲置现金管理 16 条策略核验](reports/investment/2026/thefinanceguyyy-wiseinvest-2027-cash-management/README.md) |
+| 2026-12-20 | JasonL_Capital 用 33 年 SPY 数据检验 7 大交易指标：核验 2026-12-18 SPY 收盘 $727.39 属实，诚实证伪 MACD 交叉（64%/63% vs 随机 65%）与上轨见顶并强调 200 日线降波动；但仅统计重叠次月胜率、缺盈亏比/回撤/成本且高度依赖美股长牛漂移，Fib 与 AVWAP 仅单次事后案例 | [33 年 SPY 7 大交易指标实证核验](reports/investment/2026/jasonl-capital-7-best-trading-indicators-spy/README.md) |
+| 2026-12-20 | RachidSettas 比特币矿机关机价证伪与 S 曲线/梅特卡夫定律+流动性系数 R 估值框架：2,016 区块难度调整证伪关机价铁底与日增 450 BTC（0.82% 通胀）及现价 ~$46.9k 均属实；但系数 R（0.9/1.68/2.22）与 $53k–$73k/$150k 估值完全黑箱无数据源，不可作抄底依据 | [比特币矿机关机价证伪与梅特卡夫 R 模型评估](reports/investment/2026/rachidsettas-btc-miner-shutdown-metcalfe-valuation/README.md) |
+| 2026-12-20 | waveking1314《2027 年 AI 股票：投资速查表》10 大方向：核验 Anthropic 11 月上市（ANT）与美光 $1,100 目标价确有其事，但存在归因混贴（MU $1,100 实为美银证券而非 GS/JPM/MS）、Anthropic 承销团利益冲突且均价 $148.81 低于现价、并隐去同日 MU 降级，仅宜作研究股票池索引 | [2027 年 AI 股票 10 大方向投行目标价核验](reports/investment/2026/waveking-2027-ai-stocks-10-directions/README.md) |
 | 2026-12-20 | 0xKiyoro（chenke20266 拆解转发）宣称「粘贴 1 个 Prompt 给 Grok，五道过滤扫 2,104 个 Memecoin、$35 7 小时翻至 $1,187」：零链上钱包/合约/成交证据，单笔 DRUPE 占净利 38%，工程架构与滑点严重失真且含 Grok Bot+Jev 引流；仅「先过滤垃圾」框架合理 | [Memecoin 五道过滤 AI 扫链机器人核验](reports/investment/2026/0xkiyoro-chenke-memecoin-5check-filter-bot/README.md) |
 | 2026-12-20 | HiTw93 2026 美股与期权实战十条原则：以 SPY/QQQ 为基准、拒绝在强势股卖 Covered Call（SMH 滚仓亏损教训）、仅在急跌后对愿意持有的标的卖 Put 并于盈利 80% 平仓、远离多倍杠杆 ETF 与融资、低换手；稳健风控框架但缺量化择时阈值且卖 Put 仍有左尾风险 | [个人美股与期权实战十条原则评估](reports/investment/2026/hitw93-us-equity-options-10-rules/README.md) |
 | 2026-12-20 | RachidSettas 美股圣诞周微观结构两篇（12-23 PCE 半日市跳空 + 薄流动性杂毛股与 Window Dressing）：12-23 21:30 PCE、12-24 半日市至次日 02:00、纳指周涨 5.51% 至 24,888.18、美联储指向 2027 再加息两次均属实；适合节前风控清单，非量化择时信号 | [美股圣诞周 PCE 半日市与 Window Dressing 核验](reports/investment/2026/rachidsettas-us-christmas-week-pce-window-dressing/README.md) |
