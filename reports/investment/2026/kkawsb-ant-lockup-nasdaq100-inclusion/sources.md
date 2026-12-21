@@ -35,3 +35,19 @@
 - [Anthropic IPO 公开定价](../kkawsb-anthropic-ipo-public-pricing/README.md)
 - [「ANT 120 以上再空」](../yijiangren-ant-tokenized-short/README.md)
 - [SpaceX 12 月 8 日解禁](../tinkerbofe-spcx-dec8-lockup-tesla/README.md)
+
+---
+
+## 2026-12-22 00 时扫描新增来源
+
+### 新增 X 帖子（A）
+- [`@RachidSettas` 2135004870528602241](https://x.com/RachidSettas/status/2135004870528602241)（2026-12-21 21:30 UTC+8）：周五尾盘放量涨近 13% 与被动指数基金接盘机制评论。
+- [`@Jonylin007` 2135013659755831625](https://x.com/Jonylin007/status/2135013659755831625)（2026-12-21 22:04 UTC+8）：Fast Entry 机制、摩根大通 $186.7 亿被动买盘估算、周五收盘 $155.07、后续限售股解禁与「买预期、卖事实」风险。
+- [`@yijiangren` 2135043636031275518](https://x.com/yijiangren/status/2135043636031275518)（2026-12-22 00:04 UTC+8）：$140 以上指数调仓买盘及周一跌至 $140 复盘。
+- [`@Kvran_w` 2135037848382509264](https://x.com/Kvran_w/status/2135037848382509264)（2026-12-21 23:41 UTC+8）与 [`@Kvran_w` 2135045854801363431](https://x.com/Kvran_w/status/2135045854801363431)（2026-12-22 00:12 UTC+8）：ANT 负 Gamma 加速、$140/$135 看跌墙与 VWAP 日内阻力观察。
+
+### 新增公开媒体与行情来源（A / C）
+- [CNBC（2026-12-18）：Anthropic is set to join the Nasdaq-100. The shares should be in demand](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html)：确认摩根大通估算约 $18.7B ETF 买盘需求。
+- [CNBC（2026-12-21）：Anthropic is joining the Nasdaq-100. What it means for index fund investors](https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html)：确认周一开盘前正式生效，各方估算权重介于 1.5%–2.5%，11 月 19 日 IPO 为史上最大。
+- [Yahoo Finance（2026-12-21）：Anthropic stock sinks 10% on its first day in the Nasdaq-100](https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html)：确认周一早盘暴跌超 10% 创上市最差单日、周五暴涨近 13% 结束 6 连涨、平稳度过 12-15 解禁，并转引路透称摩根大通被动买盘估算约 $12.8B。
+- [Exa 市场行情（ANT）](https://exa.ai/library/markets/stocks/ANT)：确认 2026-12-18 收盘价 $155.07；2026-12-21 盘中实时报价 $139.35（-10.14%）。
