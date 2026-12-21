@@ -10,3 +10,5 @@
 - **2026-12-20 实质更新来源**：
   - X 帖：[@StAlphaResearch (2134537412890251546)](https://x.com/StAlphaResearch/status/2134537412890251546)，发布时间 2026-12-20 14:32（UTC+8）。
   - Substack 付费文章（仅核验公开免费预览段，截至“从12月15日至17日：”）：[量化分析：我用期权数据重新计算了这轮反弹的买盘](https://streetalpha.substack.com/p/b87?r=7it59f)。
+
+- 2026-12-21 09:21 Asia/Shanghai 补充修正帖（480 亿美元 Put Delta 约占两日 SPY+QQQ 总成交额 28%）：https://x.com/StAlphaResearch/status/2134821497797750949
