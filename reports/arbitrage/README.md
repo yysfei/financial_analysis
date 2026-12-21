@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-21 | 更新（系列续篇《策略篇》）：@chenxiemin 补充 CEX 套利与做市利润本质——资金费率套利等同“卖保险”（平时收保费、极端行情赔尾部），做市仅靠速度或库存风险盈利，扣费后属负和博弈；核验其推荐的 1Token《Crypto Funds 101：资金费率套利》与 Hummingbot 公开资料属实，进一步印证“策略代码可抄、风控边界不可抄” | [CEX 加密套利选所风控框架与六大子系统评估（含策略篇更新）](2026/chenxiemin-cex-arb-venue-selection/README.md) |
 | 2026-12-21 | 新书签：@Pengran1217「格鲁吉亚 Bank of Georgia + 哈萨克斯坦 + Wise 跨境 USDT 套利」核验：OECD 2025 评审证实格鲁吉亚 CRS 框架已落地（非“还差 3–5 年”）、NBK 2026-12 USD/KZT 约 464–470（470 KZT 仅 ~0.6% 毛利），且路径涉及“隔离黑米”、发展人头、无限开 Wise 与对俄渠道，属严重反洗钱与制裁刑事红线，明确负面、禁止执行 | [Pengran1217 格鲁吉亚/哈萨克斯坦/Wise 跨境 USDT 套利高危合规核验](2026/pengran1217-georgia-kazakhstan-wise-usdt-otc/README.md) |
 | 2026-12-20 | chenxiemin 分享 CEX 套利两年选所风控框架与六大子系统（行情→交易→策略→风控→对账→报警）：强调信誉赔付、插针/回滚/爆仓规则执行、深度价差、费率借币与 API 稳定性五项硬指标，并分享退出 Gate 套利的一线经验（未附事故工单）；具高实战风控价值，生产级系统宜确定性自动化但须人工把关选所与极端熔断 | [CEX 加密套利选所风控框架与六大子系统评估](2026/chenxiemin-cex-arb-venue-selection/README.md) |
 | 2026-12-19 | mash3ry / xmayeth 宣称 Polymarket ATP 挑战赛网球退赛套利「日均 $2,300、4 个月 38 笔 100% 胜率」：独赢盘赛中退赛判晋级方胜出属实，但未披露钱包地址且 38 笔×$5,800 与日均 $2,300 存在显著口径矛盾，3 秒窗口依赖违规 Courtsiding 或机构级 B2B 源，普通人/常规 Bot 不可执行 | [Polymarket ATP 挑战赛网球退赛延迟套利核验](2026/mash3ry-polymarket-atp-challenger-tennis-retirement/README.md) |
