@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-22 | @KKaWSB 与 @lanshu 聚焦 OpenAI Voyager / GPT-Ada 预测与量化能力：一手核验 OpenAI 官网证实某 Voyager 候选模型在 824 道 ForecastBench 题（全在知识截止后、限归档网页）上将 Brier 误差相对预测市场与社区共识降低 14.5%，SemiAnalysis GDPx 证实 GPT-Ada 在 Third Moment 10 道 IEX DEEP+ 逐笔委托簿量化任务中以 76.1% 夺冠（总分 33.6% 仅落后 Opus 5.6 0.1pp）；但 Brier 优势未拆分真钱盘口与费滑成本、Voyager 仅限机构申请无公开价（次名 GPT 6.3 Astra 单任务 $302），且 Third Moment 实测 111 次运行有 70 次跑输基准，宜作「AI 离线投研/校准 + 确定性 EV/风控」参考，不可视作全自动印钞机 | [OpenAI Voyager / GPT-Ada 预测市场与量化投研能力评估（ForecastBench -14.5% 与 GDPx Quant 76.1%）](2026/openai-voyager-gpt-ada-forecasting-quant-trading/README.md) |
 | 2026-12-22 | @RachidSettas 转述 Michael Burry 借道寿险公司做空 AI 数据中心信用链（做空 Corebridge CRBG、持有 MetLife 看跌期权、警告 Oracle 与 Anthropic）：一手核验 SEC 10-Q 证实 Oracle 截至 11-30 确有 $2,630 亿未起租 15–19 年数据中心租约（另加表内 $530 亿租赁负债），CNBC 证实美国险企私募信贷超 $1.2 万亿（13%）且机构主用 CDS 布局；但反核 Corebridge 财报发现其科技/数据中心债仅占主组合约 3.5%（95% ABS 为传统云/企业、WAL<5 年、96% 投资级），且正与 Equitable（EQH）推进合并、仅约 6 倍 PE 并已回购 12% 股本，散户直接裸空纯度低且负持有成本极高，仅宜作只读 SEC/信用利差监控，不可自动下单 | [Michael Burry 借道寿险公司做空 AI 数据中心信用链评估（CRBG / Oracle $263B 租约 / Anthropic）](2026/burry-corebridge-ai-datacenter-credit-short/README.md) |
 | 2026-12-22 | @mm_options 提出按本金体量分四档（$1万 / $10万 / $100万 / 数百万美元）匹配交易与配置方式：核验 VOO（0.03%）/ QQQM（0.15%）/ SGOV（0.09%，30天SEC收益率3.99%）及 2008/2022 历史回撤均属实，人力资本优先与现金流防线直觉正确；但“$1万拿去试期权杠杆亏光无所谓”存行为陷阱，且缺少 x% 止损、具体权重及 VOO/QQQM 高重叠度说明，宜作配置参考与只读再平衡监控，不可自动下单 | [本金分层交易与资产配置框架评估（$1万/$10万/$100万/数百万）](2026/mm-options-capital-tier-trading-allocation/README.md) |
 | 2026-12-22 | 更新（生效日实盘验证）：Anthropic（ANT）12-21 正式通过 Fast Entry 纳入纳指 100，核验 CNBC/Yahoo/Exa 证实其先扛过 12-15 解禁并 6 连涨至周五（12-18）尾盘放量涨近 13% 收 $155.07，周一生效日随即暴跌超 10% 至 $139.35 创上市最差单日（叠加跌破 $140 Put Wall 后的负 Gamma 加速与 VWAP 阻力）；同步厘清摩根大通被动买盘 $18.7B（CNBC）与 $12.8B（路透）两套口径差异，印证指数纳新“买预期、卖事实”机制但前置轧空风险极高，仅宜只读事件监控 | [Anthropic 解禁对照纳入纳指 100（含 12-21 生效日暴跌 10% 实盘验证更新）](2026/kkawsb-ant-lockup-nasdaq100-inclusion/README.md) |
@@ -507,6 +508,7 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| AI 辅助概率预测与量化投研工具链；不是套利，也不是现成实盘策略 | 预测市场（ForecastBench / Polymarket / Kalshi）与美股逐笔委托簿（IEX DEEP+ AAPL/AMD/META/TSLA/QQQ） | OpenAI 与 SemiAnalysis GDPx 一手核验属实；无真钱费后资金曲线，Voyager 仅限机构申请无公开价，仅宜作离线研究与半自动框架参考 | [OpenAI Voyager / GPT-Ada 预测市场与量化投研能力评估（ForecastBench -14.5% 与 GDPx Quant 76.1%）](2026/openai-voyager-gpt-ada-forecasting-quant-trading/README.md) |
 | 波动率多空混合日内期权组合（短波铁鹰 + 长波反向铁蝶）；不是套利 | 美股 SPX / SPXW 0DTE 末日期权 | 上游 Option Omega 原文已核；80 倍属无上限复利；12-18 记录算术自洽但无券商回执 | [Gamma Tide SPX 0DTE 三策略组合评估与 Option Omega 溯源](2026/ky88nasdaq-gamma-tide-spx-0dte-portfolio/README.md) |
 | 事件驱动 / 宏观统计即时预测（Publication-Lag Nowcasting）；不是无风险套利 | Kalshi 月度 CPI 合约及同类公开统计预测市场 | Odd Lots 原播客与 Kalshi 规则已核；汽油算例自洽；受限于盘口深度与费用磨损 | [预测市场 CPI 自下而上即时预测与反大模型 Edge 评估](2026/polymaster-odd-lots-cpi-nowcasting-edge/README.md) |
 | 跨所盘口微结构与订单流背离（Spot-Perp CVD）分析；短线方向性，不是套利 | BTC 现货与永续合约（Binance/Coinbase/OKX/Hyperliquid） | 单次事后复盘，核心指标未公开；无样本外胜率；仅适合作为监控告警 | [BTC 跨所 Spot-Perp CVD 背离与逼空微结构评估](2026/bidao-btc-spot-perp-cvd-squeeze-microstructure/README.md) |
