@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-22 | @chenke20266 报道美国国会通过 DEATH BETS Act 禁止战争/死亡类预测市场合约：BBC 一手证实参众两院已通过（11 月参院全票、12-21 众院通过）待特朗普签署，法案明确禁止受 CFTC 监管平台上线恐袭、暗杀、战争、美军行动及依赖人员死亡的合约；将加剧 CFTC 合规平台与离岸链上平台分化，地缘军事盘口既面临监管强制撤盘/异常结算风险又高度暴露于内幕交易逆向选择，应列入自动化黑名单 | [美国国会通过 DEATH BETS Act 禁止战争与死亡预测市场合约核验与影响评估](2026/chenke-us-death-bets-act-prediction-markets/README.md) |
 | 2026-12-20 | RachidSettas 2027 全球食品通胀与能源/化肥/强厄尔尼诺叙事：摩根大通 2027H1 5%（+0.7pp / 叠加 +1.3–1.5pp）、世行 2027 食品 +7%、中国 2025 大豆进口 1.12 亿吨均属实；但遗漏世行预计 2027 化肥回落至 2025 水平及当前谷物库存充裕、冲击集中新兴市场的关键限定 | [2027 全球食品通胀与化肥/强厄尔尼诺传导核验](2026/rachidsettas-2027-food-fertilizer-elnino-inflation/README.md) |
 | 2026-12-19 | Vincent42_biu 引述 Elad Gil《AI 10X Acceleration in 2027》量化 6 点框架：溯源原文确认头部机构马太效应（Jane Street）、6–12 个月部署时间差、多 Agent 高通量证伪（OpenAI 约 10,000 Agent）与 kernel 工程周期缩短；Bridgewater 9,800 起网攻与 17×/10× 精确数字未见于原文正文须待核，强调样本外淘汰与 7×24 API 硬编码安全护栏 | [Elad Gil 2027 AI 量化交易 6 点框架核验](2026/vincent42-eladgil-2027-ai-quant-framework/README.md) |
 | 2026-12-19 | KKaWSB 报道 SEC 废除 Reg NMS Rule 611 与 610(e)：SEC 2026-12-18 新闻稿 2026-136 确认废除并在《联邦公报》刊登 180 天后生效、保留最佳执行义务；但「扫清链上代币化美股障碍」属作者推论，SEC 未放开代币化证券发行/清算/托管门槛 | [SEC 废除 Reg NMS Rule 611 与 610(e) 核验](2026/kkawsb-sec-rescinds-reg-nms-rule-611/README.md) |
