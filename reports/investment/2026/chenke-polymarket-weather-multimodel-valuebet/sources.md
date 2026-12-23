@@ -92,3 +92,8 @@ def bucket_prob(values, lo, hi): k = sum(1 for v in values if lo <= v < hi); ret
 - [@chenke20266 2133181505799442434](https://x.com/chenke20266/status/2133181505799442434)，2026-12-16 20:44:38 Asia/Shanghai（12:44:38 UTC）。「充值20U……目前是微利」。两张附图未查看。
 - 未取得：weather_bias.json、weather_calibration.json、完整代码包、15 天实盘记录、作者钱包。
 
+## 2026-12-24 增补来源
+
+| 编号 | 材料 | 地址 | 用到的字段或内容 |
+| --- | --- | --- | --- |
+| U20261224-1 | X 长文帖（`@chenke20266`） | https://x.com/chenke20266/status/2135735085978530090 | 2026-12-23 21:51（UTC+8）发布《天气实有正数可复制AI交易机器人》（article `2135733684087218176`）：8 个 Open-Meteo 模型、30 城偏差表、METAR 融合、收紧 A 规则、12-23 30U/17U/6U 风控及 13 笔实盘（76.9%，收紧后 4/4 +5.27U）与 318 笔纸面对照 |
