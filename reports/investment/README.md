@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-25 | @jimohuoshan 推荐 A 股开源研报复现库 `hugo2046/QuantsPlaybook`（用户新增书签）：一手审计确认 7,050 Stars 且活跃至 2026-12-21，具高投研教学价值；但实测为 59 个主题目录（65 笔记本）而非「100+ 策略」，依赖付费 jqdata/tushare 且启用非标准 MITNC-1.0 协议，公开因子衰减明显，不可直接实盘 | [@jimohuoshan QuantsPlaybook A 股券商金工研报复现合集评估](2026/jimohuoshan-hugo2046-quantsplaybook-ashare-quant/README.md) |
+| 2026-12-25 | @RachidSettas 提出「2027 年企业债再融资墙」与高息流动性错杀筛选：一手核验 ECB 2.75%、BoJ 1.50%、BoE 5-4 维持 4.00%、USD/JPY ~161.66 与 10Y 美债 4.99% 均属实；「先查账上现金与近期到期债务」具扎实排雷与质量筛选价值，但属定性宏观推演，无量化阈值与择时验证 | [@RachidSettas 2027 企业债再融资墙与资产负债表筛选评估](2026/rachidsettas-2027-corporate-debt-refinancing-wall-screening/README.md) |
+| 2026-12-25 | @RachidSettas 剖析中东局势下原油「脉冲式溢价」与反追高逻辑：一手核验 12-22 霍尔木兹海峡遇袭推升布伦特至 $94.20 及 12-23/24 特朗普表态后回落约 3% 至 $90–$91 属实；「不追高战争头条」风控纪律成立，但「90% 开炮即高点」无样本证实且裸空原油具穿仓级尾部风险 | [@RachidSettas 地缘冲突原油「脉冲式溢价」与供需回归评估](2026/rachidsettas-geopolitical-oil-pulse-premium-trap/README.md) |
 | 2026-12-25 | @RohOnChain 开源 TradingView JSON 指标 + Webhook + Claude 信号流水线（roan-maverick/Opus-5.6-Trader）：一手审计确认 583 行 Pine v6 正确防重绘、Python 标准库接收端与结构化输出工程扎实且明确不自动下单，但无回测引擎与实盘证明（2 天样本无统计意义），仅适合作低频辅助研报/告警 | [@RohOnChain Opus-5.6-Trader TradingView JSON 信号流水线审计](2026/rohonchain-opus-56-tradingview-json-webhook-trader/README.md) |
 | 2026-12-25 | @Amy6Tina 转发 @soberoption（交叉核对 @mm_options SPX 7400 分界线）：VIX 6 天暴跌 38% 至 15.1–15.7 且美国 11 月核心 PCE 升至 3.4% 均获公开行情证实，提示 12/31 7250 负 Gamma 断崖下「买保险而非收租」具备扎实风控价值；但 6 万张 Put/20 亿负 Gamma 属未验证估算且缺乏具体期权行权价与防 Theta 损耗规则 | [@soberoption / @Amy6Tina VIX 暴跌与 7250 负 Gamma 尾部保护评估](2026/soberoption-amy6tina-vix-crash-gamma-pin-buy-vol/README.md) |
 | 2026-12-25 | @Crypto_146827 转述「北京炒家」A 股早盘首板战法（10:30 前封板、8 分仓、日亏 2% 停 3 天/月亏 10% 停手）：分仓与回撤熔断纪律扎实，但 2026 年 A 股打板面临极高幸存者偏差、T+1 炸板隔夜跳空、年化 14%–20% 换手税费及专业量化 VIP 通道逆向选择，散户不可机械复刻或盲目全自动扫板 | [「北京炒家」A 股早盘首板战法与分仓风控审计](2026/beijing-chaojia-ashare-first-board-limit-up-audit/README.md) |
@@ -572,6 +575,9 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 开源量化投研工具库与券商金工研报复现（择时/多因子/基本面/组合优化）；非套利 | 中国 A 股（宽基指数、行业 ETF、个股多因子） | GitHub API 一手审计属实（7,050 Stars、2026-12-21 活跃）；实测 59 主题目录（非 100+），依赖 jqdata/tushare 且为 MITNC-1.0 协议，适合学习复现不适合直接实盘 | [@jimohuoshan QuantsPlaybook A 股券商金工研报复现合集评估](2026/jimohuoshan-hugo2046-quantsplaybook-ashare-quant/README.md) |
+| 宏观信用周期推演与资产负债表质量排雷/逆向筛选；非套利 | 全球信用债与美/欧/日/英高现金流股票 | 2026-12 欧/日/英央行利率与 10Y 美债 4.99% 核验属实；「现金+近期到期债务」筛选具排雷价值，但缺量化阈值与回测验证 | [@RachidSettas 2027 企业债再融资墙与资产负债表筛选评估](2026/rachidsettas-2027-corporate-debt-refinancing-wall-screening/README.md) |
+| 大宗商品事件驱动风控与地缘溢价均值回归；非套利 | 国际原油期货（Brent/WTI）、能源股与原油 ETF | 2026-12-22/24 布伦特冲 $94.20 后回落约 3% 核验属实；反追高纪律有效，但「90%」无实证且裸空具极端上行爆仓风险 | [@RachidSettas 地缘冲突原油「脉冲式溢价」与供需回归评估](2026/rachidsettas-geopolitical-oil-pulse-premium-trap/README.md) |
 | AI 辅助概率预测与量化投研工具链；不是套利，也不是现成实盘策略 | 预测市场（ForecastBench / Polymarket / Kalshi）与美股逐笔委托簿（IEX DEEP+ AAPL/AMD/META/TSLA/QQQ） | OpenAI 与 SemiAnalysis GDPx 一手核验属实；无真钱费后资金曲线，Voyager 仅限机构申请无公开价，仅宜作离线研究与半自动框架参考 | [OpenAI Voyager / GPT-Ada 预测市场与量化投研能力评估（ForecastBench -14.5% 与 GDPx Quant 76.1%）](2026/openai-voyager-gpt-ada-forecasting-quant-trading/README.md) |
 | 波动率多空混合日内期权组合（短波铁鹰 + 长波反向铁蝶）；不是套利 | 美股 SPX / SPXW 0DTE 末日期权 | 上游 Option Omega 原文已核；80 倍属无上限复利；12-18 记录算术自洽但无券商回执 | [Gamma Tide SPX 0DTE 三策略组合评估与 Option Omega 溯源](2026/ky88nasdaq-gamma-tide-spx-0dte-portfolio/README.md) |
 | 事件驱动 / 宏观统计即时预测（Publication-Lag Nowcasting）；不是无风险套利 | Kalshi 月度 CPI 合约及同类公开统计预测市场 | Odd Lots 原播客与 Kalshi 规则已核；汽油算例自洽；受限于盘口深度与费用磨损 | [预测市场 CPI 自下而上即时预测与反大模型 Edge 评估](2026/polymaster-odd-lots-cpi-nowcasting-edge/README.md) |
