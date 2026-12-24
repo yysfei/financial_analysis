@@ -8,3 +8,8 @@
   - [CNBC (2026-12-17) — European Central Bank follows Fed with rate hike](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)（确认 2026-12-09 美联储加息至 4.00%–4.25%、12-17 欧央行加息至 2.75%）
 - 未取得数据（D）：
   - CT2 指标数学公式、源码、7 次信号的完整日期与逐次收益/最大回撤明细、日内多周期回测数据。
+
+## 2026-12-24 20:20 UTC+8 更新来源
+- 正式发布帖（`@StAlphaResearch`，2026-12-24 19:29 UTC+8）：`https://x.com/StAlphaResearch/status/2136061681432473756`
+- X Article 完整正文（已读取 10,744 字）：`https://x.com/i/article/2136034620999446528`
+- TradingView Invite-Only 链接（2026-12-24 20:15 UTC+8 实测未登录返回 HTTP 404）：`https://www.tradingview.com/script/h2hMYTeQ-Street-Alpha-SOXX-Breadth-Cycle-Invite-Only/`

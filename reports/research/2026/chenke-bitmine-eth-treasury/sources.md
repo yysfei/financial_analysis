@@ -14,3 +14,8 @@
 - 未打开同一申报包中的其他附件或完整 8-K 封面以外的全部文件。
 - 未核对本轮写稿时的 ETH 现货价或 BMNR 股价。
 - 未独立复核 1.223 亿枚 ETH 供应口径的原始来源，只采用稿件自己给出的分母。
+
+## 2026-12-24 20:20 UTC+8 更新来源
+- 原帖（`@BiteyeCN`，2026-12-24 18:16 UTC+8）：`https://x.com/BiteyeCN/status/2136043291904995505`
+- SEC 官方 Form DEF 14A（2026-12-22）：`https://www.sec.gov/Archives/edgar/data/1829311/000149315226057915/formdef14a.htm`
+- 媒体交叉核验：CNBC（2026-12-23 `https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html`）、Unchained（2026-12-24 `https://unchainedcrypto.com/tom-lee-says-bitmines-board-not-he-designed-his-188-million-pay-package/`）。

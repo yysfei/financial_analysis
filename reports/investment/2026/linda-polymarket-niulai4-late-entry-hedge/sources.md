@@ -29,3 +29,7 @@
 
 - [五分钟 BTC 微观结构](../../../arbitrage/2026/polymarket-5m-btc-microstructure/README.md)
 - [stepahead 完整集合](../../../arbitrage/2026/mash3ry-polymarket-stepahead-complete-set/README.md)
+
+## 2026-12-24 20:20 UTC+8 更新来源
+- 再次推广帖（`@linda6248130564`，2026-12-24 17:15 UTC+8）：`https://x.com/linda6248130564/status/2136027914479239493` 与返佣跟帖 `2136027917213921443`（`?via=k3H86f8`）
+- Polymarket Data API v2（2026-12-24 20:15 UTC+8 实测，`0x44832d0d2ec11187c1e77d786feb15f6a50254c6`）：`ALL pnl: 117956.400452`, `volume: 9346655.000952`; `MONTH pnl: 16648.856763`, `volume: 2720811.987745`; `value: 1173.5282`。

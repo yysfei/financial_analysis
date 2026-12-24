@@ -12,3 +12,7 @@
   - `https://data-api.polymarket.com/v2/leaderboard?timePeriod=all&user=0xb74711992caf6d04fa55eecc46b8efc95311b050` → `pnl: 993036.42`, `volume: 31563746.98`, `rank_pnl: 198`, `rank_volume: 949`
   - `https://data-api.polymarket.com/v2/leaderboard?timePeriod=all&user=0x65f7226a82e093e5115e47ec2f4f7e733cd28b98` → `pnl: 156173.38`, `volume: 2554258.63`, `rank_pnl: 1398`, `rank_volume: 10027`
   - `https://data-api.polymarket.com/v2/leaderboard?timePeriod=all&user=0xadc1df72951c02bc37da9d8d27d4f2f3c782c19b` → `pnl: 25355.82`, `volume: 2184247.70`, `rank_pnl: 7120`, `rank_volume: 11575`
+
+## 2026-12-24 20:20 UTC+8 更新来源
+- 原帖（`@linda6248130564`，2026-12-24 18:51 UTC+8）：`https://x.com/linda6248130564/status/2136052039738429656` 与返佣跟帖 `2136052042800226494`（`?via=k3H86f8`）
+- Polymarket Data API v2（2026-12-24 20:15 UTC+8 实测，`0x8a4c788f043023b8b28a762216d037e9f148532b`）：`ALL pnl: 1259420.593502`, `volume: 110688215.665045`; `MONTH pnl: 178749.467160`, `volume: 5948681.813650`; `value: 464443.0971`；近期 `activity` 检出多笔 Ornn B200/B300 `No` 合约成交。
