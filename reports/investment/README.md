@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-24 | [实质更新] @MrRyanChi（简介标注 Try @WarholTrade，存在关联方利益冲突）转发 @WarholTrade 宣布支持 BNB Chain 20 个协议（共 8 链 60+ 应用）与「发薪日」复合资金流：一手核验 metrics.warhol.trade 仅 137 用户、累计成交额 $52,723（笔均 ~$57.7）、GitHub 0 Stars，仍属极早期托管 Beta；本次新增绕过人工确认的 Autopilot 模式、隐私转账与代币化美股，托管/提示注入/高息池智能合约与合规风险显著升级，仅宜借鉴其只读多协议比价思路 | [Warhol MCP 托管多链钱包（2026-12-24 BNB Chain 与 Autopilot 更新）](2026/mrryanchi-warhol-solana-wallet-mcp/README.md) |
 | 2026-12-24 | @chenke20266 推荐 5 个「近期超活跃」开源 AI 量化与交易工具：一手 GitHub 核验显示仅 TradingGoose-Studio（175 Stars、AGPL-3.0、12-23 推送）与 awesome-agentic-trading（MIT、12-23 推送）真实活跃；Aminoid-Alpha（2 Stars、09-15 停更）实为无任何源码的纯 Markdown 文档库，与原帖宣称的 Rust/MCP/Tauri 系统严重不符；QuantDinger 已停更 3.5 个月，SmartMoneyAITrader 仅 1 Star 且标注实盘未验收、无许可证 | [@chenke20266 5 个开源 AI 量化与交易工具核验](2026/chenke-five-open-source-ai-quant-tools/README.md) |
 | 2026-12-24 | @irongiantXBT 宣称用 Grok Bot 4-Bot 60-Agent 在 Polymarket BTC 5m 盘借 60 秒 Chainlink TWAP 规则 27 天赚 $12,640：官方文档证实 2026-08-14 起 5m 盘确已切至 60s Chainlink TWAP 且 Taker 费率系数 0.05（12-18 延迟降至 100ms），但原帖零钱包地址、零代码、引流至无关生活效率旧文，且 $18–$140 单笔下注与「最差日仅亏 -$44」严重自相矛盾，业绩未获证实 | [@irongiantXBT Polymarket BTC 5 分钟 60s TWAP 自动交易宣传核验](2026/irongiant-polymarket-btc-5m-twap-grokbot/README.md) |
 | 2026-12-24 | @RachidSettas 金融危机「上下半场」大类资产轮动框架（上半场去杠杆 现金>黄金>房产>股票；下半场放水 黄金/优质股票>房产>现金）：2008/2020/1997 历史回撤区间大致属实，作为通缩型流动性危机风险管理认知有用，但缺失量化换场阈值、未覆盖滞胀/加息型熊市（如 1970s/2022）及房产高交易摩擦，不可直接作为机械择时指令 | [@RachidSettas 金融危机「上下半场」大类资产轮动框架评估](2026/rachidsettas-financial-crisis-two-halves-allocation/README.md) |
@@ -232,7 +233,6 @@
 | 2026-12-12 | StAlpha 把 OpenAI 收入不及预期解读为 AI 算力链条转向信贷驱动、相关股票是表外承诺的劣后级权益：收入落后内部目标有媒体转述可对，「大客户支出两周暴跌 95%」未核到；是风险分析，不是买卖规则 | [OpenAI 收入不及预期与 AI 信用链条](2026/stalpha-openai-revenue-credit-chain/README.md) |
 | 2026-12-12 | linda 称「自研足球预测机器人实测胜率超越博彩公司」：ELO、xG、集成模型、三方 KL 分歧和凯利仓位只是组件清单，没有账户、代码、回测或胜率数字 | [linda 的足球预测分歧机器人](2026/linda-polymarket-football-divergence-bot/README.md) |
 | 2026-12-12 | HenryinvestX 续帖按震荡、下跌、上涨、布林收口区分做T：补上适用环境，但趋势、支撑和压力仍未定义，没有收益记录，结论不变 | [A 股做T（续帖更新）](2026/henryinvest-ashare-intraday-t/README.md) |
-| 2026-12-12 | MrRyanChi 推荐的 Warhol MCP 被说成「数据聚合物」，官网写明它是给 AI 的托管 Solana 钱包：私钥由 Warhol 保管，可准备永续、兑换、质押和预测市场交易，普通交易需用户在卡片上确认，但预先批准的定投与止损可连续自动执行。工具本身不产生收益 | [Warhol MCP 托管 Solana 钱包](2026/mrryanchi-warhol-solana-wallet-mcp/README.md) |
 | 2026-12-12 | mm_options 整理的六个自然语言交易工具：RockFlow、长桥、moomoo 的官方说明要求用户确认订单；Alpaca MCP 默认模拟盘但说明未写逐笔确认；IBKR 自主交易在专用分区内可不逐笔确认；Public Agents 未核。是执行工具，不是盈利方法 | [自然语言交易工具对比](2026/mm-options-natural-language-trading-tools/README.md) |
 | 2026-12-12 | linda 称量化基金离职朋友的两页 Polymarket 笔记一年赚 40 万美元、OpenClaw 机器人 4 天每天约 150 美元：附图是 LMSR 定价与贝叶斯更新讲义的第 1、3 页（共 7 页），b ln2 约 69,315 与 EV = p̂ − p 可复算；入场条件被截断，没有账户、代码或成交 | [linda 的 Polymarket LMSR 与贝叶斯笔记](2026/linda-polymarket-lmsr-bayesian-notes/README.md) |
 | 2026-12-12 | Rachid 转述「超级巨头扎堆 IPO 时先看是否该减仓」：中国石油 2007 年上市首日开盘 48.6 元可对新华社报道；发行人择时与流动性分流是常见观察，但没有样本、阈值或减仓规则 | [超级 IPO 扎堆与减仓提示](2026/rachidsettas-mega-ipo-exit-window/README.md) |

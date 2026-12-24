@@ -1,6 +1,6 @@
 # MrRyanChi 推荐的 Warhol MCP 不是「数据聚合物」，而是给 AI 配一个托管的 Solana 钱包：能准备永续、兑换、质押和预测市场交易，本身不产生收益
 
-- 归档日期：2026-12-12 Asia/Shanghai（04 时扫描）
+- 归档日期：2026-12-12 Asia/Shanghai（04 时扫描）；**最近实质更新：2026-12-24 Asia/Shanghai（08 时扫描）**
 - 市场与标的：Solana 上的加密资产。官网列出的能力包括：经 Jupiter 买卖 Solana 代币（路由覆盖 Raydium、Orca、Meteora、Pump 等）、Phoenix 上 116 个永续市场（SOL、BTC、迷因币、股票和黄金，可带杠杆）、SOL 质押（JitoSOL、mSOL、INF 等）、World 预测市场的 YES/NO、pump.fun 新币与发币、限价单、止损和定投。研究数据来自 CoinGecko，覆盖其追踪的各条链
 - 策略类型：金融工具与自动化执行接口评估。不是套利，也不是交易策略；工具本身不包含任何盈利逻辑
 - 案例时间：[@MrRyanChi](https://x.com/MrRyanChi/status/2131480572526559239) 发布于 2026-12-12 04:05:44 Asia/Shanghai（2026-12-11T20:05:44Z），引用官方账号 [@WarholTrade](https://x.com/WarholTrade/status/2131051663431450951) 2026-12-10 23:41:24 Asia/Shanghai（2026-12-10T15:41:24Z）的接入说明
@@ -63,3 +63,40 @@
 ## 来源
 
 见 [sources.md](sources.md)。所有时间均为北京时间（UTC+8），除非另有注明。
+---
+
+## 2026-12-24 重要更新：扩展至 BNB Chain 等 8 条链、新增「发薪日」复合资金流与 Autopilot 自动执行模式
+
+- 更新日期：2026-12-24 Asia/Shanghai（08 时扫描）
+- 触发来源：[@MrRyanChi](https://x.com/MrRyanChi/status/2135835262760755257) 于 2026-12-24 04:29（UTC+8）转发 [@WarholTrade](https://x.com/WarholTrade/status/2135659596739903507)（原帖发布于 2026-12-23 16:51 UTC+8），并于 04:36（UTC+8）[发帖](https://x.com/MrRyanChi/status/2135837028373688699)向 X 算法推荐 @WarholTrade。
+- 本次扫描覆盖：2026-12-24 04:18 至 08:12（UTC+8），时间线 76 条（1 页取完，since_id `2135830837086011420`），书签 100 条（0 新增）。
+
+### 1. 实质变化与新证据
+
+1. **多链与协议版图大幅扩张（Solana 单链 → 8 条链、60+ 应用）**（A）：
+   - 官网（`warhol.trade`）与官方 GitHub 仓库（`warhol-trade/warhol`）显示，Warhol 已从 2026-12-12 时的 Solana 单链钱包扩展至 **8 条链**（BNB Chain、Solana、Base、Ethereum、Arbitrum、Optimism、Polygon、Robinhood Chain），提供一个 Solana 地址与一个通用 EVM 地址。
+   - **BNB Chain 接入约 20 个生态协议**：借贷/生息（Aave、Venus Protocol、Lista DAO、Unitas、Aster、Saturn、Lorenzo）、现货兑换（PancakeSwap、Thena）、永续合约（Aster、HertzFlow）、预测市场（predict.fun、42、Myriad、Probable）、Meme 发币（Four.meme、Flap）、BNB 质押（原生/slisBNB/ankrBNB/BNBx/asBNB）、代币化美股（AlloX）以及隐私转账（Railgun 0zk、Hinkal、Zcash）。Solana 侧 Phoenix 永续市场由 116 个增至 124 个。
+2. **新增「发薪日（Payday）」自然语言复合工作流**（A）：
+   - 原帖示例用一句自然语言拆解 400 USDT：100 USDT 链上转账、200 USDT 在 Aave / Venus / Lista DAO 中自动匹配当日最高利率生息、90 USDT 经 CoinGecko 校验价格后在 PancakeSwap 换为 BNB、10 USDT 在 predict.fun 下注 BNB 次日涨跌。
+   - **盈利来源与策略类型界定**：这属于**加密现金管理 + 多协议收益率路由 + 方向性现货/二元期权式预测下注**的混合执行接口，并非套利；工具本身不创造超额收益（Alpha），生息部分收益来自借贷市场资金需求与协议激励，BNB 现货与 predict.fun 下注均为纯方向性风险敞口。
+3. **一手运营体量核验（极早期 Beta，体量很小）**（A）：
+   - 官网 README 嵌入的实时指标页 `https://metrics.warhol.trade/kpis-light.svg`（截至 2026-12-24 08:09 UTC+8）显示：累计用户 **137 人**（本周新增 65 人，+27%）、累计成交额 **$52,723**（其中本周 $52,183，+17,349%）、累计交易 **914 笔**（本周 774 笔，笔均约 **$57.7**）、AI 工具调用 **8,675 次**。
+   - 官方 GitHub 仓库 `warhol-trade/warhol` 截至核验时为 **0 Stars / 0 Forks**。各项数据表明该项目处于极早期小额测试阶段，尚未经受大规模资金与极端行情检验。
+4. **利益冲突重大更新**（A）：
+   - 2026-12-12 归档时 @MrRyanChi 与 Warhol 的关联关系记为「未知」。本次核验其 X 个人简介明确写有 `Ryan Chi. Average Founder (22 yo). Try @WarholTrade`，且连续多日高频转发、喊话算法推广 @WarholTrade。**存在明确的创始/核心关联方推广利益冲突**，其背书不可视为独立第三方实测。
+
+### 2. 成本结构与风险变化（重点关注）
+
+- **收益口径与完整成本**：
+  - 官网称 Beta 期平台免手续费且支持 **Gasless**（无需自备 Gas 代币），仅收取各底层协议费用（Phoenix/Aster Taker 费、DEX 滑点、Bonding Curve 费用等）（A）。但 **Gasless 代付/中继机制的隐性点差、跨链桥 Relay 费用以及 Beta 结束后的抽成比例均未披露（未知）**；借贷协议 APY 随池子利用率动态变化，并非固定收益。
+- **关键风险升级**：
+  1. **新增 Autopilot 自动执行模式（风险显著上升）**：12-12 时普通交易均需用户按住确认卡片；当前官网明确新增 **Autopilot**（在网页钱包中开启，非对话内开启），允许在单笔与单日上限内的交易**无需人工按住确认直接执行**（仅转账、发币和新建自动化仍需按住确认）（A）。一旦开启 Autopilot，LLM 提示注入、行情误读或路由错误将直接导致实盘资金不可逆损失。
+  2. **托管架构与措辞变化**：私钥仍由 Warhol 独立签名服务加密托管，属**中心化托管钱包**；但 FAQ 措辞较 12-12 明显弱化（不再强调「只放小额资金」，改称「never been better protected… you can withdraw everything at any time」）。在累计用户仅 137 人、无公开第三方安全审计报告的阶段，平台跑路、私钥签名服务被攻破或停服风险极高。
+  3. **「自动选最高年化」的尾部风险**：单纯按 DefiLlama / 协议实时利率将资金路由至最高 APY 池（如跨 Aave、Venus、Lista、Unitas、Saturn、Lorenzo），会系统性暴露于**智能合约漏洞、小众生息稳定币脱锚、赎回流动性冻结及激励代币贬值**，名义高息往往对应高尾部风险。
+  4. **多桶风险混同**：将低风险转账、DeFi 借贷、现货买币与高方差预测下注打包进同一条自然语言指令，易诱发非理性仓位配置。
+  5. **合规与制裁风险上升**：新增 Railgun（0zk）/ Hinkal / Zcash 隐私转账、AlloX 代币化美股与多个链上预测市场，叠加中心化托管钱包属性，面临更高的跨境金融监管、地区封禁与账户冻结不确定性（可用地区与运营主体仍未知）。
+
+### 3. 可执行性与自动化/AI 辅助边界（更新结论）
+
+- **不建议实盘大额托管或开启 Autopilot**：即便技术上已支持跨 8 链一键准备与自动执行，鉴于极早期体量（$52.7K 累计成交额）、托管私钥风险、未公开安全审计与合规不确定性，**当前仅具备「观察级 / 极小额体验级」意义，不构成可信赖的资产配置或收益自动化方案**。
+- **合理的 AI 辅助边界**：可借鉴其「CoinGecko + DefiLlama + 多协议利率聚合比对」的**只读投研思路**，通过公开 API 自行搭建只读看板与收益率/风险筛选器；实际资金调度应使用自托管钱包与确定性脚本或人工多签执行，不将托管私钥与 Autopilot 权限交给对话式 LLM。按本例行研究红线，本轮未连接钱包、未授权 MCP、未入金或下单。
