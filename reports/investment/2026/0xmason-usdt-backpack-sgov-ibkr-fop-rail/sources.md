@@ -7,3 +7,7 @@
 - 一手官方核验：[Brokerage Transfers | Backpack Exchange](https://support.backpack.exchange/backpack-securities/brokerage-transfers)（2026-12-22 读取，确认 DTC FOP、整股、0 费用、3–10 工作日、同名要求及美/英/加/澳/日/阿联酋/欧盟排除条款）。
 - 2026-12-24 实质更新原帖（实测 1 个工作日到账、零手续费、不支持嘉信）：@0xmason，2026-12-24 08:30 Asia/Shanghai
   - https://x.com/0xmason/status/2135895734704644515
+
+- 2026-12-24 12:44 UTC+8 关键税务/成本基础补充：[@xzjianyu (2135959769521475863)](https://x.com/xzjianyu/status/2135959769521475863)（指出 FOP 到账后 IBKR 买入成本显示 `0.00` 及 `转账持仓 → 更新成本基础` 操作步骤）
+- 2026-12-24 13:00 UTC+8 完整实操长文：[@0xmason (2135963765988569503)](https://x.com/0xmason/status/2135963765988569503)（X Article `2135804892162019329`，含 `RQD Clearing LLC #4305 / TREKLABS30`、`储存金融机构资讯？` 避坑与推荐码 `mason` 利益冲突）
+- 一手官方核验：Interactive Brokers FAQ《*How do I update cost basis information for transferred securities via Free of Payment of Global Securities?*》（确认 FOP 需手动补录成本基础）

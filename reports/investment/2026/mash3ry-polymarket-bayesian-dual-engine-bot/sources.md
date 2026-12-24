@@ -13,3 +13,10 @@
   - `https://data-api.polymarket.com/v2/value?user=0xb55fa1296e6ec55d0ce53d93b9237389f11764d4`（`value: 22382.7021`）
   - `https://data-api.polymarket.com/v2/positions?user=0xb55fa1296e6ec55d0ce53d93b9237389f11764d4&limit=200&sizeThreshold=0`
   - `https://data-api.polymarket.com/v2/activity?user=0xb55fa1296e6ec55d0ce53d93b9237389f11764d4&limit=200`
+
+- 2026-12-24 14:37 UTC+8 新帖（`@mash3ry` 改称「高频返佣套利」）：`https://x.com/mash3ry/status/2135988112769847304` 及跟帖 `https://x.com/mash3ry/status/2135988116272128073`（附 `?via=wan`）
+- Polymarket Data API v2 复测（2026-12-24 16:20 UTC+8）：
+  - `ALL`：`pnl: +18470.617182`, `volume: 185001889.26955912`, `rank_pnl: 9361`, `rank_volume: 104`
+  - `MONTH`：`pnl: +98620.978832`, `volume: 22396683.715383`, `rank_pnl: 225`, `rank_volume: 38`
+  - `value`：`10591.3331`
+- Polymarket 官方 Maker Rebates 文档核验（2026-12-24）：`https://docs.polymarket.com/programs/maker-rebates`（确认每日 pUSD 发放、30 日加权做市量 $200,000 起步、由 Taker Fee 资助）
