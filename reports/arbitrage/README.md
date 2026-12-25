@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-26 | @mash3ry 转述 / @xmayeth（spreadmap.io 创始人，强利益冲突）Sportsbook × Polymarket 跨平台体育套利核验：Polymarket 体育 5% Taker 费率与 $k_{\min}$ 公式成立，但「日赚 $400」资金周转门槛高，且离岸加密博彩平台限额/冻资与跨平台结算规则错配风险突出 | [Sportsbook × Polymarket 跨平台体育套利核验](2026/xmayeth-mash3ry-polymarket-sportsbook-arb-spreadmap/README.md) |
+| 2026-12-26 | **更新**（系列续篇《风控篇》）：@chenxiemin 补充单所归零可承受上限、止损防掀桌与肥尾反重仓三条套利风控红线 | [CEX 加密套利选所风控框架与六大子系统评估（含风控篇更新）](2026/chenxiemin-cex-arb-venue-selection/README.md) |
 | 2026-12-25 | @linda6248130564 推介 Polymarket 双向成对挂单套利钱包 `@thesidehustle`（`0x80eff2fa…`）：实测 ALL PnL +$65,363 比宣称 $92,564 低 29.4%，$16.03M 成交下净边际仅 0.41%，严禁使用跟单 Bot | [@thesidehustle 双向挂单套利审计](2026/linda-polymarket-thesidehustle-complete-set-audit/README.md) |
 | 2026-12-21 | 更新（系列续篇《策略篇》）：@chenxiemin 补充 CEX 套利与做市利润本质——资金费率套利等同“卖保险”（平时收保费、极端行情赔尾部），做市仅靠速度或库存风险盈利，扣费后属负和博弈；核验其推荐的 1Token《Crypto Funds 101：资金费率套利》与 Hummingbot 公开资料属实，进一步印证“策略代码可抄、风控边界不可抄” | [CEX 加密套利选所风控框架与六大子系统评估（含策略篇更新）](2026/chenxiemin-cex-arb-venue-selection/README.md) |
 | 2026-12-21 | 新书签：@Pengran1217「格鲁吉亚 Bank of Georgia + 哈萨克斯坦 + Wise 跨境 USDT 套利」核验：OECD 2025 评审证实格鲁吉亚 CRS 框架已落地（非“还差 3–5 年”）、NBK 2026-12 USD/KZT 约 464–470（470 KZT 仅 ~0.6% 毛利），且路径涉及“隔离黑米”、发展人头、无限开 Wise 与对俄渠道，属严重反洗钱与制裁刑事红线，明确负面、禁止执行 | [Pengran1217 格鲁吉亚/哈萨克斯坦/Wise 跨境 USDT 套利高危合规核验](2026/pengran1217-georgia-kazakhstan-wise-usdt-otc/README.md) |

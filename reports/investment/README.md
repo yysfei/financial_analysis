@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-26 | @RohOnChain / @DonutAI Donut D0 + Torus AI 投研框架评估：12-24 异步后台研究与 Side Chat 属实、免入金可做初筛，但新币永续 24h 做空 7 天示例（16 样本中 9 个先触 3x 强平）暴露剧烈轧空风险，且实盘需平台充币托管、回测闭源黑盒，仅宜借鉴只读研报范式 | [Donut D0 + Torus AI 交易研究框架评估](2026/rohonchain-donut-d0-torus-ai-trading-harness/README.md) |
+| 2026-12-26 | **更新**：@0xmason 实测 IBKR iOS 10.25 版本 24/7 周末交易落地细节（12-26 09:00 UTC+8 开启、仅整股与限价单、定投不走周末） | [盈透 IBKR 美股 7×24 周末交易制度（含 10.25 更新）](2026/innomad-ibkr-24-7-bruce-ats/README.md) |
 | 2026-12-25 | 负面审计：@linda6248130564 / @0xAlbus「Grok Bot 难题交易台 5.5 小时 $80→$3,826」；官方 GitHub README 自认系只读事后择点模拟（不下单），普通 30m 出场 2.5x 反亏至 $65（-18.75%） | [Grok Bot 难题交易台负面审计](2026/0xalbus-linda-grok-hard-jobs-desk-audit/README.md) |
 | 2026-12-25 | @Dan1ro0 / @linda6248130564「Astra 10 公式 20 秒 BTC 量化」：投研验证范式扎实（扣成本 EV/滚动 OOS/剔除最好日），但无实证成绩、中文错配 Polymarket 且 20 秒级费率对散户致命 | [Astra 10 公式 20 秒 BTC 量化](2026/dan1ro0-linda-astra-10-formulas-20s-btc-quant/README.md) |
 | 2026-12-25 | 负面审计：@linda6248130564「Fomo 前十跟单 $10→$49,338」实为 3,600 笔累计投入 $36,000 赚 $13,338（+37.05% 非 4,933 倍），叠加事后选榜幸存者偏差与链上滑点，无实盘钱包 | [Fomo 前十跟单 $49,338 负面审计](2026/linda-fomo-top10-copy-trade-49338-audit/README.md) |
