@@ -11,3 +11,6 @@
 - 2026-12-24 12:44 UTC+8 关键税务/成本基础补充：[@xzjianyu (2135959769521475863)](https://x.com/xzjianyu/status/2135959769521475863)（指出 FOP 到账后 IBKR 买入成本显示 `0.00` 及 `转账持仓 → 更新成本基础` 操作步骤）
 - 2026-12-24 13:00 UTC+8 完整实操长文：[@0xmason (2135963765988569503)](https://x.com/0xmason/status/2135963765988569503)（X Article `2135804892162019329`，含 `RQD Clearing LLC #4305 / TREKLABS30`、`储存金融机构资讯？` 避坑与推荐码 `mason` 利益冲突）
 - 一手官方核验：Interactive Brokers FAQ《*How do I update cost basis information for transferred securities via Free of Payment of Global Securities?*》（确认 FOP 需手动补录成本基础）
+
+| [@0xmason 2136369604478079349](https://x.com/0xmason/status/2136369604478079349) | X 主页时间线只读 API | 2026-12-25 15:53 Asia/Shanghai | 1 股 SGOV 从 Backpack 转入 IBKR 首日 $0、次日自动补齐 $100.30 收盘价的实测 | 美国税务居民法定申报义务 | A |
+| [IBKR FAQ: Why is the cost basis of transferred positions incorrect?](https://www.interactivebrokers.com/support/faq/content/cost-basis-transferred-positions-incorrect-45150227) | 公开网页抓取 | 2026-12-25 16:16 Asia/Shanghai | 证实转出方未传成本价时 IBKR 默认以入账日收盘价补齐 | 各国本地税务合规细节 | A |

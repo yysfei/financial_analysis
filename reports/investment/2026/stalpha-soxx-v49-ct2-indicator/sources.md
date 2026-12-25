@@ -13,3 +13,6 @@
 - 正式发布帖（`@StAlphaResearch`，2026-12-24 19:29 UTC+8）：`https://x.com/StAlphaResearch/status/2136061681432473756`
 - X Article 完整正文（已读取 10,744 字）：`https://x.com/i/article/2136034620999446528`
 - TradingView Invite-Only 链接（2026-12-24 20:15 UTC+8 实测未登录返回 HTTP 404）：`https://www.tradingview.com/script/h2hMYTeQ-Street-Alpha-SOXX-Breadth-Cycle-Invite-Only/`
+
+| [@StAlphaResearch 2136328262293115132](https://x.com/StAlphaResearch/status/2136328262293115132) | X 主页时间线只读 API | 2026-12-25 13:08 Asia/Shanghai | 平安夜低量 WARN、B20/B50/B200 恶化、25 年 23 次 WARN 与大回撤覆盖率自述、Substack 试用引流 | 样本外实盘超额收益 | A（原文）/ B（作者自述回测） |
+| [@StAlphaResearch 2136331075098177940](https://x.com/StAlphaResearch/status/2136331075098177940) | X 主页时间线只读 API | 2026-12-25 13:19 Asia/Shanghai | 标普 500 收 7,431、连续 7 日广度为正、与半导体板块分化及期权资金流观察 | 专有期权大单过滤口径 | A |

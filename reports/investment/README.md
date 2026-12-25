@@ -10,6 +10,12 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-25 | @Amy6Tina（期权坤哥 SOBER）长文《暴跌 20% 买 call》四笔账期权风控框架核验：独立 BS 与 VIX=14.82 证实 IV Crush/Theta/TQQQ `3σ²` 损耗，但核心参数在付费墙后且无实盘对账单 | [@Amy6Tina 暴跌 20% 买 Call 四笔账](2026/amy6tina-drawdown-20pct-long-call-options/README.md) |
+| 2026-12-25 | @RachidSettas 白银「GSR > 80 + 两月跌超 30%」信号核验：12-24 金 $3,646.70 / 银 $42.42（GSR=85.97）属实，但两月跌幅锚点敏感且 27 年 `n=2` 无统计显著性 | [@RachidSettas 白银 GSR > 80 左侧信号](2026/rachidsettas-silver-gsr80-drawdown30-signal/README.md) |
+| 2026-12-25 | @linda6248130564 推介 `@totoro3miyazaki` 一手审计：近 30 天 +$2.01M 但历史累计仅 +$1.23M（此前亏 -$777k），实为 NBA/NHL 单边重仓体育鲸鱼，严禁跟单 | [@totoro3miyazaki 体育鲸鱼审计](2026/linda-polymarket-totoro3miyazaki-sports-whale-audit/README.md) |
+| 2026-12-25 | @mash3ry 推介 `@pleasebeprofitable` 一手审计：近 30 天 +$11,140 但历史累计仅 +$2,496（PnL/Vol 0.24%，此前亏 -$8,644），对滑点零容错 | [@pleasebeprofitable BTC 5m 审计](2026/mash3ry-polymarket-pleasebeprofitable-5m-btc-audit/README.md) |
+| 2026-12-25 | **更新**：@0xmason 实测 Backpack→IBKR 转 SGOV 次日自动补齐收盘价 $100.30 + IBKR 官方 FAQ 核验与税务边界说明 | [@0xmason Backpack→IBKR 成本价更新](2026/0xmason-usdt-backpack-sgov-ibkr-fop-rail/README.md) |
+| 2026-12-25 | **更新**：@StAlphaResearch 平安夜 SOXX 低量 WARN 触发、25 年回测覆盖率补充及标普 500 7 日正广度分化观察 | [@StAlphaResearch SOXX 广度更新](2026/stalpha-soxx-v49-ct2-indicator/README.md) |
 | 2026-12-25 | @Amy6Tina（期权坤哥）分享小账户「90% 胜率 Put Condor」四腿期权策略（卖-买-买-卖）：到期代数核验确认「不怕暴跌、怕温和下跌」凹槽结构真实成立；但关键参数（Delta/腿宽/Gap/DTE/三条出场阈值）与 SPY 算例锁在付费知识星球与微信课程引流漏斗内，缺乏实盘对账单且小账户四腿滑点佣金占比高，不可直接照搬或自动下单 | [@Amy6Tina 小账户 Put Condor 四腿期权策略核验](2026/amy6tina-put-condor-small-account-options/README.md) |
 | 2026-12-25 | @mash3ry 推介「Polymarket 足球预测机器人 `@stepahead` 跨市场套利」（附 `?via=wan` 返佣）：一手核验 `@stepahead` 公开主页实为高频交易「Bitcoin Up or Down」5 分钟加密盘（36,697 市场、单笔 0.6–0.9 股），与足球模型完全不符，属严重归因错配（社区亦交叉印证），严禁跟单或连接钱包 | [@mash3ry 足球预测机器人 @stepahead 负向审计](2026/mash3ry-polymarket-stepahead-football-bot-audit/README.md) |
 | 2026-12-25 | @mash3ry 推介「Polymarket 体育盘巨兽 `@ndb1` 10 个月零亏损」（附 `?via=wan` 返佣）：一手核验注册于 2026-03、总成交额 $163.3M（疑把 PnL +$5.2M 误写成累计投注 510 万）、最大单笔 $3.1M，且持仓含政治盘 J.D. Vance 2028 双边等额对冲（Yes/No 各 50 万股 @ 50¢），同日还被另一号套壳为「仅 6 市场空 BTC」，严禁跟单 | [@mash3ry Polymarket 体育盘巨兽 @ndb1 负向审计](2026/mash3ry-polymarket-ndb1-sports-whale-audit/README.md) |
