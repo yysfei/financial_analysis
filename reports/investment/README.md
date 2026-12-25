@@ -10,6 +10,12 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-25 | 负面审计：@linda6248130564 / @0xAlbus「Grok Bot 难题交易台 5.5 小时 $80→$3,826」；官方 GitHub README 自认系只读事后择点模拟（不下单），普通 30m 出场 2.5x 反亏至 $65（-18.75%） | [Grok Bot 难题交易台负面审计](2026/0xalbus-linda-grok-hard-jobs-desk-audit/README.md) |
+| 2026-12-25 | @Dan1ro0 / @linda6248130564「Astra 10 公式 20 秒 BTC 量化」：投研验证范式扎实（扣成本 EV/滚动 OOS/剔除最好日），但无实证成绩、中文错配 Polymarket 且 20 秒级费率对散户致命 | [Astra 10 公式 20 秒 BTC 量化](2026/dan1ro0-linda-astra-10-formulas-20s-btc-quant/README.md) |
+| 2026-12-25 | 负面审计：@linda6248130564「Fomo 前十跟单 $10→$49,338」实为 3,600 笔累计投入 $36,000 赚 $13,338（+37.05% 非 4,933 倍），叠加事后选榜幸存者偏差与链上滑点，无实盘钱包 | [Fomo 前十跟单 $49,338 负面审计](2026/linda-fomo-top10-copy-trade-49338-audit/README.md) |
+| 2026-12-25 | @RachidSettas「Deribit 圣诞节百亿美元 BTC 期权交割」核验：实测到期 $10.08B（OI 39.1%）、TWAP 结算 $49,697（低于 $60k Max Pain 17.2%），高行权价 Call 归零但裸卖 Call 具肥尾风险 | [Deribit 圣诞 BTC 期权交割](2026/rachidsettas-deribit-dec25-btc-options-expiry/README.md) |
+| 2026-12-25 | @0xmason「致富证券 12 月开户返现」核验：SFC CE BWN872 属实，但 HK$88/HK$200 均为股票现金券（HK$200 分 4 个月逐月解锁）且含静默回收条款，净回报受摩擦成本稀释 | [致富证券 12 月开户返现核验](2026/0xmason-chief-securities-hk-promo-audit/README.md) |
+| 2026-12-25 | 更新：@Vincent42_biu 2026 中国量化监管复盘，核实 07-31 机房局域网转广域网、01-12 HKEX 北向程序化报告及期货程序化处罚征求意见均属实，极速通道持续收窄 | [Vincent42_biu 2026 量化监管更新](2026/vincent42-miniqmt-shutdown-retail-quant-compliance/README.md) |
 | 2026-12-25 | @Amy6Tina（期权坤哥 SOBER）长文《暴跌 20% 买 call》四笔账期权风控框架核验：独立 BS 与 VIX=14.82 证实 IV Crush/Theta/TQQQ `3σ²` 损耗，但核心参数在付费墙后且无实盘对账单 | [@Amy6Tina 暴跌 20% 买 Call 四笔账](2026/amy6tina-drawdown-20pct-long-call-options/README.md) |
 | 2026-12-25 | @RachidSettas 白银「GSR > 80 + 两月跌超 30%」信号核验：12-24 金 $3,646.70 / 银 $42.42（GSR=85.97）属实，但两月跌幅锚点敏感且 27 年 `n=2` 无统计显著性 | [@RachidSettas 白银 GSR > 80 左侧信号](2026/rachidsettas-silver-gsr80-drawdown30-signal/README.md) |
 | 2026-12-25 | @linda6248130564 推介 `@totoro3miyazaki` 一手审计：近 30 天 +$2.01M 但历史累计仅 +$1.23M（此前亏 -$777k），实为 NBA/NHL 单边重仓体育鲸鱼，严禁跟单 | [@totoro3miyazaki 体育鲸鱼审计](2026/linda-polymarket-totoro3miyazaki-sports-whale-audit/README.md) |
