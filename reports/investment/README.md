@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-26 | @mash3ry 介绍 Polymarket 天气盘账户 @241532532432：账户真实，近期以城市最高气温盘为主且同时买 YES 和 NO。宣传总盈利 $32,045 接近 economic/trade PnL，但不等于排行榜全期约 $121,338；「低价是」概括不了近期 Yes 中位价约 0.54。带 via=wan。不是已验证系统，不应连接钱包或自动下单 | [天气盘 @241532532432](2026/mash3ry-polymarket-241532532432-weather-no-yes/README.md) |
+| 2026-12-26 | @Kvran_w 财报前双边 10 倍永续：止盈 5%、止损 3%。9 笔自选样本合计 +16,322 算术成立，但无成交记录，作者承认更长回测可能亏损。不是套利，不适合自动下单 | [财报前双边永续赌波动](2026/kvran-earnings-perp-long-volatility/README.md) |
+| 2026-12-26 | @Vincent42_biu 转述券商 AI 炒股机器人：频率上升可与 Bloomberg 报道对上，但报道没有给出 AI 用户收益更差的对照。「收益不理想」是推论。不是可执行策略 | [券商 AI 交易机器人与换手](2026/vincent42-broker-ai-trading-bots-turnover/README.md) |
 | 2026-12-26 | @RohOnChain / @DonutAI Donut D0 + Torus AI 投研框架评估：12-24 异步后台研究与 Side Chat 属实、免入金可做初筛，但新币永续 24h 做空 7 天示例（16 样本中 9 个先触 3x 强平）暴露剧烈轧空风险，且实盘需平台充币托管、回测闭源黑盒，仅宜借鉴只读研报范式 | [Donut D0 + Torus AI 交易研究框架评估](2026/rohonchain-donut-d0-torus-ai-trading-harness/README.md) |
 | 2026-12-26 | **更新**：@0xmason 实测 IBKR iOS 10.25 版本 24/7 周末交易落地细节（12-26 09:00 UTC+8 开启、仅整股与限价单、定投不走周末） | [盈透 IBKR 美股 7×24 周末交易制度（含 10.25 更新）](2026/innomad-ibkr-24-7-bruce-ats/README.md) |
 | 2026-12-25 | 负面审计：@linda6248130564 / @0xAlbus「Grok Bot 难题交易台 5.5 小时 $80→$3,826」；官方 GitHub README 自认系只读事后择点模拟（不下单），普通 30m 出场 2.5x 反亏至 $65（-18.75%） | [Grok Bot 难题交易台负面审计](2026/0xalbus-linda-grok-hard-jobs-desk-audit/README.md) |
