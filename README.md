@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-27 | @waveking1314 的 252 套交易算法是 51bodila 仓库的中文整理。按算法计，123 个日线算法中 10 个扣费后为正，双动量和噪声过滤均线在两个市场都为正；是回测工具，不是实盘成绩 | [252 套交易算法中文库](reports/investment/2026/waveking-allencake-252-trading-algorithms/README.md) |
+| 2026-12-27 | @RachidSettas 把政策扶持、企业盈利和买入估值分开：假设账算术成立；这是选股前的风险过滤，不是买卖规则，口述案例没有可复核的板块收益 | [政策主题、盈利兑现与估值](reports/investment/2026/rachidsettas-policy-theme-valuation-earnings-check/README.md) |
 | 2026-12-26 | @RachidSettas 金银五年持有与翻倍卖一半：12 月 24 日金银报价和三季度央行购金 321 吨大体可对；335 组实验未复算，不能当成已验证配置规则 | [金银五年持有与翻倍卖一半](reports/investment/2026/rachidsettas-gold-silver-five-year-hold-half-exit/README.md) |
 | 2026-12-26 | @freeman1266 开源 Quad25：4×25% 与 35%/15% 调整带和公开介绍一致；是再平衡工具，不是提高收益的系统。帖子模型名单与仓库 README 不一致 | [Quad25 永久投资组合](reports/investment/2026/freeman1266-quad25-permanent-portfolio/README.md) |
 | 2026-12-26 | @Vincent42_biu 用大奖章说明胜率刚过一半也可以赚钱：50.75% 引语可见于书摘；这是原则，散户无法复制大奖章 | [大奖章低胜率与微弱优势](reports/investment/2026/vincent42-medallion-winrate-small-edge/README.md) |
