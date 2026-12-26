@@ -10,6 +10,11 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-26 | @mash3ry 称 BeefSlayer 天气交易赚破 10 万美元：排行榜约 +9.87 万美元、成交量约 270 万可对；近期买入偏低温价，97% 胜率未核验。带 via=wan | [天气盘 BeefSlayer](2026/mash3ry-polymarket-beefslayer-weather/README.md) |
+| 2026-12-26 | @mash3ry 称 go1000 专啃 2 美分尾部：排行榜全期约 +18.13 万美元；近期买入大多高于 0.95，不能概括成只买尾部。带 via=wan | [go1000 尾部宣传与近期高价买入](2026/mash3ry-polymarket-go1000-tail-vs-high-price/README.md) |
+| 2026-12-26 | @Vincent42_biu 拆幻方指增与量化多头：退出对冲有 2024 年报道支持；容量解释合理但规模数字未核验 | [幻方纯多头指增与策略容量](2026/vincent42-highflyer-long-only-index-enhancement-capacity/README.md) |
+| 2026-12-26 | @Kvran_w 转发 Wyckoff 五阶段抄底：事后叙事，不能当作 BTC 底部买点 | [Wyckoff 五阶段与 BTC 底部判断](2026/0xreflection-kvran-wyckoff-btc-bottom-phases/README.md) |
+| 2026-12-26 | @RachidSettas 的 2007/2026 类比：部分宏观数字可对，但不能推出危机重演；现金缓冲是风险提醒，不是择时规则 | [2026 与 2007 类比及现金缓冲](2026/rachidsettas-2026-vs-2007-crisis-analogy-cash-buffer/README.md) |
 | 2026-12-26 | @mash3ry 介绍 Polymarket 天气盘账户 @241532532432：账户真实，近期以城市最高气温盘为主且同时买 YES 和 NO。宣传总盈利 $32,045 接近 economic/trade PnL，但不等于排行榜全期约 $121,338；「低价是」概括不了近期 Yes 中位价约 0.54。带 via=wan。不是已验证系统，不应连接钱包或自动下单 | [天气盘 @241532532432](2026/mash3ry-polymarket-241532532432-weather-no-yes/README.md) |
 | 2026-12-26 | @Kvran_w 财报前双边 10 倍永续：止盈 5%、止损 3%。9 笔自选样本合计 +16,322 算术成立，但无成交记录，作者承认更长回测可能亏损。不是套利，不适合自动下单 | [财报前双边永续赌波动](2026/kvran-earnings-perp-long-volatility/README.md) |
 | 2026-12-26 | @Vincent42_biu 转述券商 AI 炒股机器人：频率上升可与 Bloomberg 报道对上，但报道没有给出 AI 用户收益更差的对照。「收益不理想」是推论。不是可执行策略 | [券商 AI 交易机器人与换手](2026/vincent42-broker-ai-trading-bots-turnover/README.md) |

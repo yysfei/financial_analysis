@@ -7,3 +7,4 @@
 - 1Token 资金费率套利入门（已核验原文，2024-08-28）：https://blog.1token.tech/crypto-fund-101-funding-fee-arbitrage-strategy/
 
 - 2026-12-26 续篇更新（《风控篇》）：[@chenxiemin (2136483984943243542)](https://x.com/chenxiemin/status/2136483984943243542)（2026-12-25 23:27 UTC+8）
+- 2026-12-26 续篇更新（《风控篇（二）—— 风控实战》）：[@chenxiemin (2136728352769872204)](https://x.com/chenxiemin/status/2136728352769872204)（2026-12-26 15:38 UTC+8）

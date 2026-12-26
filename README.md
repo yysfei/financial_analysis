@@ -9,6 +9,12 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-26 | 更新（《风控篇（二）》）：@chenxiemin 补充风控与策略独立取数、3 个所内期现加 4 个跨所永续并分散到 593 个交易对、按流动性分档限额，以及 6 类电话告警；作者承认仍未躲开 Gate 回滚现货导致的合约爆仓，事故无工单 | [CEX 加密套利选所风控框架（含风控实战更新）](reports/arbitrage/2026/chenxiemin-cex-arb-venue-selection/README.md) |
+| 2026-12-26 | @mash3ry 称 BeefSlayer 天气交易赚破 10 万美元：排行榜全期约 +9.87 万美元、成交量约 270 万，量级可对；近六天买入更多在低价，80–95 美分不是主体，97% 胜率未核验。带 via=wan | [天气盘 BeefSlayer](reports/investment/2026/mash3ry-polymarket-beefslayer-weather/README.md) |
+| 2026-12-26 | @mash3ry 称 go1000 专啃 2 美分尾部、单月 15.5 万：账户真实，排行榜全期约 +18.13 万美元；近 5 小时 436 笔买入中 306 笔高于 0.95，不超过 0.03 的仅 13 笔。带 via=wan | [go1000 尾部宣传与近期高价买入](reports/investment/2026/mash3ry-polymarket-go1000-tail-vs-high-price/README.md) |
+| 2026-12-26 | @Vincent42_biu 拆幻方：指增与量化多头、2024 年 10 月退出对冲有公开报道可对；下半年回撤与媒体数据方向一致。容量解释合理，但 1400 亿元规模未核验，不能把回撤单独归因于规模 | [幻方纯多头指增与策略容量](reports/investment/2026/vincent42-highflyer-long-only-index-enhancement-capacity/README.md) |
+| 2026-12-26 | @Kvran_w 转发 @0xReflection 的 Wyckoff 五阶段抄底：阶段是事后叙事，当前「Phase B 第 20 天」不能当买点，没有费用后胜率 | [Wyckoff 五阶段与 BTC 底部判断](reports/investment/2026/0xreflection-kvran-wyckoff-btc-bottom-phases/README.md) |
+| 2026-12-26 | @RachidSettas 把 2026 年美国市场比作 2007 年：12 月 24 日十年期国债 5.04%、11 月成屋销售折年率 349 万套、United Fidelity 于 11 月 27 日关闭等可以对上；五点相似不能推出 2027 年重演 2008 年。可取之处是检查现金能否撑过被迫卖出 | [2026 与 2007 类比及现金缓冲](reports/investment/2026/rachidsettas-2026-vs-2007-crisis-analogy-cash-buffer/README.md) |
 | 2026-12-26 | @mash3ry 介绍 Polymarket 天气盘账户 @241532532432：跟帖钱包真实，近期成交几乎都是城市最高气温且同时买 YES 和 NO。宣传「7 月至今总盈利 $32,045」接近 economic PnL 约 $31,074 和 trade PnL 约 $33,618，但不等于排行榜全期约 $121,338；当日排行榜约 +$1,546，也对不上「24 小时赚 $1,156」。近期 Yes 买入价中位数约 0.54，不能概括成只买低价是。带 via=wan。不是已验证可复制系统，不应连接钱包或自动下单 | [天气盘 @241532532432 整数气温否与低价是](reports/investment/2026/mash3ry-polymarket-241532532432-weather-no-yes/README.md) |
 | 2026-12-26 | @Kvran_w 引用自己 12 月 17 日的财报打法：收盘前约 5 分钟用 10 倍永续同时开多和开空，止盈 5%、止损 3%。9 笔自选样本合计 +16,322 的算术成立，但没有成交记录，作者也写更长回测可能亏损。双边止损、跳空和杠杆使它不是高胜率稳定收益，也不是套利，不适合自动下单 | [财报前双边永续赌波动](reports/investment/2026/kvran-earnings-perp-long-volatility/README.md) |
 | 2026-12-26 | @Vincent42_biu 转述券商 AI 炒股机器人：Bloomberg 2026-12-24 报道支持四家券商超过 200 万用户、约 6% 客户、Webull 首次使用后下单增加 40% 以上、eToro AI 用户交易频率为非用户的 30 到 50 倍。报道只说投资者获益不清楚，没有收益率对照。「收益不理想」是帖子推论。这是工具评估，不是可执行策略 | [券商 AI 交易机器人与换手](reports/investment/2026/vincent42-broker-ai-trading-bots-turnover/README.md) |
