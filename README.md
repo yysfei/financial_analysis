@@ -9,6 +9,11 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-26 | @RachidSettas 金银五年持有与翻倍卖一半：12 月 24 日金银报价和三季度央行购金 321 吨大体可对；335 组实验未复算，不能当成已验证配置规则 | [金银五年持有与翻倍卖一半](reports/investment/2026/rachidsettas-gold-silver-five-year-hold-half-exit/README.md) |
+| 2026-12-26 | @freeman1266 开源 Quad25：4×25% 与 35%/15% 调整带和公开介绍一致；是再平衡工具，不是提高收益的系统。帖子模型名单与仓库 README 不一致 | [Quad25 永久投资组合](reports/investment/2026/freeman1266-quad25-permanent-portfolio/README.md) |
+| 2026-12-26 | @Vincent42_biu 用大奖章说明胜率刚过一半也可以赚钱：50.75% 引语可见于书摘；这是原则，散户无法复制大奖章 | [大奖章低胜率与微弱优势](reports/investment/2026/vincent42-medallion-winrate-small-edge/README.md) |
+| 2026-12-26 | @Jonylin007 转述但斌跨境收益互换成本：3%–5% 加汇率约 4.6%–4.7% 是但斌口径；汇率项不是固定费用，也不能直接证明场内 QDII 一定更便宜 | [跨境收益互换成本](reports/investment/2026/jonylin-danbin-cross-border-trs-cost/README.md) |
+| 2026-12-26 | @Jonylin007 引用标普 500 年末 7 个交易日贡献大部分年内涨幅：8.55% 与 7.80% 可复算；这是事后路径，不能证明任何时点都该满仓 | [标普 500 保持在场](reports/investment/2026/jonylin-sp500-stay-invested-last-seven-sessions/README.md) |
 | 2026-12-26 | 更新（《风控篇（二）》）：@chenxiemin 补充风控与策略独立取数、3 个所内期现加 4 个跨所永续并分散到 593 个交易对、按流动性分档限额，以及 6 类电话告警；作者承认仍未躲开 Gate 回滚现货导致的合约爆仓，事故无工单 | [CEX 加密套利选所风控框架（含风控实战更新）](reports/arbitrage/2026/chenxiemin-cex-arb-venue-selection/README.md) |
 | 2026-12-26 | @mash3ry 称 BeefSlayer 天气交易赚破 10 万美元：排行榜全期约 +9.87 万美元、成交量约 270 万，量级可对；近六天买入更多在低价，80–95 美分不是主体，97% 胜率未核验。带 via=wan | [天气盘 BeefSlayer](reports/investment/2026/mash3ry-polymarket-beefslayer-weather/README.md) |
 | 2026-12-26 | @mash3ry 称 go1000 专啃 2 美分尾部、单月 15.5 万：账户真实，排行榜全期约 +18.13 万美元；近 5 小时 436 笔买入中 306 笔高于 0.95，不超过 0.03 的仅 13 笔。带 via=wan | [go1000 尾部宣传与近期高价买入](reports/investment/2026/mash3ry-polymarket-go1000-tail-vs-high-price/README.md) |

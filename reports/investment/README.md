@@ -10,6 +10,11 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-26 | @RachidSettas 金银五年持有与翻倍卖一半：12 月 24 日金银报价和三季度央行购金 321 吨大体可对；335 组实验未复算，不能当成已验证配置规则 | [金银五年持有与翻倍卖一半](2026/rachidsettas-gold-silver-five-year-hold-half-exit/README.md) |
+| 2026-12-26 | @freeman1266 开源 Quad25：4×25% 与 35%/15% 调整带和公开介绍一致；是再平衡工具，不是提高收益的系统。帖子模型名单与仓库 README 不一致 | [Quad25 永久投资组合](2026/freeman1266-quad25-permanent-portfolio/README.md) |
+| 2026-12-26 | @Vincent42_biu 用大奖章说明胜率刚过一半也可以赚钱：50.75% 引语可见于书摘；这是原则，散户无法复制大奖章 | [大奖章低胜率与微弱优势](2026/vincent42-medallion-winrate-small-edge/README.md) |
+| 2026-12-26 | @Jonylin007 转述但斌跨境收益互换成本：3%–5% 加汇率约 4.6%–4.7% 是但斌口径；汇率项不是固定费用，也不能直接证明场内 QDII 一定更便宜 | [跨境收益互换成本](2026/jonylin-danbin-cross-border-trs-cost/README.md) |
+| 2026-12-26 | @Jonylin007 引用标普 500 年末 7 个交易日贡献大部分年内涨幅：8.55% 与 7.80% 可复算；这是事后路径，不能证明任何时点都该满仓 | [标普 500 保持在场](2026/jonylin-sp500-stay-invested-last-seven-sessions/README.md) |
 | 2026-12-26 | @mash3ry 称 BeefSlayer 天气交易赚破 10 万美元：排行榜约 +9.87 万美元、成交量约 270 万可对；近期买入偏低温价，97% 胜率未核验。带 via=wan | [天气盘 BeefSlayer](2026/mash3ry-polymarket-beefslayer-weather/README.md) |
 | 2026-12-26 | @mash3ry 称 go1000 专啃 2 美分尾部：排行榜全期约 +18.13 万美元；近期买入大多高于 0.95，不能概括成只买尾部。带 via=wan | [go1000 尾部宣传与近期高价买入](2026/mash3ry-polymarket-go1000-tail-vs-high-price/README.md) |
 | 2026-12-26 | @Vincent42_biu 拆幻方指增与量化多头：退出对冲有 2024 年报道支持；容量解释合理但规模数字未核验 | [幻方纯多头指增与策略容量](2026/vincent42-highflyer-long-only-index-enhancement-capacity/README.md) |
@@ -601,6 +606,11 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 贵金属长期持有与中途止盈纪律；不是套利 | 黄金、白银与金银比 | 报价和央行购金可对；335 组五年实验未复算 | [金银五年持有与翻倍卖一半](2026/rachidsettas-gold-silver-five-year-hold-half-exit/README.md) |
+| 战略资产配置与阈值再平衡工具；不是套利 | 股票、长期国债、现金、黄金 | 仓库与 35/15 规则可对；未运行测试；模型名单与帖子不一致 | [Quad25 永久投资组合](2026/freeman1266-quad25-permanent-portfolio/README.md) |
+| 量化风险管理原则；不是可执行策略，也不是套利 | 大奖章基金的公开叙述 | 50.75% 引语可见；盈亏比未给出；不可复制 | [大奖章低胜率与微弱优势](2026/vincent42-medallion-winrate-small-edge/README.md) |
+| 跨境配置实现成本比较；不是套利 | 跨境收益互换与海外 ETF | 数字与但斌雪球原文一致；汇率损失不是固定费用 | [跨境收益互换成本](2026/jonylin-danbin-cross-border-trs-cost/README.md) |
+| 长期指数配置中的保持在场纪律；不是套利 | 标普 500 价格指数 | 年末点位与涨幅可复算；事后路径不能当成择时证明 | [标普 500 保持在场](2026/jonylin-sp500-stay-invested-last-seven-sessions/README.md) |
 | 开源量化投研工具库与券商金工研报复现（择时/多因子/基本面/组合优化）；非套利 | 中国 A 股（宽基指数、行业 ETF、个股多因子） | GitHub API 一手审计属实（7,050 Stars、2026-12-21 活跃）；实测 59 主题目录（非 100+），依赖 jqdata/tushare 且为 MITNC-1.0 协议，适合学习复现不适合直接实盘 | [@jimohuoshan QuantsPlaybook A 股券商金工研报复现合集评估](2026/jimohuoshan-hugo2046-quantsplaybook-ashare-quant/README.md) |
 | 宏观信用周期推演与资产负债表质量排雷/逆向筛选；非套利 | 全球信用债与美/欧/日/英高现金流股票 | 2026-12 欧/日/英央行利率与 10Y 美债 4.99% 核验属实；「现金+近期到期债务」筛选具排雷价值，但缺量化阈值与回测验证 | [@RachidSettas 2027 企业债再融资墙与资产负债表筛选评估](2026/rachidsettas-2027-corporate-debt-refinancing-wall-screening/README.md) |
 | 大宗商品事件驱动风控与地缘溢价均值回归；非套利 | 国际原油期货（Brent/WTI）、能源股与原油 ETF | 2026-12-22/24 布伦特冲 $94.20 后回落约 3% 核验属实；反追高纪律有效，但「90%」无实证且裸空具极端上行爆仓风险 | [@RachidSettas 地缘冲突原油「脉冲式溢价」与供需回归评估](2026/rachidsettas-geopolitical-oil-pulse-premium-trap/README.md) |
