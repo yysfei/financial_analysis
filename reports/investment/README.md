@@ -10,6 +10,11 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-28 | @waveking1314 的「Jane Street 12 条规则」图上写明与 Jane Street 无关；2,304 组参数里 258 组扣费后跑赢持有，淘汰比例约 88.8%，不是帖文的 91%。这是回测审查提示词，终点是纸面交易 | [非官方 12 条回测审查](2026/waveking-jane-street-unofficial-12-rule-backtest-review/README.md) |
+| 2026-12-28 | @linda6248130564 介绍的 0x50f7 双逻辑：近期买入金额约 99.7% 在 99 美分及以上，低价买单约 0.30%，样本中没有卖出。日均约 2500 美元接近扣费前 trade_pnl 的日均；中文把冷门单兑付额写成了盈利 | [0x50f7 尾盘与冷门双逻辑](2026/linda-polymarket-0x50f7-dual-tail-longshot/README.md) |
+| 2026-12-28 | @linda6248130564 转述的 6 个 AI 全票下单：帖内两周数字可以互相衔接，但附图是另一套 Meme 币模拟盘，没有钱包或代码。同源共识不增加信息这一提醒可以讨论，成绩未核验 | [6 个 AI 共识代理](2026/linda-polymarket-six-ai-consensus-agents/README.md) |
+| 2026-12-28 | @RachidSettas 转述标普 500 的 2027 年目标 8700：目标和圣诞周收盘 7431 可以对上公开报道；七巨头约 10%、其余约 16% 的盈利增速没有对上二手转述的 14.0% 和 17.3%。这是配置提醒，不是轮动规则 | [8700 目标与盈利增速分化](2026/rachidsettas-sp500-8700-mag7-vs-493-earnings/README.md) |
+| 2026-12-28 | 更新：@mm_options 补充 SPX 当日到期铁鹰应按 Gamma 环境改用不同价差或空仓，并按最大亏损而不是保证金能开多少组来定仓位。例子可以复算，仍无回测 | [SPX 日内铁鹰框架](2026/mm-options-spx-intraday-iron-condor-framework/README.md) |
 | 2026-12-27 | @waveking1314「预测市场每天 300 美元」：热门一方校准公式和五笔政治合约示例可以复算，但日均 300 美元没有出处；这是长期限政治市场的方向性筛选，不是已验证收益 | [热门—冷门校准偏差](2026/waveking-polymarket-favorite-longshot-calibration/README.md) |
 | 2026-12-27 | @linda6248130564 所称 Polymarket「收过路费」：钱包成交约 446 万笔、挂单返佣约 46.5 万美元，与宣传同一量级；交易利润 204,013 美元没有对上单一字段，部分双边成本超过 1 美元，不是无风险套利 | [体育盘双边挂单与返佣](2026/linda-polymarket-toll-maker-rebate-sports/README.md) |
 | 2026-12-27 | @linda6248130564 所称 BTC、ETH 价格阶梯做市：0xdb5 的费用、返佣和经济盈亏与附图约 24.8 万美元同一量级；便宜份额贡献突出，高价份额合计亏损，不是可照抄的无风险做市 | [0xdb5 价格阶梯做市](2026/linda-polymarket-0xdb5-strike-ladder-market-making/README.md) |
@@ -618,6 +623,10 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 回测审查与纸面交易流程；不是套利，也不是已验证策略 | 比特币、以太坊、Solana 日线模拟盘，图中另有股票对照 | 图上写明与 Jane Street 无关；258/2304 可复算；未运行提示词 | [非官方 12 条回测审查](2026/waveking-jane-street-unofficial-12-rule-backtest-review/README.md) |
+| 高价尾盘与小额冷门组合的方向性交易；不是无风险套利 | Polymarket 加密货币 5 分钟和 15 分钟涨跌，钱包 0x50f7 | trade_pnl 与视频总盈亏同一量级；近期价格分布支持双逻辑；38% 归因利润未重算 | [0x50f7 尾盘与冷门双逻辑](2026/linda-polymarket-0x50f7-dual-tail-longshot/README.md) |
+| 多代理信号汇总的研究提醒；不是套利，也不是已验证系统 | Polymarket 比特币 5 分钟涨跌，帖文叙述 | 帖内算术可衔接；附图与正文不符；无钱包 | [6 个 AI 共识代理](2026/linda-polymarket-six-ai-consensus-agents/README.md) |
+| 盈利增速分化下的风格配置提醒；不是套利，也不是买卖规则 | 标普 500、科技七巨头与其余成分股 | 8700 与 7431 可对公开报道；10% 与 16% 未对上二手口径 | [8700 目标与盈利增速分化](2026/rachidsettas-sp500-8700-mag7-vs-493-earnings/README.md) |
 | 预测市场热门—冷门校准偏差；方向性价值交易，不是套利 | Polymarket 长期限政治二元合约 | 公式和示例可复算；日均 300 美元无出处；未重拉订单簿 | [热门—冷门校准偏差](2026/waveking-polymarket-favorite-longshot-calibration/README.md) |
 | 体育盘双边挂单与挂单返佣；不是无风险套利 | Polymarket 体育双边市场，钱包 0x0d2d845a… | 成交笔数和挂单返佣同一量级；204,013 美元未对上单一字段 | [体育盘双边挂单与返佣](2026/linda-polymarket-toll-maker-rebate-sports/README.md) |
 | 价格阶梯双边报价做市；不是无风险套利 | Polymarket BTC、ETH 价格阶梯，钱包 0xdb5 | 费用、返佣和经济盈亏与附图同一量级；未重算月度盈亏 | [0xdb5 价格阶梯做市](2026/linda-polymarket-0xdb5-strike-ladder-market-making/README.md) |
