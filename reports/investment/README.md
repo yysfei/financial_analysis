@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-28 | @Elio_Cao 书签文章《A股量化因子分析第一章：动量专题》：10 个因子可作为复测清单；Alpha124 样本外 IC -0.0518、GTJA 191 仅 8 个 alive 与第三方复测一致。宣称值不是作者回测，不是可直接下单的动量策略 | [A股动量因子第一章](2026/elio-cao-ashare-momentum-factor-chapter1/README.md) |
+| 2026-12-28 | @RachidSettas 转述 StoneX 2027 年底黄金目标 4,700 美元：该目标、调查中位数约 4,500 美元及多家银行约 5,000 美元可以对上公开转述。没有仓位和进出场规则，不是黄金择时 | [StoneX 黄金 4,700 美元目标](2026/rachidsettas-stonex-gold-2027-4700-dollar-haven/README.md) |
+| 2026-12-28 | @RachidSettas 称美国 M2 升至 23.62 万亿美元：美联储 H.6 显示 2026 年 11 月经季节调整 M2 为 23,623.4 十亿美元，数字可对。由此推出稀缺资产名义价格上涨，不是配置规则 | [美国 M2 与稀缺资产叙事](2026/rachidsettas-us-m2-2362-scarce-assets/README.md) |
 | 2026-12-28 | @waveking1314 的「Jane Street 12 条规则」图上写明与 Jane Street 无关；2,304 组参数里 258 组扣费后跑赢持有，淘汰比例约 88.8%，不是帖文的 91%。这是回测审查提示词，终点是纸面交易 | [非官方 12 条回测审查](2026/waveking-jane-street-unofficial-12-rule-backtest-review/README.md) |
 | 2026-12-28 | @linda6248130564 介绍的 0x50f7 双逻辑：近期买入金额约 99.7% 在 99 美分及以上，低价买单约 0.30%，样本中没有卖出。日均约 2500 美元接近扣费前 trade_pnl 的日均；中文把冷门单兑付额写成了盈利 | [0x50f7 尾盘与冷门双逻辑](2026/linda-polymarket-0x50f7-dual-tail-longshot/README.md) |
 | 2026-12-28 | @linda6248130564 转述的 6 个 AI 全票下单：帖内两周数字可以互相衔接，但附图是另一套 Meme 币模拟盘，没有钱包或代码。同源共识不增加信息这一提醒可以讨论，成绩未核验 | [6 个 AI 共识代理](2026/linda-polymarket-six-ai-consensus-agents/README.md) |
@@ -623,6 +626,9 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 量化因子投研方法；不是套利，也不是已验证交易系统 | A 股动量与反转因子，并对照美股经典动量 | Alpha124 与 191 因子存活数和第三方复测一致；其余宣称值未逐篇核对原文 | [A股动量因子第一章](2026/elio-cao-ashare-momentum-factor-chapter1/README.md) |
+| 宏观配置叙事；不是套利，也不是黄金择时 | 美元计价黄金 | StoneX 4,700 美元与调查中位数约 4,500 美元可对公开转述；ETF 流入未核 | [StoneX 黄金 4,700 美元目标](2026/rachidsettas-stonex-gold-2027-4700-dollar-haven/README.md) |
+| 宏观流动性叙事；不是套利，也不是配置规则 | 美国 M2，以及帖文联系的美股和黄金 | 2026 年 11 月 M2 23,623.4 十亿美元可对 H.6；资产价格推论未验证 | [美国 M2 与稀缺资产叙事](2026/rachidsettas-us-m2-2362-scarce-assets/README.md) |
 | 回测审查与纸面交易流程；不是套利，也不是已验证策略 | 比特币、以太坊、Solana 日线模拟盘，图中另有股票对照 | 图上写明与 Jane Street 无关；258/2304 可复算；未运行提示词 | [非官方 12 条回测审查](2026/waveking-jane-street-unofficial-12-rule-backtest-review/README.md) |
 | 高价尾盘与小额冷门组合的方向性交易；不是无风险套利 | Polymarket 加密货币 5 分钟和 15 分钟涨跌，钱包 0x50f7 | trade_pnl 与视频总盈亏同一量级；近期价格分布支持双逻辑；38% 归因利润未重算 | [0x50f7 尾盘与冷门双逻辑](2026/linda-polymarket-0x50f7-dual-tail-longshot/README.md) |
 | 多代理信号汇总的研究提醒；不是套利，也不是已验证系统 | Polymarket 比特币 5 分钟涨跌，帖文叙述 | 帖内算术可衔接；附图与正文不符；无钱包 | [6 个 AI 共识代理](2026/linda-polymarket-six-ai-consensus-agents/README.md) |
