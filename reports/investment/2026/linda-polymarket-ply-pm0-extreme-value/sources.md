@@ -25,3 +25,10 @@
 - 旧版 data-api v1、lb-api 和 user-pnl-api 已停用（返回 410），改用 v2。
 - 未核对 Polymarket 返佣规则原文。
 - 未编造收益率、回测或实盘成绩。
+
+## 2026-12-27 12 时扫描补充
+
+- 时间线 since_id 2136978808779817291，共 168 条，2026-12-27 08:17 至 12:13 Asia/Shanghai。书签 98 条，没有新增。
+- 新帖 [2137015872812368278](https://x.com/linda6248130564/status/2137015872812368278)，2026-12-27 10:41 Asia/Shanghai。账户回复 [2137015875979108696](https://x.com/linda6248130564/status/2137015875979108696) 指向 ply-pm0。
+- 2026-12-27 12 时前后重查 gamma public-search 与 data-api v2 user-pnl（interval=all，fidelity=1d）及 leaderboard（timePeriod=all）。未重拉 positions 与 activity，未观看视频。
+- 「78 轮 / 13 轮锁利」未复核。

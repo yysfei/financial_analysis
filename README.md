@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-27 | 更新：linda 再称 ply-pm0 为 5 分钟 BTC 套利机器人。84 天净赚 117896 美元、21 个亏损日和高光单日 16695 美元，接近截至 12 月 25 日 08:00 的 economic_pnl 117,530，该口径含返佣；同日持仓盈亏约 77,065。12 月 27 日相对 26 日回吐约 1.03 万美元。不是无风险套利 | [ply-pm0 极值理论宣传核验](reports/investment/2026/linda-polymarket-ply-pm0-extreme-value/README.md) |
+| 2026-12-27 | @mm_options 说明价差只有一个 tick 不等于能按该价成交任意数量；深度和目标名义下的冲击才决定成本。帖内快照未复测。这是执行成本说明，不是盈利策略 | [订单簿深度与滑点](reports/investment/2026/mm-options-orderbook-depth-slippage/README.md) |
+| 2026-12-27 | @oragnes 列出的 7 个开源金融项目仓库都存在，是绩效、回测、披露、新闻和数据工具；没有策略成绩，不能当成已验证量化系统 | [7 个开源金融项目](reports/investment/2026/oragnes-seven-open-source-finance-tools/README.md) |
+| 2026-12-27 | @awe0_io 所说的 Muse A 股数据 MCP 指向 ashareapi 说明页，需要 API Key 且有付费档；只读投研工具，不是盈利方法 | [Muse 接入 A 股数据](reports/investment/2026/awe0-muse-ashare-mcp-data/README.md) |
 | 2026-12-27 | @waveking1314 的 252 套交易算法是 51bodila 仓库的中文整理。按算法计，123 个日线算法中 10 个扣费后为正，双动量和噪声过滤均线在两个市场都为正；是回测工具，不是实盘成绩 | [252 套交易算法中文库](reports/investment/2026/waveking-allencake-252-trading-algorithms/README.md) |
 | 2026-12-27 | @RachidSettas 把政策扶持、企业盈利和买入估值分开：假设账算术成立；这是选股前的风险过滤，不是买卖规则，口述案例没有可复核的板块收益 | [政策主题、盈利兑现与估值](reports/investment/2026/rachidsettas-policy-theme-valuation-earnings-check/README.md) |
 | 2026-12-26 | @RachidSettas 金银五年持有与翻倍卖一半：12 月 24 日金银报价和三季度央行购金 321 吨大体可对；335 组实验未复算，不能当成已验证配置规则 | [金银五年持有与翻倍卖一半](reports/investment/2026/rachidsettas-gold-silver-five-year-hold-half-exit/README.md) |
@@ -290,7 +294,6 @@ Financial Analysis
 | 2026-12-14 | Bober_smart 的「Grok + 10 个开源工具搭 24/7 AI 交易台」：10 个 GitHub 仓库都存在且近期有更新，是数据、回测、组合和调度的基础设施；没有策略或成绩，CCXT 与 Freqtrade 可下单，不是可直接实盘的系统 | [Bober_smart 十个开源交易台工具](reports/investment/2026/bober-smart-ten-open-source-trading-desk-tools/README.md) |
 | 2026-12-14 | RachidSettas 用比特币 ETF 与期货基差交易解释「ETF 流出不等于机构看空」：示例算术自洽，公开报道显示基差平仓伴随 ETF 减持；是资金流解读框架，不能反推某次流出原因，也不是散户可复制的套利 | [比特币 ETF 资金流与基差交易](reports/investment/2026/rachidsettas-btc-etf-basis-trade-flows/README.md) |
 | 2026-12-14 | RachidSettas 讲美债「接盘的人换了」：开曼对冲基金借回购做基差交易、规模很大，有美联储研究支持；比利时口径与危机中黄金先跌未核。「看持有人性质」是风险观察框架，不是交易规则 | [美债持有人结构与基差交易风险](reports/investment/2026/rachidsettas-treasury-holder-structure-basis/README.md) |
-| 2026-12-13 | linda 称「Quant Extreme」用极值理论在 Polymarket BTC 短期涨跌盘 60 天赚 75722U：账户 ply-pm0 的 trade_pnl 77,028 美元接近，但持仓盈亏约 45,371，经济盈亏约 84,645 中约 39,274 是返佣；约 92% 的市场两边都有持仓，看不出专抓极端行情，不是已验证的极值策略 | [ply-pm0 极值理论宣传核验](reports/investment/2026/linda-polymarket-ply-pm0-extreme-value/README.md) |
 | 2026-12-13 | Jonylin 转述段永平 Buy-Write「长线短做」：附图拆解 116.7 美元买英伟达、卖出 24 美元权利金、行权价 120 的一年期看涨，盈亏平衡 92.7、上限 27.3 可复算；是备兑结构说明，没有本人成交或入场规则 | [段永平英伟达备兑看涨拆解](reports/investment/2026/jonylin-duan-nvda-buy-write/README.md) |
 | 2026-12-13 | BTCqzy1 推荐的 jwangkun/claude-for-financial-services-cn：仓库存在，Apache-2.0，六个垂直插件共 63 个 SKILL.md，与宣传相符；是 A 股投研与建模工具，不产生交易信号或收益证据 | [A 股 Claude 金融技能包](reports/investment/2026/btcqzy1-claude-financial-services-cn/README.md) |
 | 2026-12-13 | linda 称有人靠「复古风 Polymarket 机器人」在 BTC 5 分钟盘双向挂单赚超 10 万美金：账户 shy-blue-rock 市场盈亏 86,671、含返佣经济盈亏 120,891 美元；两边都有持仓的 54,913 个市场合计约 −8.26 万，利润来自只持一边的市场；近期几乎只做 BTC 15 分钟盘，最近 30 天约 +1,062 美元；是高频双向短线交易，不是锁定套利 | [shy-blue-rock 复古风双向挂单机器人](reports/investment/2026/linda-polymarket-shy-blue-rock-retro-ladder/README.md) |
