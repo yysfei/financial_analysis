@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-27 | 更新：linda 再介绍 Polymarket 体育账户，链接用户名为 @crevanortx168。佛得角 32 美分、投入约 2.96 万美元、盈利 6.36 万美元，以及收益最高 25 笔中 21 笔低于 50 美分，可在 Crevanor 钱包的已平仓记录上对上。扣费前 trade_pnl 约 220.7 万美元，经济净利约 188.4 万美元。近期买入并不以低于 50 美分为主。不是无风险套利 | [crevanor 多体育高频吃单](2026/mash3ry-polymarket-crevanor-multisport-taker/README.md) |
+| 2026-12-27 | @Vincent42_biu 转述 OAK Research 90 天测试：12 个大模型只有 1 个跑赢比特币，GLM-5.3 为 29.4%，同期比特币 23.3%。数字与 Gate Research 及 OAK 页面一致。这是模拟盘对照，不是自动炒币方法 | [OAK 90 天大模型加密交易测试](2026/vincent42-oak-90day-llm-crypto-trading-benchmark/README.md) |
+| 2026-12-27 | @waveking1314 列出的 12 个 GitHub 项目页面都存在，是筛选、披露、估值、回测和看板工具；没有策略成绩，不能把 Claude 说成已能稳定盈利的分析师 | [12 个 GitHub 投研工具](2026/waveking-twelve-github-claude-analyst-tools/README.md) |
 | 2026-12-27 | 更新：linda 再称 ply-pm0 为 5 分钟 BTC 套利机器人。84 天净赚 117896 美元、21 个亏损日和高光单日 16695 美元，接近截至 12 月 25 日 08:00 的 economic_pnl 117,530，该口径含返佣；同日持仓盈亏约 77,065。12 月 27 日相对 26 日回吐约 1.03 万美元。不是无风险套利 | [ply-pm0 极值理论宣传核验](2026/linda-polymarket-ply-pm0-extreme-value/README.md) |
 | 2026-12-27 | @mm_options 说明价差只有一个 tick 不等于能按该价成交任意数量；深度和目标名义下的冲击才决定成本。帖内快照未复测。这是执行成本说明，不是盈利策略 | [订单簿深度与滑点](2026/mm-options-orderbook-depth-slippage/README.md) |
 | 2026-12-27 | @oragnes 列出的 7 个开源金融项目仓库都存在，是绩效、回测、披露、新闻和数据工具；没有策略成绩，不能当成已验证量化系统 | [7 个开源金融项目](2026/oragnes-seven-open-source-finance-tools/README.md) |
@@ -611,6 +614,8 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 金融投研工具链；不是套利，也不是已验证策略 | 美股筛选、披露、估值、宏观、回测和看板 | 12 个仓库页面存在；未安装运行 | [12 个 GitHub 投研工具](2026/waveking-twelve-github-claude-analyst-tools/README.md) |
+| 大模型自主交易能力评估；不是套利，也不是已验证策略 | 加密永续模拟盘 | 数字与 Gate Research 及 OAK 页面一致；未重跑 | [OAK 90 天大模型加密交易测试](2026/vincent42-oak-90day-llm-crypto-trading-benchmark/README.md) |
 | 执行成本与流动性风险说明；不是套利，也不是盈利策略 | Hyperliquid 与 trade[XYZ] 永续订单簿 | 帖内快照未复测；规则为帖子转述 | [订单簿深度与滑点](2026/mm-options-orderbook-depth-slippage/README.md) |
 | 金融投研工具链；不是套利，也不是已验证策略 | 加密货币、美股，以及 A 股等公开数据 | 7 个仓库页面存在；未安装运行 | [7 个开源金融项目](2026/oragnes-seven-open-source-finance-tools/README.md) |
 | 只读 A 股数据工具；不是套利，也不是盈利方法 | A 股行情、财务和 K 线 | 说明页要求 API Key 并列出付费档；未实际接入 | [Muse 接入 A 股数据](2026/awe0-muse-ashare-mcp-data/README.md) |

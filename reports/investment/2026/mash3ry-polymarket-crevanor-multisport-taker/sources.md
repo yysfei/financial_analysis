@@ -13,3 +13,12 @@
 
 ## 未取得数据
 - 全期逐月 PnL 时间序列与 40,358 个市场的逐笔胜率明细（`v2/closed-positions` 返回 404，无法独立复算原帖所称 68.8% 胜率及「零亏损月」）。
+
+
+## 2026-12-27 16 时扫描补充
+
+- 新帖 [linda 2137059605696143407](https://x.com/linda6248130564/status/2137059605696143407)，2026-12-27 13:34 Asia/Shanghai。跟帖 [2137059608313430195](https://x.com/linda6248130564/status/2137059608313430195) 给出 polymarket.com/zh-hant/@crevanortx168。回复 [2137059610473406929](https://x.com/linda6248130564/status/2137059610473406929) 含 `via=k3H86f8` 邀请链接。
+- 链接页面 HTML 未嵌入钱包。按既有钱包 0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705 重查 user-stats、user-pnl、leaderboard、closed positions 和最近 200 条 activity。
+- 前 25 笔已平仓盈利中 21 笔平均成本低于 0.50。Cabo Verde 让分仓平均成本 0.3177，已实现盈利 63,607.57 美元。
+- 最近 200 条活动：110 BUY / 90 REDEEM / 0 SELL；110 笔买入中 55 笔价格低于 0.50。
+- 未观看视频。未逐场复算「一场 9 个市场」。
