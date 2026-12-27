@@ -10,6 +10,10 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-27 | @waveking1314「预测市场每天 300 美元」：热门一方校准公式和五笔政治合约示例可以复算，但日均 300 美元没有出处；这是长期限政治市场的方向性筛选，不是已验证收益 | [热门—冷门校准偏差](2026/waveking-polymarket-favorite-longshot-calibration/README.md) |
+| 2026-12-27 | @linda6248130564 所称 Polymarket「收过路费」：钱包成交约 446 万笔、挂单返佣约 46.5 万美元，与宣传同一量级；交易利润 204,013 美元没有对上单一字段，部分双边成本超过 1 美元，不是无风险套利 | [体育盘双边挂单与返佣](2026/linda-polymarket-toll-maker-rebate-sports/README.md) |
+| 2026-12-27 | @linda6248130564 所称 BTC、ETH 价格阶梯做市：0xdb5 的费用、返佣和经济盈亏与附图约 24.8 万美元同一量级；便宜份额贡献突出，高价份额合计亏损，不是可照抄的无风险做市 | [0xdb5 价格阶梯做市](2026/linda-polymarket-0xdb5-strike-ladder-market-making/README.md) |
+| 2026-12-27 | @jackluos3lpo 列出的 6 个开源项目地址都能打开，是数据、回测、绩效和多角色分析工具；没有策略成绩，不能当成已验证投研台 | [6 个开源投研工具](2026/jackluos-six-open-source-research-desk/README.md) |
 | 2026-12-27 | 更新：linda 再介绍 Polymarket 体育账户，链接用户名为 @crevanortx168。佛得角 32 美分、投入约 2.96 万美元、盈利 6.36 万美元，以及收益最高 25 笔中 21 笔低于 50 美分，可在 Crevanor 钱包的已平仓记录上对上。扣费前 trade_pnl 约 220.7 万美元，经济净利约 188.4 万美元。近期买入并不以低于 50 美分为主。不是无风险套利 | [crevanor 多体育高频吃单](2026/mash3ry-polymarket-crevanor-multisport-taker/README.md) |
 | 2026-12-27 | @Vincent42_biu 转述 OAK Research 90 天测试：12 个大模型只有 1 个跑赢比特币，GLM-5.3 为 29.4%，同期比特币 23.3%。数字与 Gate Research 及 OAK 页面一致。这是模拟盘对照，不是自动炒币方法 | [OAK 90 天大模型加密交易测试](2026/vincent42-oak-90day-llm-crypto-trading-benchmark/README.md) |
 | 2026-12-27 | @waveking1314 列出的 12 个 GitHub 项目页面都存在，是筛选、披露、估值、回测和看板工具；没有策略成绩，不能把 Claude 说成已能稳定盈利的分析师 | [12 个 GitHub 投研工具](2026/waveking-twelve-github-claude-analyst-tools/README.md) |
@@ -614,6 +618,10 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 预测市场热门—冷门校准偏差；方向性价值交易，不是套利 | Polymarket 长期限政治二元合约 | 公式和示例可复算；日均 300 美元无出处；未重拉订单簿 | [热门—冷门校准偏差](2026/waveking-polymarket-favorite-longshot-calibration/README.md) |
+| 体育盘双边挂单与挂单返佣；不是无风险套利 | Polymarket 体育双边市场，钱包 0x0d2d845a… | 成交笔数和挂单返佣同一量级；204,013 美元未对上单一字段 | [体育盘双边挂单与返佣](2026/linda-polymarket-toll-maker-rebate-sports/README.md) |
+| 价格阶梯双边报价做市；不是无风险套利 | Polymarket BTC、ETH 价格阶梯，钱包 0xdb5 | 费用、返佣和经济盈亏与附图同一量级；未重算月度盈亏 | [0xdb5 价格阶梯做市](2026/linda-polymarket-0xdb5-strike-ladder-market-making/README.md) |
+| 金融投研工具链；不是套利，也不是已验证策略 | A 股、美股和加密货币的只读研究 | 6 个仓库地址返回 200；未安装运行 | [6 个开源投研工具](2026/jackluos-six-open-source-research-desk/README.md) |
 | 金融投研工具链；不是套利，也不是已验证策略 | 美股筛选、披露、估值、宏观、回测和看板 | 12 个仓库页面存在；未安装运行 | [12 个 GitHub 投研工具](2026/waveking-twelve-github-claude-analyst-tools/README.md) |
 | 大模型自主交易能力评估；不是套利，也不是已验证策略 | 加密永续模拟盘 | 数字与 Gate Research 及 OAK 页面一致；未重跑 | [OAK 90 天大模型加密交易测试](2026/vincent42-oak-90day-llm-crypto-trading-benchmark/README.md) |
 | 执行成本与流动性风险说明；不是套利，也不是盈利策略 | Hyperliquid 与 trade[XYZ] 永续订单簿 | 帖内快照未复测；规则为帖子转述 | [订单簿深度与滑点](2026/mm-options-orderbook-depth-slippage/README.md) |
