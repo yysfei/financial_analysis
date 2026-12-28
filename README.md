@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-29 | 核验 @mm_options 对 AI 编程批量回测过拟合的警示与 2026 年 A 股量化行业分化：中证金牛座/盈米 MAIX 证实私募量化指增/选股正收益占比仅约 8.0%/7.6%（规模从 3.2 万亿降至 2.2 万亿），而 CTA 异军突起；结合 DSR/PBO 文献指出 AI 放大多重检验偏差，应将 AI 限于数据校验与防过拟合流水线而非无约束参数寻优 | [AI 辅助量化回测过拟合陷阱与 2026 年 A 股量化策略分化评估](reports/investment/2026/mm-options-ai-backtest-overfitting-and-2026-ashare-quant-divergence/README.md) |
+| 2026-12-29 | 核验 @RachidSettas 对 12 月 28 日港股科技大跌（恒生科技 -3.48%、智谱跌超 19%）与央行 Q4 例会的解读：新华社通稿证实央行仍保留“适度宽松”与政策利率/降准工具（仅强调把握力度节奏），原帖存在选择性省略且漏掉美芯片出口管制法案自动生效催化；港股“中国基本面 × 美元资金成本”久期框架成立，但无量化规则，仅宜作跨市场风格与久期风控过滤 | [央行 2026Q4 例会措辞核验与港股双因素流动性框架评估](reports/investment/2026/rachidsettas-pboc-q4-pacing-hk-tech-dual-liquidity-framework/README.md) |
 | 2026-12-29 | 书签核验：@min_ai_lab《量化基本功 01》拆解米什金市场结构、A 股三段交易/T+1/涨跌停/两融穿仓与前/后复权手算；核心规则与复权算术核验成立，补充北交所/科创板零股与红利税差异，属量化数据与回测工程基础笔记，非独立盈利策略 | [量化基本功 01：A 股交易制度与复权避坑](reports/investment/2026/min-ai-lab-quant-basics-01-ashare-rules-price-adjustment/README.md) |
 | 2026-12-29 | @waveking1314 分享 22 个美股高管/议员/机构内部人交易追踪工具（insider-trackers.apps.grok.bot），公开页实为 3 步粘贴原帖链接解锁的引流漏斗；独立拆解 SEC Form 4/13F/国会交易策略：高管集群公开市场买入具学术超额收益证据，但受 T+2/45 天披露延迟、10b5-1 自动计划与小盘流动性约束 | [美股内部人交易追踪工具大全与 Form 4 策略核验](reports/investment/2026/waveking1314-us-insider-trading-trackers-form4-audit/README.md) |
 | 2026-12-29 | 核验 @RachidSettas「华尔街大行涌入香港发人民币债」：SCMP 引述 BofA 报告（发行量 +68%、成美国 GSIB 第三大债券融资币种）、腾讯 2026-10-14 同日 10 年期美元债 6.10% vs 人民币债 2.40% 及 12 月末中美 10Y 利差约 347bp 均属实；但经货币互换对冲后利差仅约 10bp，并非散户无风险套息机会，未对冲套息面临政策逆转与汇率反噬 | [离岸人民币点心债融资激增与人民币套息交易风险评估](reports/investment/2026/rachidsettas-offshore-rmb-dim-sum-bonds-carry-trade/README.md) |
