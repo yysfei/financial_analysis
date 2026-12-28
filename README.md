@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-28 | @Vincent42_biu 评布朗/芝加哥大学金融世界模型 LeJEPA-WM（arXiv:2612.41421）：原文核验 2015–2024 美股流动性样本扣费夏普 8.55、算力比 0.27 属实（同帖 HERMES 与 NN de-Americanization 亦属实）；但作者自认存在技术前视偏差与 2021 年后显著衰减、代码未开源且依赖 1Hz/TAQ 数据，仅具架构借鉴价值 | [LeJEPA-WM 金融世界模型量化核验](reports/investment/2026/vincent42-lejepa-wm-financial-world-model-quant/README.md) |
+| 2026-12-28 | @z0072024「2027 年 A 股配置思路」：计划春季行情后减仓可转债切换高股息滚动交易、警惕转债减持锁定期规则变化与转债 ETF 接盘结构；证监会〔2026〕4 号及深交所指引 15 号可核验，但自报「年化 24%」无审计且核心数据在付费圈子，需防红利税与价值陷阱 | [z007 2027 转债切高股息配置思路](reports/investment/2026/z007-2027-ashare-cb-to-high-dividend-rotation/README.md) |
+| 2026-12-28 | 负面审计：@linda6248130564 等转发「Opus 5.6 八智能体 21.5 小时 $85→$4,395.67 跑 Meme」；X 全库检索出 ≥9 条同模板洗稿且多条荒谬改写为「Polymarket YOKAI 市场」、23:41→09:16 仅 9.6 小时算术矛盾、零链上地址且附 TG 返佣引流链接，属虚假暴富话术 | [Opus 5.6 八智能体 Meme 暴富宣传负面审计](reports/investment/2026/linda-opus56-8agent-meme-polymarket-bait-audit/README.md) |
 | 2026-12-28 | @TiedGST 书签推荐开源 A 股数据库 AData：GitHub 实测 5,538 Stars、Apache-2.0、PyPI v2.9.7（12 月 25 日更新），多源融合与代理支持属实；属免费爬虫型盘后投研底座，帖内人气榜交集+龙虎榜筛选无回测，不能直接当成盈利策略 | [AData 开源 A 股多源数据接口](reports/investment/2026/tiedgst-adata-ashare-quant-data-library/README.md) |
 | 2026-12-28 | @mm_options 拆解链上股指永续（xyz:SP500）周末跳空、脱锚与 Oracle 切换风险：Hyperliquid 官方 HIP-3 文档可核验 setOracle/haltTrading 等动作；6 个周末链上仅漂移 ±0.8% 内，而周一现货可跳空 4.59%。属风控与执行机制研究，不是盈利策略 | [链上周末跳空、脱锚与 Oracle 风险](reports/investment/2026/mm-options-onchain-weekend-gap-depeg-oracle-risk/README.md) |
 | 2026-12-28 | @linda6248130564 介绍的 Polymarket @HandsomeLi 95–99¢ 卖尾策略：API v2 实测累计净利 +$83,962.63（低于宣称 $101,191），总成交额 $1,341 万（净利率 0.63%），且当前持仓同时包含上沿与下沿 No（双向宽跨式卖尾）。极度负偏度风险，非无风险稳赚 | [HandsomeLi 深度虚值双向卖尾](reports/investment/2026/linda-polymarket-handsomeli-deep-otm-no-tail/README.md) |
