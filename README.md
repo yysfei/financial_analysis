@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-28 | @mm_options 10 帖拆解 Mark Spitznagel《Safe Haven》：几何复利（Bernoulli Falls）决定保护价值看连乘增速而非单腿算术盈亏，买 OTM Put 属保险型避风港但受 Put Skew 与滚动成本约束，个人直接裸买易「药比病伤」 | [Safe Haven 几何复利与期权买 Put 对冲框架](reports/investment/2026/mm-options-spitznagel-safe-haven-put-hedge/README.md) |
+| 2026-12-28 | @Charles77xixi 评《生命周期投资法》（Ayres & Nalebuff）：年轻期 2:1 杠杆时间分散策略依赖稳定类债券收入与低融资成本；AI 重塑职业稳定假设叠加高利率与小本金机会成本，使普通年轻人直接负债加杠杆风险极高 | [生命周期投资法早期杠杆与 AI 时代反驳](reports/investment/2026/charles77xixi-lifecycle-investing-leverage-ai/README.md) |
+| 2026-12-28 | @RachidSettas 称 CFTC 持仓显示华尔街「做多纳指 2.23 万手 / 做空标普 4.62 万手」：一手核验 CFTC 报表证实 11 月 PCE 3.8%/核心 3.4% 属实，但该持仓为 12-16 旧周 Legacy 数据；12-21 最新 TFF 杠杆基金实为同时净空标普（-376,183）与纳指（-9,957） | [CFTC COT 纳指多/标普空配对叙事一手核验](reports/investment/2026/rachidsettas-cftc-cot-long-nq-short-es-pair/README.md) |
 | 2026-12-28 | @Vincent42_biu 评布朗/芝加哥大学金融世界模型 LeJEPA-WM（arXiv:2612.41421）：原文核验 2015–2024 美股流动性样本扣费夏普 8.55、算力比 0.27 属实（同帖 HERMES 与 NN de-Americanization 亦属实）；但作者自认存在技术前视偏差与 2021 年后显著衰减、代码未开源且依赖 1Hz/TAQ 数据，仅具架构借鉴价值 | [LeJEPA-WM 金融世界模型量化核验](reports/investment/2026/vincent42-lejepa-wm-financial-world-model-quant/README.md) |
 | 2026-12-28 | @z0072024「2027 年 A 股配置思路」：计划春季行情后减仓可转债切换高股息滚动交易、警惕转债减持锁定期规则变化与转债 ETF 接盘结构；证监会〔2026〕4 号及深交所指引 15 号可核验，但自报「年化 24%」无审计且核心数据在付费圈子，需防红利税与价值陷阱 | [z007 2027 转债切高股息配置思路](reports/investment/2026/z007-2027-ashare-cb-to-high-dividend-rotation/README.md) |
 | 2026-12-28 | 负面审计：@linda6248130564 等转发「Opus 5.6 八智能体 21.5 小时 $85→$4,395.67 跑 Meme」；X 全库检索出 ≥9 条同模板洗稿且多条荒谬改写为「Polymarket YOKAI 市场」、23:41→09:16 仅 9.6 小时算术矛盾、零链上地址且附 TG 返佣引流链接，属虚假暴富话术 | [Opus 5.6 八智能体 Meme 暴富宣传负面审计](reports/investment/2026/linda-opus56-8agent-meme-polymarket-bait-audit/README.md) |
