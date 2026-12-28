@@ -10,6 +10,12 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-28 | @TiedGST 书签推荐开源 A 股数据库 AData：GitHub 实测 5,538 Stars、Apache-2.0、PyPI v2.9.7（12 月 25 日更新），多源融合与代理支持属实；属免费爬虫型盘后投研底座，帖内人气榜交集+龙虎榜筛选无回测，不能直接当成盈利策略 | [AData 开源 A 股多源数据接口](2026/tiedgst-adata-ashare-quant-data-library/README.md) |
+| 2026-12-28 | @mm_options 拆解链上股指永续（xyz:SP500）周末跳空、脱锚与 Oracle 切换风险：Hyperliquid 官方 HIP-3 文档可核验 setOracle/haltTrading 等动作；6 个周末链上仅漂移 ±0.8% 内，而周一现货可跳空 4.59%。属风控与执行机制研究，不是盈利策略 | [链上周末跳空、脱锚与 Oracle 风险](2026/mm-options-onchain-weekend-gap-depeg-oracle-risk/README.md) |
+| 2026-12-28 | @linda6248130564 介绍的 Polymarket @HandsomeLi 95–99¢ 卖尾策略：API v2 实测累计净利 +$83,962.63（低于宣称 $101,191），总成交额 $1,341 万（净利率 0.63%），且当前持仓同时包含上沿与下沿 No（双向宽跨式卖尾）。极度负偏度风险，非无风险稳赚 | [HandsomeLi 深度虚值双向卖尾](2026/linda-polymarket-handsomeli-deep-otm-no-tail/README.md) |
+| 2026-12-28 | @linda6248130564 介绍的 Polymarket @.Malfunction 99.9¢ 扫尾盘：API v2 实测成交额 $5.14 亿（全站 #19）、净利 +$579,329.60（净利率 0.113%），确在高频扫入体育盘 0.999 并自动兑付。赔率 1:999 依赖机构级低延迟与零误判，个人无法跟单复制 | [.Malfunction 99.9¢ 临近结算扫尾](2026/linda-polymarket-malfunction-999-near-resolution-sweep/README.md) |
+| 2026-12-28 | @mash3ry 称 0xf2f66c6 专捡 NFL/NBA 开盘 2¢ 错单：API v2 实测累计 PnL +$92,756.22 与金额吻合，但最近 100 笔全为城市气温市场、以 98.7¢ 买 No 并在 3 分钟后 99.5–99.7¢ 卖出，且 12 月 24 日起已停机 0 持仓。宣传与实盘不符 | [0xf2f66c6 开盘错单宣传核验](2026/mash3ry-polymarket-0xf2f66c6-opening-mispricing-audit/README.md) |
+| 2026-12-28 | @mash3ry 称 @Annica 预测马斯克发推狂赚 $71.8 万：API v2 实测累计净利 +$697,321.26、但总成交额高达 $1.003 亿（净利率 0.695%），且最后活动停留在 2026-07-10、已休眠近半年、当前 0 持仓。属过时高周转案例，不适合跟单 | [Annica 马斯克发推预测账户核验](2026/mash3ry-polymarket-annica-musk-tweet-count-audit/README.md) |
 | 2026-12-28 | 更新：@Jonylin007 称特朗普不会签署《2026年出口管制现代化法案》。BBC/Reuters 确认他说不签署，但允许法案在没有其签名的情况下推进。不签署不等于否决，也不能写成管制已经取消。仍不是可执行配对交易 | [芯片出口管制法案：不签署但允许推进](2026/stalpha-chip-export-act-nvda-downgrade-memory-divergence/README.md) |
 | 2026-12-28 | 更新：@Amy6Tina 再次展示四年偏度与曲面账户。新截图窗口 2022/12/01 至 2026/12/27，累计 +388,684.52 美元，比截至 11 月 29 日的 +391,151.69 美元低 2,467.17 美元。仍是带水印截图，没有规则，不能自动下单 | [偏度与曲面套利四年账户：12 月 27 日截图](2026/amy6tina-skew-surface-arb/README.md) |
 | 2026-12-28 | @Elio_Cao 书签文章《A股量化因子分析第一章：动量专题》：10 个因子可作为复测清单；Alpha124 样本外 IC -0.0518、GTJA 191 仅 8 个 alive 与第三方复测一致。宣称值不是作者回测，不是可直接下单的动量策略 | [A股动量因子第一章](2026/elio-cao-ashare-momentum-factor-chapter1/README.md) |
