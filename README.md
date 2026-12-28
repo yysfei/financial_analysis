@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-29 | 书签核验：@min_ai_lab《量化基本功 01》拆解米什金市场结构、A 股三段交易/T+1/涨跌停/两融穿仓与前/后复权手算；核心规则与复权算术核验成立，补充北交所/科创板零股与红利税差异，属量化数据与回测工程基础笔记，非独立盈利策略 | [量化基本功 01：A 股交易制度与复权避坑](reports/investment/2026/min-ai-lab-quant-basics-01-ashare-rules-price-adjustment/README.md) |
+| 2026-12-29 | @waveking1314 分享 22 个美股高管/议员/机构内部人交易追踪工具（insider-trackers.apps.grok.bot），公开页实为 3 步粘贴原帖链接解锁的引流漏斗；独立拆解 SEC Form 4/13F/国会交易策略：高管集群公开市场买入具学术超额收益证据，但受 T+2/45 天披露延迟、10b5-1 自动计划与小盘流动性约束 | [美股内部人交易追踪工具大全与 Form 4 策略核验](reports/investment/2026/waveking1314-us-insider-trading-trackers-form4-audit/README.md) |
+| 2026-12-29 | 核验 @RachidSettas「华尔街大行涌入香港发人民币债」：SCMP 引述 BofA 报告（发行量 +68%、成美国 GSIB 第三大债券融资币种）、腾讯 2026-10-14 同日 10 年期美元债 6.10% vs 人民币债 2.40% 及 12 月末中美 10Y 利差约 347bp 均属实；但经货币互换对冲后利差仅约 10bp，并非散户无风险套息机会，未对冲套息面临政策逆转与汇率反噬 | [离岸人民币点心债融资激增与人民币套息交易风险评估](reports/investment/2026/rachidsettas-offshore-rmb-dim-sum-bonds-carry-trade/README.md) |
+| 2026-12-29 | 核验 @entropyIO 在 Hyperliquid HIP-3 上线 3 倍杠杆 UVXY 永续合约（io:UVXY）：OAK Research 实测已上线（现价 $16.26、逐仓 3x、成交仅 $635、OI 仅 $360）；UVXY 本身为 1.5x VIX 短期期货 ETF，叠加 3x 永续即 4.5x 等效 VIX 期货敞口，做多遭双层升水磨损，做空遇波动率飙升极易瞬间强平，叠加链上周末跳空与极低流动性，风险极高 | [Hyperliquid HIP-3 上线 3x UVXY 永续合约结构与尾部风险评估](reports/investment/2026/entropyio-hyperliquid-hip3-uvxy-3x-perp-volatility-risk/README.md) |
 | 2026-12-28 | @mm_options 10 帖拆解 Mark Spitznagel《Safe Haven》：几何复利（Bernoulli Falls）决定保护价值看连乘增速而非单腿算术盈亏，买 OTM Put 属保险型避风港但受 Put Skew 与滚动成本约束，个人直接裸买易「药比病伤」 | [Safe Haven 几何复利与期权买 Put 对冲框架](reports/investment/2026/mm-options-spitznagel-safe-haven-put-hedge/README.md) |
 | 2026-12-28 | @Charles77xixi 评《生命周期投资法》（Ayres & Nalebuff）：年轻期 2:1 杠杆时间分散策略依赖稳定类债券收入与低融资成本；AI 重塑职业稳定假设叠加高利率与小本金机会成本，使普通年轻人直接负债加杠杆风险极高 | [生命周期投资法早期杠杆与 AI 时代反驳](reports/investment/2026/charles77xixi-lifecycle-investing-leverage-ai/README.md) |
 | 2026-12-28 | @RachidSettas 称 CFTC 持仓显示华尔街「做多纳指 2.23 万手 / 做空标普 4.62 万手」：一手核验 CFTC 报表证实 11 月 PCE 3.8%/核心 3.4% 属实，但该持仓为 12-16 旧周 Legacy 数据；12-21 最新 TFF 杠杆基金实为同时净空标普（-376,183）与纳指（-9,957） | [CFTC COT 纳指多/标普空配对叙事一手核验](reports/investment/2026/rachidsettas-cftc-cot-long-nq-short-es-pair/README.md) |
