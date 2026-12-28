@@ -9,6 +9,8 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-28 | 更新：@Jonylin007 称特朗普不会签署《2026年出口管制现代化法案》。BBC/Reuters 确认他说不签署，但允许法案在没有其签名的情况下推进。不签署不等于否决，也不能写成管制已经取消。仍不是可执行配对交易 | [芯片出口管制法案：不签署但允许推进](reports/investment/2026/stalpha-chip-export-act-nvda-downgrade-memory-divergence/README.md) |
+| 2026-12-28 | 更新：@Amy6Tina 再次展示四年偏度与曲面账户。新截图窗口 2022/12/01 至 2026/12/27，累计 +388,684.52 美元，比截至 11 月 29 日的 +391,151.69 美元低 2,467.17 美元。仍是带水印截图，没有规则，不能自动下单 | [偏度与曲面套利四年账户：12 月 27 日截图](reports/investment/2026/amy6tina-skew-surface-arb/README.md) |
 | 2026-12-28 | @Elio_Cao 书签文章《A股量化因子分析第一章：动量专题》：10 个因子可作为复测清单；Alpha124 样本外 IC -0.0518、GTJA 191 仅 8 个 alive 与第三方复测一致。宣称值不是作者回测，不是可直接下单的动量策略 | [A股动量因子第一章](reports/investment/2026/elio-cao-ashare-momentum-factor-chapter1/README.md) |
 | 2026-12-28 | @RachidSettas 转述 StoneX 2027 年底黄金目标 4,700 美元：该目标、调查中位数约 4,500 美元及多家银行约 5,000 美元可以对上公开转述。没有仓位和进出场规则，不是黄金择时 | [StoneX 黄金 4,700 美元目标](reports/investment/2026/rachidsettas-stonex-gold-2027-4700-dollar-haven/README.md) |
 | 2026-12-28 | @RachidSettas 称美国 M2 升至 23.62 万亿美元：美联储 H.6 显示 2026 年 11 月经季节调整 M2 为 23,623.4 十亿美元，数字可对。由此推出稀缺资产名义价格上涨，不是配置规则 | [美国 M2 与稀缺资产叙事](reports/investment/2026/rachidsettas-us-m2-2362-scarce-assets/README.md) |
