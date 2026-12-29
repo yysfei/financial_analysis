@@ -30,3 +30,7 @@
 | 来源 | 访问方式 | 时间 | 用到的内容 | 不用它证明的事情 | 等级 |
 | --- | --- | --- | --- | --- | --- |
 | [mm_options 2137213232771448978](https://x.com/mm_options/status/2137213232771448978) | 用户已连接的 X 主页时间线 | 2026-12-27 23:45 Asia/Shanghai | Gamma 环境与结构对照、期望值例子、1% 风险仓位例子 | 60% 适合交易日已经回测，或策略有正期望 | A |
+
+- 2026-12-29 16:10 扫描实证补充：
+  - [@mm_options (2137780664619700284)](https://x.com/mm_options/status/2137780664619700284)（2026-12-29 13:20 UTC+8）
+  - [@InsideOptions_ (2136939899366576631)](https://x.com/InsideOptions_/status/2136939899366576631) X Article《245 Daily Iron Condors vs. Gamma Exposure: What Actually Separated Winners From Losers》（2026-12-27 05:39 UTC+8，通过 X API 完整读取正文核验）
