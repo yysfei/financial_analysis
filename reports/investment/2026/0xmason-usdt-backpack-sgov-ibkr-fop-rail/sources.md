@@ -14,3 +14,7 @@
 
 | [@0xmason 2136369604478079349](https://x.com/0xmason/status/2136369604478079349) | X 主页时间线只读 API | 2026-12-25 15:53 Asia/Shanghai | 1 股 SGOV 从 Backpack 转入 IBKR 首日 $0、次日自动补齐 $100.30 收盘价的实测 | 美国税务居民法定申报义务 | A |
 | [IBKR FAQ: Why is the cost basis of transferred positions incorrect?](https://www.interactivebrokers.com/support/faq/content/cost-basis-transferred-positions-incorrect-45150227) | 公开网页抓取 | 2026-12-25 16:16 Asia/Shanghai | 证实转出方未传成本价时 IBKR 默认以入账日收盘价补齐 | 各国本地税务合规细节 | A |
+
+- **2026-12-30 更新来源**：
+  - 原帖：[@0xmason (2137926866841522400)](https://x.com/0xmason/status/2137926866841522400)（2026-12-29 15:01:00 UTC / 23:01:00 Asia/Shanghai），推广 Backpack 新户 510 USDT → 5 股 SGOV → 持仓至 2027-01-08 20:00 领 20 股 GPRO 活动（含专属拉新链接）。
+  - GPRO 行情一手核验：NASDAQ 公开行情汇总（2026-12-01 至 2026-12-28）：2026-12-28 收盘价 $0.90（20 股 = $18.00），12 月区间 $0.45–$1.00，年化波动率 195.61%。
