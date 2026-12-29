@@ -9,6 +9,10 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-29 | 核验 @linda6248130564「@2B9S 只做 H100/B200/B300 GPU 租赁价 27 天赚 $8,208」：官方文档证实 Polymarket Compute Perps（Ornn 24h 均价+小时资金费）存在，但 API v2 实测 @2B9S（0x8765...ed81）在常规预测市场累计成交 $20.11M、净利 +$96,079.22 且仍在高频交易政治/房价/特斯拉盘，直接证伪“只做 GPU”；Perps 盈利与资金费拆分无公开 API 可复算 | [Polymarket @2B9S GPU 算力永续与资金费策略核验](reports/investment/2026/linda-polymarket-2b9s-gpu-compute-perps-audit/README.md) |
+| 2026-12-29 | 负面审计：@mash3ry 宣称「Polymarket 5 分钟策略 5 天 1,022 次净赚 $120、至少亏不了、适合撸毛」并附钱包 @yguuuyy；API v2 实测该地址（0x28d1...0903）历史净亏 -$8.72、总成交仅 $9,497、最近活动停留在 2026-05-19（5 分钟 ETH 盘更在 3 月下旬且遗留 -$149 归零仓位），属搬运过期素材引流，直接证伪 | [@mash3ry @yguuuyy 5 分钟刷量撸毛策略负面审计](reports/investment/2026/mash3ry-polymarket-yguuuyy-5m-volume-farming-audit/README.md) |
+| 2026-12-29 | 评估 @StAlphaResearch 美股节后压力测试：标普盘中破 50/200 日均线后收回 7,419，但 7 日正宽度中断且防御轮动；作者模型指 QQQ 269/390 分钟整体负 Gamma、78/78 次 0DTE 负 Dealer Gamma、年底 Put Delta 敏感度 +38.9% 并下调短期至中性（关注 QQQ $680）。专有模型不可独立复算，宜作年末薄流动性仓位风控过滤 | [Street Alpha 美股节后 SPX 与 QQQ 做市商 Gamma 分化评估](reports/investment/2026/stalpha-dec29-spx-qqq-dealer-gamma-divergence/README.md) |
+| 2026-12-29 | 书签核验：@HenryinvestX《地理套利：财务自由》提出“发达市场资产回报+发展中国家低生活成本”跨币种配置概念；首篇仅概念框架，第二篇“出海工具”与第三篇“实操指南”均未发布且未实盘跑通；重点提示其预告的“免港卡/免海外地址炒美股”通道存在显著外汇合规、资金安全与 CRS 税务风险 | [书签核验：@HenryinvestX《地理套利：财务自由》评估](reports/investment/2026/henryinvestx-geo-arbitrage-financial-freedom/README.md) |
 | 2026-12-29 | 核验 @mm_options 对 AI 编程批量回测过拟合的警示与 2026 年 A 股量化行业分化：中证金牛座/盈米 MAIX 证实私募量化指增/选股正收益占比仅约 8.0%/7.6%（规模从 3.2 万亿降至 2.2 万亿），而 CTA 异军突起；结合 DSR/PBO 文献指出 AI 放大多重检验偏差，应将 AI 限于数据校验与防过拟合流水线而非无约束参数寻优 | [AI 辅助量化回测过拟合陷阱与 2026 年 A 股量化策略分化评估](reports/investment/2026/mm-options-ai-backtest-overfitting-and-2026-ashare-quant-divergence/README.md) |
 | 2026-12-29 | 核验 @RachidSettas 对 12 月 28 日港股科技大跌（恒生科技 -3.48%、智谱跌超 19%）与央行 Q4 例会的解读：新华社通稿证实央行仍保留“适度宽松”与政策利率/降准工具（仅强调把握力度节奏），原帖存在选择性省略且漏掉美芯片出口管制法案自动生效催化；港股“中国基本面 × 美元资金成本”久期框架成立，但无量化规则，仅宜作跨市场风格与久期风控过滤 | [央行 2026Q4 例会措辞核验与港股双因素流动性框架评估](reports/investment/2026/rachidsettas-pboc-q4-pacing-hk-tech-dual-liquidity-framework/README.md) |
 | 2026-12-29 | 书签核验：@min_ai_lab《量化基本功 01》拆解米什金市场结构、A 股三段交易/T+1/涨跌停/两融穿仓与前/后复权手算；核心规则与复权算术核验成立，补充北交所/科创板零股与红利税差异，属量化数据与回测工程基础笔记，非独立盈利策略 | [量化基本功 01：A 股交易制度与复权避坑](reports/investment/2026/min-ai-lab-quant-basics-01-ashare-rules-price-adjustment/README.md) |
@@ -991,3 +995,4 @@ Financial Analysis
 ## 传闻核验
 
 金融传闻与公开事实核验放在 [reports/research/README.md](reports/research/README.md)，与 `reports/arbitrage/`、`reports/investment/` 并列。这些笔记记录核验，不是套利，也不是可执行策略，不构成交易指令。
+
