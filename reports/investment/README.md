@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-31 | 一手核验 @zhanx888 书签推介的 5 大开源金融投研仓库（合计实测 129,961 Stars，含 Muse 云电脑软广）：证实 `anthropics/financial-services`（42,398★，112 个 `SKILL.md` 含跨插件重复且仍带 MCP/Bloomberg 引用）、`Vibe-Trading`（44,979★）、`EdgarTools`（3,139★，免 Key 但需 SEC `set_identity` 邮箱头及 10 req/s 限流）与 `AKShare`（24,027★，非 2.8 万星，爬虫源易断）；重点揭露高盛 `gs-quant`（15,418★）官方 API 须机构 Marquee 密钥、免 Key 仅能离线跑 `timeseries` 统计且 `.claude/skills/` 仅含说明页（`gs_quant/skills/` 仅 1 个 Experimental 技能），适合作为人工签核投研栈而非免 Key 衍生品定价机 | [Anthropic 与高盛等 5 大开源金融投研 Skill 工具链核验评估](2026/zhanx888-wallstreet-opensource-financial-skills-stack/README.md) |
+| 2026-12-31 | 溯源核验 @waveking1314 书签帖及 2026-11-05 原长文（`2118014699606585780`，含 GMGN/Fomo 返佣引流）：拆解其 6-Bot（幕僚长+侦察/图表/策略/风控/交易员）+ TradingView MCP + Alpaca 模拟盘蓝图及 `Desk Signal`（8/21/50/200 EMA + 20K 突破 + 1.5x 量 + RSI>50 + ATR 过滤）指标；角色权限隔离、券商硬限额与诚实“做不到”清单具工程参考价值，但零回测/实盘证据、提示词轮询熔断滞后且混入高风险链上新币扫描，仅宜作为只读夜间研究台并须将风控/执行确定性代码化 | [Grok Bot + TradingView + Alpaca 6-Bot 24/7 AI 交易台蓝图核验评估（@waveking1314）](2026/waveking1314-grokbot-tradingview-6bot-ai-trading-desk/README.md) |
 | 2026-12-31 | 一手核验 Bitget 官方公告证实 @Smartpigai 对比的 $KORU（$0.36/股，2026-12-29 09:00 UTC+8）等美股 ETF 永续合约「现金派息 vs OKX/币安 1h 负资金费率」分化，同时核实 @lifumq 提及的美国 SDNY 法院 2026-12-29 禁令（7 天内叫停 Kalshi/Coinbase/Bitnomial 单股永续合约）；跨所除息套利净差仅 ~0.12% 不够覆盖手续费与高杠杆风险，仅宜用于跨除息日选所与空头保证金预警（含平台软广利益冲突） | [CEX 美股 ETF 永续合约大额除息机制对比（Bitget 现金派息 vs OKX/币安负资金费率）与美国法院禁令监管冲击评估](2026/smartpigai-cex-etf-perp-exdividend-cash-vs-funding/README.md) |
 | 2026-12-31 | 一手核验 Spark 官方治理提案 SAEP-27 证实 @oragnes 拆解的 2.038 亿 SPK 永久销毁、未来回购 70% 分红 stSPK（Merkl 领取）/ 30% 销毁及 268 万 USDS 三个月回购属实，孙宇晨 5.926 亿枚质押占总质押 40.6%（分走 28.4% 回购流）；但仍有 7.6 亿枚贡献者解锁筹码（为本次销毁 3.7 倍）且 23.76% APR 为浮动币本位收益，面临高巨鲸集中与熊市币价回撤风险 | [Spark Finance（SPK）SAEP-27 协议回购销毁与 stSPK 质押分红模型核验评估](2026/oragnes-spark-spk-buyback-burn-staking-yield/README.md) |
 | 2026-12-31 | 数学审计 @chenke20266 的 Polymarket 电竞整场赢家尾单（0.97–0.999、一场一注、输一即停；22 胜 0 负纸面 +23.70U，均价 0.9785）：零优势下 22-0 概率高达 62.0%，连胜 100 场 95% 下限（97.05%）仍低于保本线；叠加 Polymarket Sports/Other 0.05 Taker 费率吃掉 ~4.9% 毛利与 59.5% 捕获率下的逆向选择，实盘缺乏正期望，严禁重仓实盘 | [Polymarket 电竞整场赢家尾单策略（0.97–0.999，22 胜 0 负纸面实测）数学与可执行性审计](2026/chenke-polymarket-esports-tail-order-097-paper-audit/README.md) |
@@ -677,6 +679,8 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 金融投研工具链与 AI Skill 基础设施；不是套利，也不是已验证盈利策略 | 美股 SEC 财报/估值、A 股/港股公开数据与本地风控统计 | 5 个 GitHub 仓库一手核验（129,961★）；揭露 gs-quant Marquee 机构鉴权与 AKShare 爬虫限制 | [Anthropic 与高盛等 5 大开源金融投研 Skill 工具链核验评估](2026/zhanx888-wallstreet-opensource-financial-skills-stack/README.md) |
+| 多 Agent AI 交易工作流与技术突破指标框架；不是套利，也不是已验证实盘策略 | 美股/ETF 波段（TradingView + Alpaca）及链上新币监控（GMGN/Fomo） | 一手拉取 X Article 全文与 20 段提示词；零回测与实盘成绩，含返佣引流 | [Grok Bot + TradingView + Alpaca 6-Bot 24/7 AI 交易台蓝图核验评估（@waveking1314）](2026/waveking1314-grokbot-tradingview-6bot-ai-trading-desk/README.md) |
 | 量化因子投研方法；不是套利，也不是已验证交易系统 | A 股动量与反转因子，并对照美股经典动量 | Alpha124 与 191 因子存活数和第三方复测一致；其余宣称值未逐篇核对原文 | [A股动量因子第一章](2026/elio-cao-ashare-momentum-factor-chapter1/README.md) |
 | 宏观配置叙事；不是套利，也不是黄金择时 | 美元计价黄金 | StoneX 4,700 美元与调查中位数约 4,500 美元可对公开转述；ETF 流入未核 | [StoneX 黄金 4,700 美元目标](2026/rachidsettas-stonex-gold-2027-4700-dollar-haven/README.md) |
 | 宏观流动性叙事；不是套利，也不是配置规则 | 美国 M2，以及帖文联系的美股和黄金 | 2026 年 11 月 M2 23,623.4 十亿美元可对 H.6；资产价格推论未验证 | [美国 M2 与稀缺资产叙事](2026/rachidsettas-us-m2-2362-scarce-assets/README.md) |
