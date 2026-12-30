@@ -55,3 +55,20 @@
   - **适合 AI / 深度学习的环节**：表征学习（类似 LeJEPA/HERMES）、盘中波动率/成交量预测（用于 TWAP/VWAP 拆单与风控）、期权曲面校准加速（Neural De-Americanisation）。
   - **必须确定性代码实现的环节**：行情清洗与时间对齐（严防未来函数）、仓位/敞口/止损风控、报单路由与滑点监控。
   - **对本 Bot 的实操结论**：**不适合直接部署为自动化实盘交易 Bot**；但「冻结通用市场表征/波动率预测模块 + 极简可解释策略头 + 严格扣成本样本外滚动验证」的研究方法论，可直接用于后续评估其他中低频量化策略。
+
+---
+
+## 6. 2026-12-30 20:11 UTC+8 追踪更新：官方源码公开与实现细节核验（@fff_tt3 书签线索）
+
+- **新增线索来源**：[@fff_tt3 (2138130272852009278)](https://x.com/fff_tt3/status/2138130272852009278)（发布于 2026-12-30 12:29 UTC+8，用户新增书签）
+- **一手开源仓库核验**：[`fin-ai-lab/learning_to_trade_efficiently`](https://github.com/fin-ai-lab/learning_to_trade_efficiently)（2026-12-30 20:15 UTC+8 直接读取 `README.md`、`scripts/financial/portfolio.py` 与 `scripts/run_fold.sh`）
+
+### 核验结论与对原评估的修正
+
+1. **源码确已公开（修正原第 4 节“未开源代码”）**：
+   - 官方 GitHub 仓库已公开全部训练与组合分析脚本（涵盖 World Model、Frozen Return、Supervised Sharpe 三个分支及 `scripts/run_fold.sh` 滚动折运行脚本）。但 **Market-1T / WRDS TAQ 1 Hz 盘口数据授权与多卡训练算力门槛依然存在**，个人投资者仍无法低成本端到端复现。
+2. **代码证实“个股 + 等额 VTI 市场中性对冲”机制**：
+   - 直接核验 `scripts/financial/portfolio.py` 第 6–11 行确认：每笔 15 分钟窗口内对单只股票开出头寸 $w$ 时，均在相同秒级窗口内**等额反向对冲美国全市场 ETF（VTI）**（`ret_bp` 定义为个股对数中间价收益减去 VTI 对数中间价收益）。因此该策略赚取的是**15 分钟相对大盘的超额收益（Market-Neutral Alpha）**，而非单边股票涨跌方向预测。
+3. **代码证实单一年份验证集锁定（新增模型外规则过拟合风险）**：
+   - `scripts/financial/portfolio.py` 第 83 行明确硬编码 `VALIDATION_YEAR = 2014 # every setting was chosen on it; never in a full-sample number`，`scripts/run_fold.sh` 亦以 2009–2013 训练、2014 验证作为全部超参数与仓位缩放/低仓位过滤（dead-zone）设定的选择基准，再固定套用于 2015–2024 十年样本外测试。
+   - 如 @fff_tt3 所指出，极低的 0.353% 交易参与率不仅来自神经网络预测本身，也高度依赖模型外人为设定的仓位阈值过滤逻辑；若将该过滤系数微调（如 0.8 或 1.2），策略夏普与收益曲线的敏感性尚缺独立压力测试，**新增“模型外交易规则对 2014 单一验证年过拟合”风险项**。
