@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-31 | 新增书签 @dioynjn1《2027年黄金、白银、铜、铝、锌走势分析报告》：世界黄金协会三季度央行购金 321.2 吨、同比 42% 可对上，中邮证券 12 月 29 日策略摘要能对上加息区间和点阵图中值上调；文章是商品情景与观察清单，没有仓位、工具或成本口径，金价换算和工业金属供需数字未逐项复核，不是可执行配置规则 | [2027年金银铜铝锌展望](2026/dioynjn1-2027-gold-silver-copper-aluminum-zinc-outlook/README.md) |
+| 2026-12-31 | 新增书签 @XiaoM17“国家队追踪器”指向 sanhubaotuan.com 的宽基 ETF 放量雷达：页面用同时点成交倍数合成护盘热度，并声明是量价推算；2026-12-31 12:14 公开快照热度 18、结论“暂未看出上班迹象”。不能识别国家队账户，也没有收益证据 | [宽基 ETF 放量雷达](2026/xiaom17-sanhubaotuan-broad-etf-volume-radar/README.md) |
+| 2026-12-31 | @lifumq 公开 Muse 盘前简报提示词：要求来源、延迟、反证和“今天没找到”，并附 2026-12-31 08:00 样例，当天定价错误扫描未过证据门槛。适合只读研究流程，样例数字未逐条复核，不是盈利策略 | [Muse 盘前简报提示词](2026/lifumq-muse-premarket-briefing-prompt/README.md) |
 | 2026-12-31 | 一手核验 @zhanx888 书签推介的 5 大开源金融投研仓库（合计实测 129,961 Stars，含 Muse 云电脑软广）：证实 `anthropics/financial-services`（42,398★，112 个 `SKILL.md` 含跨插件重复且仍带 MCP/Bloomberg 引用）、`Vibe-Trading`（44,979★）、`EdgarTools`（3,139★，免 Key 但需 SEC `set_identity` 邮箱头及 10 req/s 限流）与 `AKShare`（24,027★，非 2.8 万星，爬虫源易断）；重点揭露高盛 `gs-quant`（15,418★）官方 API 须机构 Marquee 密钥、免 Key 仅能离线跑 `timeseries` 统计且 `.claude/skills/` 仅含说明页（`gs_quant/skills/` 仅 1 个 Experimental 技能），适合作为人工签核投研栈而非免 Key 衍生品定价机 | [Anthropic 与高盛等 5 大开源金融投研 Skill 工具链核验评估](2026/zhanx888-wallstreet-opensource-financial-skills-stack/README.md) |
 | 2026-12-31 | 溯源核验 @waveking1314 书签帖及 2026-11-05 原长文（`2118014699606585780`，含 GMGN/Fomo 返佣引流）：拆解其 6-Bot（幕僚长+侦察/图表/策略/风控/交易员）+ TradingView MCP + Alpaca 模拟盘蓝图及 `Desk Signal`（8/21/50/200 EMA + 20K 突破 + 1.5x 量 + RSI>50 + ATR 过滤）指标；角色权限隔离、券商硬限额与诚实“做不到”清单具工程参考价值，但零回测/实盘证据、提示词轮询熔断滞后且混入高风险链上新币扫描，仅宜作为只读夜间研究台并须将风控/执行确定性代码化 | [Grok Bot + TradingView + Alpaca 6-Bot 24/7 AI 交易台蓝图核验评估（@waveking1314）](2026/waveking1314-grokbot-tradingview-6bot-ai-trading-desk/README.md) |
 | 2026-12-31 | 一手核验 Bitget 官方公告证实 @Smartpigai 对比的 $KORU（$0.36/股，2026-12-29 09:00 UTC+8）等美股 ETF 永续合约「现金派息 vs OKX/币安 1h 负资金费率」分化，同时核实 @lifumq 提及的美国 SDNY 法院 2026-12-29 禁令（7 天内叫停 Kalshi/Coinbase/Bitnomial 单股永续合约）；跨所除息套利净差仅 ~0.12% 不够覆盖手续费与高杠杆风险，仅宜用于跨除息日选所与空头保证金预警（含平台软广利益冲突） | [CEX 美股 ETF 永续合约大额除息机制对比（Bitget 现金派息 vs OKX/币安负资金费率）与美国法院禁令监管冲击评估](2026/smartpigai-cex-etf-perp-exdividend-cash-vs-funding/README.md) |
@@ -679,6 +682,9 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 商品与贵金属宏观展望；不是套利，也不是配置规则 | 黄金、白银、铜、铝、锌的 2027 年供需与利率情景 | 央行三季度购金 321.2 吨可对世界黄金协会；中邮证券摘要可对加息表述；其余商品数字未逐项复核 | [2027年金银铜铝锌展望](2026/dioynjn1-2027-gold-silver-copper-aluminum-zinc-outlook/README.md) |
+| 宽基 ETF 量价监控工具；不是套利，也不能识别国家队账户 | A 股核心宽基 ETF | 页面口径和 2026-12-31 12:14 公开快照已读；没有后续收益检验 | [宽基 ETF 放量雷达](2026/xiaom17-sanhubaotuan-broad-etf-volume-radar/README.md) |
+| 盘前研究简报与定价错误扫描流程；不是套利，也不是盈利策略 | A 股、美股、加密货币的只读盘前资料整理 | 已读提示词和 6 张样例图；未重跑，样例数字未逐条复核 | [Muse 盘前简报提示词](2026/lifumq-muse-premarket-briefing-prompt/README.md) |
 | 金融投研工具链与 AI Skill 基础设施；不是套利，也不是已验证盈利策略 | 美股 SEC 财报/估值、A 股/港股公开数据与本地风控统计 | 5 个 GitHub 仓库一手核验（129,961★）；揭露 gs-quant Marquee 机构鉴权与 AKShare 爬虫限制 | [Anthropic 与高盛等 5 大开源金融投研 Skill 工具链核验评估](2026/zhanx888-wallstreet-opensource-financial-skills-stack/README.md) |
 | 多 Agent AI 交易工作流与技术突破指标框架；不是套利，也不是已验证实盘策略 | 美股/ETF 波段（TradingView + Alpaca）及链上新币监控（GMGN/Fomo） | 一手拉取 X Article 全文与 20 段提示词；零回测与实盘成绩，含返佣引流 | [Grok Bot + TradingView + Alpaca 6-Bot 24/7 AI 交易台蓝图核验评估（@waveking1314）](2026/waveking1314-grokbot-tradingview-6bot-ai-trading-desk/README.md) |
 | 量化因子投研方法；不是套利，也不是已验证交易系统 | A 股动量与反转因子，并对照美股经典动量 | Alpha124 与 191 因子存活数和第三方复测一致；其余宣称值未逐篇核对原文 | [A股动量因子第一章](2026/elio-cao-ashare-momentum-factor-chapter1/README.md) |
