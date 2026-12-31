@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2027-01-01 | 事实核查 @linda6248130564 转发的“27 岁华人公寓 100 台 Mac mini 算力站（$59.9K 投入、月入 $25K–$30K）+ 1 台跑 Polymarket 套利 2.9 万笔”双收益故事：系至少自 2026-08 起流传的拼接旧闻，无任何人物/采购/客户一手证据；$59,900 实为 100×$599 裸机 MSRP 漏算税费、网络、散热与 4–6.5kW 住宅供电瓶颈，MLX 多机存在同步衰减；Polymarket 端无钱包地址且挂返佣，原版嫁接的 Sharky6999（实约 29 万笔）主要做 0.90–1.00 单边尾盘而非无风险双边套利 | [“27 岁华人公寓 100 台 Mac mini 算力站 + 1 台跑 Polymarket 套利”双收益传闻核验（@linda6248130564）](2027/linda-100-mac-mini-compute-polymarket-dual-income-audit/README.md) |
 | 2027-01-01 | 一手核验 @RachidSettas 帖文一真一误：（1）SDNY 法官 Lorna Schofield 确于 2026-12-29 颁布初步禁令，叫停 CFTC 对 Kalshi（11 月成交 $107.5 亿）/Coinbase/Bitnomial 单只美股永续合约批准并限 7 天执行，认定其更接近 SEC 管辖的证券型互换；（2）纠偏：欧盟 DAC8 加密税务数据采集已于 2026-01-01 生效而非 2027-01-01，2027-05-31/09-30 系 2026 全年数据的首次报送与跨国交换节点 | [美联邦法官叫停 CFTC 美股永续合约批准（Kalshi/Coinbase/Bitnomial）与欧盟 DAC8 生效时间核验及交易含义（@RachidSettas）](2027/rachidsettas-cftc-equity-perps-injunction-eu-dac8/README.md) |
 | 2026-12-31 | **更新（已正式签署生效）**：参议员 Adam Schiff 办公室 2026-12-30 官方新闻稿证实，特朗普总统已签署《DEATH BETS Act》成为第 119 届国会首部预测市场监管联邦法律，正式禁止 CFTC 监管实体上线战争、暗杀、恐袭、美军行动与死亡类合约；离岸平台合规分化与跨境执法/异常结算尾险进一步坐实 | [美国国会通过 DEATH BETS Act 禁止战争与死亡预测市场合约核验与影响评估（已签署生效）](2026/chenke-us-death-bets-act-prediction-markets/README.md) |
 | 2026-12-30 | 一手核验三维通信（002115.SZ）2026-12-30 公告证实巨网科技自查补税及滞纳金 132.82 万元，结合 @ChinaTaxTruth 梳理的 A 股跨界并购互联网广告案例，提炼“总额法虚胖百亿营收（净利率 <0.1%）+ 对赌期满商誉减值 + 税务尾险”的基本面排雷框架；适合作为多头财报筛选器，不宜直接作为 A 股单边做空策略 | [A 股跨界并购互联网广告公司的财务红旗与税务信号：从三维通信（002115）巨网科技补税 132.82 万元看总额法虚胖营收与商誉减值](2026/chinataxtruth-ashare-ad-agency-ma-goodwill-tax-signal/README.md) |
