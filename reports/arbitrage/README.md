@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-31 | Polymarket Data API v2 实测审计 @mash3ry（全附 `?via=wan` 返佣）推介的 6 个「月赚 60 万美元涨跌总价 <$1 套利」账号：历史累计净利 +$246.4 万（成交 $4.51 亿，净利率 0.547%）属实，但「月赚 60 万」彻底失真——截至 2026-12-31 有 5/6 账号已停跑（近 30 天 PnL 为零），唯一活跃的 `Sharky6999` 近 30 天仅赚 +$4,723.40（不足宣称 0.8%，且主做 95.4¢ 临期尾险盘而非双边 <$1 套利） | [Polymarket 6 账号「月赚 60 万美元涨跌总价 <$1 套利」链上核验审计（@mash3ry）](2026/mash3ry-polymarket-6-wallets-pair-cost-audit/README.md) |
 | 2026-12-30 | 一手核验 Gate 2026-11-23 官方公告证实 @chenxiemin 披露的 ACE 期现套利事故规则：Gate 单边回滚 01:55–03:15 UTC+8 ACE/USDT 现货成交却保留永续合约并继续按多所指数强平（当事人自述亏 67,939 USDT）；揭示 CEX“Delta 中性”套利在桥攻击与不对称回滚下的致命尾险，Bot 必须对异常增发/充提暂停设硬熔断 | [Gate.io ACE 跨链桥事故中的现货单边回滚与永续合约指数强平案例（$67,939 USDT 亏损核验）](2026/chenxiemin-gate-ace-spot-rollback-perp-liquidation-audit/README.md) |
 | 2026-12-26 | **更新**（《风控篇（二）》）：@chenxiemin 补充独立风控取数、593 个交易对分散、流动性分档限额和 6 类电话告警；仍未给出阈值，且自述未躲开 Gate 回滚 | [CEX 加密套利选所风控框架（含风控实战更新）](2026/chenxiemin-cex-arb-venue-selection/README.md) |
 | 2026-12-26 | @mash3ry 转述 / @xmayeth（spreadmap.io 创始人，强利益冲突）Sportsbook × Polymarket 跨平台体育套利核验：Polymarket 体育 5% Taker 费率与 $k_{\min}$ 公式成立，但「日赚 $400」资金周转门槛高，且离岸加密博彩平台限额/冻资与跨平台结算规则错配风险突出 | [Sportsbook × Polymarket 跨平台体育套利核验](2026/xmayeth-mash3ry-polymarket-sportsbook-arb-spreadmap/README.md) |
