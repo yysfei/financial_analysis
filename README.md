@@ -9,6 +9,9 @@ Financial Analysis
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2026-12-31 | 一手核验 @Vincent42_biu 引用的 Offchain Labs 论文（arXiv:2612.40535）：2025-10-10 Hyperliquid 18 大市场 39,482 笔空单（$52.33 亿名义）中被 ADL 强制平仓 $5.44 亿（基尼 0.83，12,583 笔中仅 22 笔部分减仓），同杠杆下逐仓空单比全仓多被砍 37.2 个百分点（53.7% vs 10.2%）；虽属描述性审计且凸优化方案为协议层改进，但对永续对冲与资金费率套利的保证金隔离和掉腿守护 Bot 具高实战价值 | [Hyperliquid ADL 实证审计与永续对冲风控](reports/investment/2026/vincent42-offchain-labs-hyperliquid-adl-audit/README.md) |
+| 2026-12-31 | 新增书签 @0x_Northland《量化策略分析（二）合约量化交易系统设计》：10 阶段零账差回放、模拟端无实盘权限、历史最高已结算余额 30% 硬回撤线与只升不降动态盈利保护线工程纪律严谨；但无底层信号公式/回测/实盘证据，且 200 USDT 小资金在币安 USDT 永续面临最小名义额与手续费硬约束 | [币安永续合约量化交易系统设计评估](reports/investment/2026/0xnorthland-binance-usdt-perp-quant-system-design/README.md) |
+| 2026-12-31 | 溯源 @linda6248130564 → @herman_m8（含 `?via=henrikh` 返佣）并用 Polymarket Data API v2 实测 `Contentious-Dinnerdate`（`0x7365...64da`）：累计净利 $107,316.06 属实，但总成交额高达 $535.36 万（净利率仅 2.00%）、当前持仓 $79,037，主力为 68¢–97.5¢ 押注 `No` 的高负偏度日历衰减盘且单笔最大持仓达 $18,012（22.8%），盲目跟单易因滑点与突袭发布亏钱 | [Polymarket AI 发布日阶梯交易台链上核验](reports/investment/2026/hermanm8-linda-polymarket-ai-release-ladder-desk/README.md) |
 | 2026-12-31 | 新增书签 @dioynjn1《2027年黄金、白银、铜、铝、锌走势分析报告》：世界黄金协会三季度央行购金 321.2 吨、同比 42% 可对上，中邮证券 12 月 29 日策略摘要能对上加息区间和点阵图中值上调；文章是商品情景与观察清单，没有仓位、工具或成本口径，金价换算和工业金属供需数字未逐项复核，不是可执行配置规则 | [2027年金银铜铝锌展望](reports/investment/2026/dioynjn1-2027-gold-silver-copper-aluminum-zinc-outlook/README.md) |
 | 2026-12-31 | 新增书签 @XiaoM17“国家队追踪器”指向 sanhubaotuan.com 的宽基 ETF 放量雷达：页面用同时点成交倍数合成护盘热度，并声明是量价推算；2026-12-31 12:14 公开快照热度 18、结论“暂未看出上班迹象”。不能识别国家队账户，也没有收益证据 | [宽基 ETF 放量雷达](reports/investment/2026/xiaom17-sanhubaotuan-broad-etf-volume-radar/README.md) |
 | 2026-12-31 | @lifumq 公开 Muse 盘前简报提示词：要求来源、延迟、反证和“今天没找到”，并附 2026-12-31 08:00 样例，当天定价错误扫描未过证据门槛。适合只读研究流程，样例数字未逐条复核，不是盈利策略 | [Muse 盘前简报提示词](reports/investment/2026/lifumq-muse-premarket-briefing-prompt/README.md) |
