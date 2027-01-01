@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2027-01-01 | 核验 @sjtuaiquant 书签中的 QuantML 工具链：quant-handbook、pyrust-bt、AI-Kline 等公开组件各有研究和教学价值，但多数仓库更新停滞；公开的 QuantMLResearch/qlib 仅为 microsoft/qlib 旧 fork（领先上游 0 个提交），宣传的 GP/RL/LLM、KAN/Mamba/MOE 增强版未公开，付费知识星球将其开发版列为会员权益 | [QuantML“从开源框架到深度研究”全栈量化工具链与 QuantML-Qlib 开源边界核验（@sjtuaiquant）](2027/sjtuaiquant-quantml-qlib-fullstack-opensource-stack/README.md) |
+| 2027-01-01 | 逐页核验 @0xjackkk 的 8 页 AI 交易台蓝图：LLM 研究与红队、确定性 Python 回测和风控、75/25 留出、失败墓地及默认模拟交易体现良好工程纪律；但 24/7 自动挖掘仍有多重检验问题，20 事件速测统计功效低，模拟与实盘成交存在差距，且无代码或业绩数据，仅适合搭建模拟研究系统 | [@0xjackkk 8 页 Claude Opus AI 交易台蓝图核验：研究、回测、风控与模拟执行](2027/0xjackkk-claude-opus-8page-ai-trading-desk-blueprint/README.md) |
+| 2027-01-01 | 核对 @Vincent42_biu 转述的 The TRADE 2027 年 AI 执行预测：Adaptive、FlexTrade、Valstro、Boltzbit 四位高管观点基本属实；Acuiti 与 Adaptive 的 60% 指积极投资 AI 的受访者比例，调查基于 39 份问卷和 5 次访谈；建议 AI/MCP 负责意图编排，确定性核心负责风控、执行和结算，并保持模型可迁移 | [The TRADE 2027 机构 AI 执行预测核验：确定性核心、意图编排与模型主权（@Vincent42_biu）](2027/vincent42-thetrade-2027-institutional-ai-execution-architecture/README.md) |
 | 2027-01-01 | 事实核查 @linda6248130564 转发的“27 岁华人公寓 100 台 Mac mini 算力站（$59.9K 投入、月入 $25K–$30K）+ 1 台跑 Polymarket 套利 2.9 万笔”双收益故事：系至少自 2026-08 起流传的拼接旧闻，无任何人物/采购/客户一手证据；$59,900 实为 100×$599 裸机 MSRP 漏算税费、网络、散热与 4–6.5kW 住宅供电瓶颈，MLX 多机存在同步衰减；Polymarket 端无钱包地址且挂返佣，原版嫁接的 Sharky6999（实约 29 万笔）主要做 0.90–1.00 单边尾盘而非无风险双边套利 | [“27 岁华人公寓 100 台 Mac mini 算力站 + 1 台跑 Polymarket 套利”双收益传闻核验（@linda6248130564）](2027/linda-100-mac-mini-compute-polymarket-dual-income-audit/README.md) |
 | 2027-01-01 | 一手核验 @RachidSettas 帖文一真一误：（1）SDNY 法官 Lorna Schofield 确于 2026-12-29 颁布初步禁令，叫停 CFTC 对 Kalshi（11 月成交 $107.5 亿）/Coinbase/Bitnomial 单只美股永续合约批准并限 7 天执行，认定其更接近 SEC 管辖的证券型互换；（2）纠偏：欧盟 DAC8 加密税务数据采集已于 2026-01-01 生效而非 2027-01-01，2027-05-31/09-30 系 2026 全年数据的首次报送与跨国交换节点 | [美联邦法官叫停 CFTC 美股永续合约批准（Kalshi/Coinbase/Bitnomial）与欧盟 DAC8 生效时间核验及交易含义（@RachidSettas）](2027/rachidsettas-cftc-equity-perps-injunction-eu-dac8/README.md) |
 | 2026-12-31 | **更新（已正式签署生效）**：参议员 Adam Schiff 办公室 2026-12-30 官方新闻稿证实，特朗普总统已签署《DEATH BETS Act》成为第 119 届国会首部预测市场监管联邦法律，正式禁止 CFTC 监管实体上线战争、暗杀、恐袭、美军行动与死亡类合约；离岸平台合规分化与跨境执法/异常结算尾险进一步坐实 | [美国国会通过 DEATH BETS Act 禁止战争与死亡预测市场合约核验与影响评估（已签署生效）](2026/chenke-us-death-bets-act-prediction-markets/README.md) |
@@ -324,6 +327,9 @@
 
 | 核验类型 | 对象 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 开源量化工具链核验；不是交易策略 | QuantMLResearch 公开仓库与 QuantML-Qlib | 7 个主要仓库已查；增强版 Qlib 未在官方组织公开，付费社群宣传提供开发版 | [QuantML 全栈量化工具链核验](2027/sjtuaiquant-quantml-qlib-fullstack-opensource-stack/README.md) |
+| AI 交易系统蓝图核验；不是已验证交易策略 | Claude Opus 多智能体研究、Python 回测、风控与模拟执行 | 8 页图片已逐页查看；无代码、回测或实盘业绩 | [8 页 Claude Opus AI 交易台蓝图](2027/0xjackkk-claude-opus-8page-ai-trading-desk-blueprint/README.md) |
+| 机构交易技术趋势核验；不是交易策略 | 机构交易执行、OMS/EMS、MCP 与模型治理 | The TRADE 原文及四位高管观点可对应；60% 来自小样本调查 | [The TRADE 2027 机构 AI 执行架构](2027/vincent42-thetrade-2027-institutional-ai-execution-architecture/README.md) |
 | 宏观滞后通胀与大宗商品叙事核验；不是交易规则 | 2027 全球食品通胀、化肥、强厄尔尼诺与中国大豆/豆粕 | 摩根大通与世行核心数字可对原文；但遗漏 2027 化肥价格回落预期与库存缓冲 | [2027 全球食品通胀与化肥/强厄尔尼诺传导核验](2026/rachidsettas-2027-food-fertilizer-elnino-inflation/README.md) |
 | AI 智能体交易收益宣传核验 | Meme 币 | 无账户或成交记录；不可复现 | [十智能体 Meme 盈利故事](2026/linda-ten-astra-agents-meme-pnl/README.md) |
 | 服务贸易政策与出海商业模式核验；不是已验证盈利方法 | 商务部等 8 部门《服务贸易发展“十五五”规划》，以及公告 2026 年第 11 号和汇发〔2025〕47 号 | 2026 年 11 月 26 日印发和 2025 年 80823.1 亿元可对原文。规划没有「海外仓」三字。不能代为申报 | [商务部等 8 部门《服务贸易发展“十五五”规划》确于 2026 年 11 月 26 日印发，2025 年服务进出口 80823.1 亿元可对原文；把海外仓、跨境财税和 AI 服务写成下一轮已验证出海红利，是作者推论，不是规划里的收益承诺](2026/rachidsettas-service-trade-15th-five-year-plan/README.md) |

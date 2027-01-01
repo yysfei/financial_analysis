@@ -10,6 +10,8 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2027-01-01 | 一手审计 Polymarket @coinfilippe（0x997c…251e）：活跃持仓 173 个、估值约 $59,007.77，全部集中于 BTC/ETH，主要为高概率 YES/NO；约 9.8 万美元是累计持仓盈亏，最近 13 天仅增加 $11,703.52，linda 的“13 天翻倍”说法误导，Miko 的 $10,100 量级合理；存在突破尾部风险及 Polymarket/KreoPolyBot 返佣，不建议自动跟单 | [Polymarket @coinfilippe “比特币保姆”区间交易与 13 天翻倍说法审计（@linda6248130564 / @Mikocrypto11）](2027/linda-polymarket-coinfilippe-btc-range-audit/README.md) |
+| 2027-01-01 | 核对 2027-04-01 施行的《金融法》第九十四、九十五、九十八条：第九十四条将境外机构未经批准不得在境内提供金融服务统一写入基础性金融法律，既有证券法规和整治早已禁止非法跨境展业；以 5% 溢价买入、净值涨 5% 且溢价归零时价格收益为 0，扣费后为负；2027 年双重定价属于作者条件性推断，配置应监控 IOPV 溢价并比较合规渠道 | [《金融法》第九十四条与 2027 年 QDII 限购、跨境 ETF 溢价风险核验（@RachidSettas）](2027/rachidsettas-prc-financial-law-art94-qdii-etf-premium/README.md) |
 | 2027-01-01 | 一手核验美联储官网 2026-12-30 公布的 12 月 8–9 日 FOMC 完整纪要与跨资产数据，评估 @RachidSettas 提出的沃什“口头紧缩/预期管理”框架：几乎所有官员预计 2027 年继续加息，但仅“a couple of（通常指 2 位）”官员对 12 月 50bp 或后续 >25bp 持开放态度；芝加哥 PMI 确跌至 53.9、10Y 美债 5.06%–5.07%、DXY 106.96–106.99，而 10 月整体/核心 PCE 已升至 3.8%/3.3%（3.4% 实为 ECI）；将鹰派纪要定性为“纯口炮”并逆势抄底存在严重二次通胀与真实紧缩尾部风险，仅宜作宏观风险预算参考，不可自动下单 | [2026 年 12 月 FOMC 会议纪要与沃什“预期管理/口头紧缩”宏观框架核验（@RachidSettas）](2027/rachidsettas-fomc-dec2026-minutes-warsh-verbal-tightening/README.md) |
 | 2027-01-01 | 一手核验 Georgia Tech Anand Sisodiya 论文（arXiv:2612.43433）证实 @Vincent42_biu 引用的全部数据：币安 BTC 永续五档盘口不平衡做市在天真成交模型下 5 天赚 +341 USDT，仅限合法最小价位即亏 -191.6 USDT（加排队 -190.5 USDT）；成交量匹配对照后真实改善仅剩原幅度的 5%，时间错位安慰剂复现了 4 币种 0.108 bps 合并改善中的 ~80%，纯方向偏移仅 0.028 bps/笔，所有现实设定零手续费均亏 | [币安永续合约被动做市回测的三大假象：成交模型、成交量匹配对照与时间错位安慰剂检验（Anand Sisodiya / @Vincent42_biu）](2027/vincent42-sisodiya-binance-perp-mm-fill-model-placebo/README.md) |
 | 2027-01-01 | 一手核验日刊SPA! 2026-05-16 专访证实 @mash3ry 转述的日本个人投资者 STF 案例：100 万日元起步靠“超预期财报 + 分部高增拆解 + 右侧上升趋势 + 约 3 倍信用杠杆 + 盈利提现一半”至 2026-02 税后累计盈利破 100 亿日元，但 2026-03 在伊朗局势引发的日经千点级双向拉锯（Whipsaw）中沿用旧 V 型反弹经验满杠杆抄底，单月亏 42 亿日元，4 月借半导体/AI 追回 20 亿；选股与利润抽离可借鉴，3 倍杠杆严禁盲目照搬 | [日本散户 STF 3 倍信用杠杆成长趋势策略与 2026 年 3 月 42 亿日元双向拉锯回撤复盘（@mash3ry / 日刊SPA!）](2027/mash3ry-stf-japan-3x-leverage-42b-jpy-drawdown/README.md) |
@@ -690,6 +692,8 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 预测市场账户的宣传归因核验；被写成收取波动率租金的区间策略；不是套利 | Polymarket 公共账户 coinfilippe，BTC/ETH 价格合约 | 约 9.8 万美元为累计盈亏；13 天增量约 1.17 万美元；附返佣链接 | [Polymarket @coinfilippe BTC 区间交易审计](2027/linda-polymarket-coinfilippe-btc-range-audit/README.md) |
+| 跨境监管与 QDII 配置成本；不是套利 | 《金融法》、境内 QDII 基金、跨境 ETF 与香港上市 ETF | 法条与新华社及人大网一致；溢价算术可复算；2027 年走势为作者推断 | [《金融法》第九十四条与 QDII ETF 溢价](2027/rachidsettas-prc-financial-law-art94-qdii-etf-premium/README.md) |
 | 商品与贵金属宏观展望；不是套利，也不是配置规则 | 黄金、白银、铜、铝、锌的 2027 年供需与利率情景 | 央行三季度购金 321.2 吨可对世界黄金协会；中邮证券摘要可对加息表述；其余商品数字未逐项复核 | [2027年金银铜铝锌展望](2026/dioynjn1-2027-gold-silver-copper-aluminum-zinc-outlook/README.md) |
 | 宽基 ETF 量价监控工具；不是套利，也不能识别国家队账户 | A 股核心宽基 ETF | 页面口径和 2026-12-31 12:14 公开快照已读；没有后续收益检验 | [宽基 ETF 放量雷达](2026/xiaom17-sanhubaotuan-broad-etf-volume-radar/README.md) |
 | 盘前研究简报与定价错误扫描流程；不是套利，也不是盈利策略 | A 股、美股、加密货币的只读盘前资料整理 | 已读提示词和 6 张样例图；未重跑，样例数字未逐条复核 | [Muse 盘前简报提示词](2026/lifumq-muse-premarket-briefing-prompt/README.md) |
