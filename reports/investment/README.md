@@ -10,6 +10,9 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2027-01-02 | 评估 @Vincent42_biu 2026 全球 26 核心资产波动率轮动研究：2 月大宗/加密与 12 月半导体/美股两轮共振风暴获公开媒体佐证，「脉冲型（NVDA/白银）安静期定死仓位 vs 底噪型（FXI/TLT）常态预算」具实用风控价值；但原图按全年峰值事后归一化含前视偏差，须改用滚动 252 日因果分位看板，不可直接自动实盘 | [全球 26 核心资产年度波动率轮动与「脉冲型 vs 底噪型」仓位管理框架评估（@Vincent42_biu）](2027/vincent42-2026-global-26-asset-volatility-rotation-pulse-vs-noise/README.md) |
+| 2027-01-02 | 核验 @RachidSettas 2026 收官宏观范式切换与危机黄金两阶段框架：标普 500 收报 7,265.61 且 9–12 月四连跌（1941 年以来首次）、10Y 美债年线收报 5.21%（2001 年以来首次破 5%）、DXY 涨 9.3%（十余年最强）均获路透/道琼斯等一手证实；黄金流动性危机先跌后涨有 2008/2020 实证，但属定性宏观配置框架且高利率下持金机会成本显著，适合 FRED 只读监控看板，不可自动实盘 | [美债 10Y 年线破 5% 宏观范式切换与金融危机黄金两阶段定价框架核验（@RachidSettas）](2027/rachidsettas-5pct-10y-treasury-regime-shift-and-two-stage-gold-crisis-pricing/README.md) |
+| 2027-01-02 | 溯源 @dioynjn1 小金属研究至中邮证券 2026-12-30 年度策略（钼/锡/铟/钨/钽/铀与 8 家 A 股标的）并证实 SPUT 与 Yellow Cake 12-18 合并磋商；原文客观点出锡业股份自给率仅 28.47%、华锡有色延期至 2028-09、紧缺在磷化铟大尺寸衬底而非金属铟等分化，但全文缺失估值分位与盈利敏感性测算，2026 多品种大涨后追高具周期见顶与政策反转风险 | [2027 年小金属供需刚性缺口策略梳理：钼锡铟钨钽铀与 8 家 A 股核心标的评估（@dioynjn1 / 中邮证券）](2027/dioynjn1-2027-minor-metals-supply-deficit-six-metals-eight-stocks/README.md) |
 | 2027-01-01 | 逐表核验一手论文《Opening Wide, Moving Fast: Polymarket Spread Dynamics》(arXiv:2612.35574，约 16 万新盘)：非体育新盘首分钟吃单中位实际半点差 12–16¢，晚 1 小时进场降 80%–90%+；经济类做市留存比 R/E=0.86（82.4% 正收益）而地缘/政治仅 0.25–0.35；吃单延迟与首小时信号过滤适合立即确定性自动化，但论文截止于 Fee Structure V2（2026-03-30）前一日，新盘做市须在 2026-11 新费率/返佣制下重测 | [Polymarket 新开合约首小时点差收敛与逆向选择微结构实证评估（arXiv:2612.35574 与 Fee Structure V2 影响）](2027/vincent42-polymarket-opening-spread-dynamics-fee-v2/README.md) |
 | 2027-01-01 | 全文复算 @soberoption（@Amy6Tina 转发）中证 1000 股指期货（IM）滚贴水 + 卖 Call + 买 Put 领口策略：三层到期算术正确，五大坑（贴水扩大、换月转升水、中途盯市追保、5–8 月分红除息假象）拆解扎实；但含付费 6 节课利益冲突，且「年化 8%–12%、MDD<4%」无交割单且与示例口径矛盾（1 手名义 118 万跌破保护线已亏 -5.42%，30% 保证金口径回撤 -18.3%）；适合只读监控看板，不可由 AI 自动实盘 | [中证 1000 股指期货（IM）滚贴水与三层期权领口（Collar）策略评估（@soberoption / @Amy6Tina）](2027/soberoption-im-futures-rolling-discount-option-hedge/README.md) |
 | 2027-01-01 | 核验 @BTCqzy1 解读 Ethena USDe 接入 Tether USA₮ 储备/铸赎（初始上限 $1 亿）与 Avalanche Aave V4 借出 $1,240 万 USA₮：查实 Kairos Research 风险报告披露 USA₮ 全市场二级深度仅 $600–$700 万（不足上限 1/14 且低于已借出规模）、90.3% 储备集中于单一券商隔夜回购、Anchorage 同时发行 USDtb 且 Tether 为拟议投资方；散户不可直连一级铸赎且不建议参与 Aave V4 循环杠杆，仅宜部署只读风控监控 | [Ethena USDe 接入 Tether USA₮ 储备/铸赎与 Aave V4 循环借贷风险收益评估（@BTCqzy1 / @ethena）](2027/btcqzy1-ethena-usde-usat-backing-aave-v4-loop/README.md) |
@@ -699,6 +702,9 @@
 
 | 策略类型 | 市场与标的 | 研究状态 | 报告 |
 | --- | --- | --- | --- |
+| 跨资产波动率风控与仓位预算框架；不是套利 | 全球 26 核心资产（美股/半导体/大宗/美债/加密） | 2 月白银与 12 月半导体风暴获公开佐证；原图全年峰值归一化含前视偏差，须因果滚动改造 | [全球 26 核心资产年度波动率轮动与「脉冲型 vs 底噪型」仓位管理框架评估（@Vincent42_biu）](2027/vincent42-2026-global-26-asset-volatility-rotation-pulse-vs-noise/README.md) |
+| 宏观利率范式切换与危机黄金两阶段配置；不是套利 | 美股风格因子、10Y 美债、美元指数、黄金 | 标普 7,265.61 年底四连跌（1941 以来）、10Y 5.21%（2001 以来）、DXY +9.3% 均已核验属实；定性宏观框架无定量阈值 | [美债 10Y 年线破 5% 宏观范式切换与金融危机黄金两阶段定价框架核验（@RachidSettas）](2027/rachidsettas-5pct-10y-treasury-regime-shift-and-two-stage-gold-crisis-pricing/README.md) |
+| 行业基本面与大宗商品周期配置研究；不是套利 | 小金属（钼/锡/铟/钨/钽/铀）及 8 家 A 股核心标的 | 一手中邮证券 2026-12-30 研报与 SPUT/Yellow Cake 合并磋商已核验；缺失估值与盈利弹性测算 | [2027 年小金属供需刚性缺口策略梳理：钼锡铟钨钽铀与 8 家 A 股核心标的评估（@dioynjn1 / 中邮证券）](2027/dioynjn1-2027-minor-metals-supply-deficit-six-metals-eight-stocks/README.md) |
 | 预测市场账户的宣传归因核验；被写成收取波动率租金的区间策略；不是套利 | Polymarket 公共账户 coinfilippe，BTC/ETH 价格合约 | 约 9.8 万美元为累计盈亏；13 天增量约 1.17 万美元；附返佣链接 | [Polymarket @coinfilippe BTC 区间交易审计](2027/linda-polymarket-coinfilippe-btc-range-audit/README.md) |
 | 跨境监管与 QDII 配置成本；不是套利 | 《金融法》、境内 QDII 基金、跨境 ETF 与香港上市 ETF | 法条与新华社及人大网一致；溢价算术可复算；2027 年走势为作者推断 | [《金融法》第九十四条与 QDII ETF 溢价](2027/rachidsettas-prc-financial-law-art94-qdii-etf-premium/README.md) |
 | 商品与贵金属宏观展望；不是套利，也不是配置规则 | 黄金、白银、铜、铝、锌的 2027 年供需与利率情景 | 央行三季度购金 321.2 吨可对世界黄金协会；中邮证券摘要可对加息表述；其余商品数字未逐项复核 | [2027年金银铜铝锌展望](2026/dioynjn1-2027-gold-silver-copper-aluminum-zinc-outlook/README.md) |
