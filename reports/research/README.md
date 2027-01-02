@@ -10,6 +10,7 @@
 
 | 更新日期 | 一句话结论 | 报告 |
 | --- | --- | --- |
+| 2027-01-02 | 一手核验 @Vincent42_biu 推荐的 AlphaCheck（arXiv:2612.42080，Sail Lab）大模型自动挖因子独立审计与开源工具包：原文与 GitHub 仓库逐项证实 300 次调用第 15 次后样本外增量为 0、框架成本为裸跑 1.4–1.7 倍、强模型套框架反降（Fable 5.2 4.73 vs 5.83）、后置 322 交易日冠军从 +5.89 跌至 -2.64 且单因子衰减最高 42%；并补充发现前 15 因子按文件顺序截取导致排序噪声与 Yahoo 美股幸存者偏差，极适合作为本地零 LLM 调用的确定性量化证伪 CI 工具 | [AlphaCheck（arXiv:2612.42080）大模型自动挖因子框架独立审计与 8 项证伪工具包评估（@Vincent42_biu）](2027/vincent42-alphacheck-llm-factor-mining-audit-toolkit/README.md) |
 | 2027-01-01 | 复盘 @Vincent42_biu 汇总的 2026 国内私募与量化年终数据：50 亿+机构占比 3.68% 却掌管 45%–55% 资金，128 家百亿私募狂发 4,515 只产品，但量化指增正收益占比仅约 8.0%（平均超额不足 5%）、超五成头部私募更新产品回撤超 20%；12 月中旬 4 只私募 MOM 重启备案，提示 2027 年配置应防范单策略容量拥挤并重视多策略风险穿透 | [2026 国内百亿私募头部虹吸、量化指增超额收窄与私募 MOM 重启复盘（@Vincent42_biu）](2027/vincent42-2026-china-quant-private-fund-crowding-mom/README.md) |
 | 2027-01-01 | 核验 @sjtuaiquant 书签中的 QuantML 工具链：quant-handbook、pyrust-bt、AI-Kline 等公开组件各有研究和教学价值，但多数仓库更新停滞；公开的 QuantMLResearch/qlib 仅为 microsoft/qlib 旧 fork（领先上游 0 个提交），宣传的 GP/RL/LLM、KAN/Mamba/MOE 增强版未公开，付费知识星球将其开发版列为会员权益 | [QuantML“从开源框架到深度研究”全栈量化工具链与 QuantML-Qlib 开源边界核验（@sjtuaiquant）](2027/sjtuaiquant-quantml-qlib-fullstack-opensource-stack/README.md) |
 | 2027-01-01 | 逐页核验 @0xjackkk 的 8 页 AI 交易台蓝图：LLM 研究与红队、确定性 Python 回测和风控、75/25 留出、失败墓地及默认模拟交易体现良好工程纪律；但 24/7 自动挖掘仍有多重检验问题，20 事件速测统计功效低，模拟与实盘成交存在差距，且无代码或业绩数据，仅适合搭建模拟研究系统 | [@0xjackkk 8 页 Claude Opus AI 交易台蓝图核验：研究、回测、风控与模拟执行](2027/0xjackkk-claude-opus-8page-ai-trading-desk-blueprint/README.md) |
